@@ -1,0 +1,49 @@
+{
+  "trajectory_file": "changeset.json",
+  "task_name": "changeset",
+  "total_steps": 5,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 3.3521060943603516,
+  "predictions": [
+    {
+      "tool_name": "create_changeset",
+      "parameters": {
+        "name": "Business Rule Fix",
+        "application": "global",
+        "description": null,
+        "developer": null
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "Business Rule Fix",
+        "description": "a new update set for business rules",
+        "state": "complete",
+        "developer": "6816f79cc0a8016401c5a33be04be441",
+        "name": null
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "Business Rule Fix",
+        "description": "an updated update set for business rules",
+        "name": null,
+        "state": null,
+        "developer": null
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "Business Rule Fix",
+        "state": "in progress",
+        "name": null,
+        "description": null,
+        "developer": null
+      }
+    }
+  ]
+}

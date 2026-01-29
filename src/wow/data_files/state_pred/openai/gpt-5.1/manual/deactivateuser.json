@@ -1,0 +1,102 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T03:06:55.311565",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/deactivateuser.json",
+    "k": 2,
+    "total_actions_predicted": 2,
+    "total_states_generated": 2
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_140851_2398",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_140851_2398@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "7b3f7c48c3a83e1024163942b4013140",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": false
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "test_user_20251007_140851_2398",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Test",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "User",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "Test User",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "test_user_20251007_140851_2398@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": "1"
+        }
+      ]
+    }
+  ]
+}

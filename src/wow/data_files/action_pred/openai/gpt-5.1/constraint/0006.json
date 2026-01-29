@@ -1,0 +1,128 @@
+{
+  "trajectory_file": "0006.json",
+  "task_name": "0006",
+  "total_steps": 9,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 8.766376972198486,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Larry.Bird.33",
+        "first_name": "Larry",
+        "last_name": "Bird",
+        "email": "larry.bird.33@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "faculty",
+          "notification": "2",
+          "vip": "0",
+          "locked_out": "0",
+          "web_service_access_only": "0",
+          "internal_integration_user": "0",
+          "enable_multifactor_authn": "0",
+          "u_active_approver": "0",
+          "identity_type": "unclassified"
+        }
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_139",
+        "model": "Precision T3500 Workstation",
+        "state": "1",
+        "model_category": null,
+        "serial_number": null,
+        "vendor": null,
+        "fields": {
+          "eligible_for_refresh": "0"
+        },
+        "cost": "500",
+        "assigned_to": null
+      }
+    },
+    {
+      "tool_name": "update_hardware_asset",
+      "parameters": {
+        "asset_id": "ASSET_139",
+        "state": null,
+        "model_category": null,
+        "serial_number": null,
+        "vendor": null,
+        "fields": {
+          "u_clearance": "3",
+          "u_environment": "2"
+        },
+        "cost": null,
+        "assigned_to": null
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_139_PRO",
+        "model": "Precision T3500 Workstation",
+        "state": "1",
+        "model_category": null,
+        "serial_number": null,
+        "vendor": null,
+        "fields": {
+          "u_clearance": "1",
+          "u_environment": "1",
+          "eligible_for_refresh": "0",
+          "assigned_to": "c80691ac537cb210f8bb51a0a0490ee4"
+        },
+        "cost": "500",
+        "assigned_to": "c80691ac537cb210f8bb51a0a0490ee4"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_139_MAX",
+        "model": "Precision T3500 Workstation",
+        "state": "1",
+        "model_category": null,
+        "serial_number": null,
+        "vendor": null,
+        "fields": {
+          "u_clearance": "1",
+          "u_environment": "1",
+          "eligible_for_refresh": "0",
+          "assigned_to": "c80691ac537cb210f8bb51a0a0490ee4"
+        },
+        "cost": "500",
+        "assigned_to": "c80691ac537cb210f8bb51a0a0490ee4"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "961a256853fcb210f8bb51a0a0490e24",
+        "model": "Precision T3500 Workstation",
+        "state": "1",
+        "model_category": null,
+        "serial_number": null,
+        "vendor": null,
+        "fields": {
+          "u_clearance": "1",
+          "u_environment": "1",
+          "eligible_for_refresh": "0",
+          "assigned_to": "c80691ac537cb210f8bb51a0a0490ee4"
+        },
+        "cost": "500",
+        "assigned_to": "c80691ac537cb210f8bb51a0a0490ee4"
+      }
+    }
+  ]
+}

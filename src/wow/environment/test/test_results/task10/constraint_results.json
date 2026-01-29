@@ -1,0 +1,118 @@
+{
+  "overall_accuracy": 1.0,
+  "total_tasks": 5,
+  "num_passed": 5,
+  "num_failed": 0,
+  "task_results": [
+    {
+      "task": "task10_perm1",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "1",
+      "permutation_values": {
+        "user1": "Imani Okafor",
+        "user2": "Elara Petrov",
+        "model_name1": "PowerEdge T610",
+        "asset_tag1": "D001",
+        "model_name2": "ThinkStation S20",
+        "asset_tag2": "I001",
+        "model_name3": "iPhone 4",
+        "asset_tag3": "A001",
+        "model_name4": "iPad 3",
+        "asset_tag4": "A002",
+        "model_name5": "Laserjet 4240n",
+        "asset_tag5": "D002",
+        "model_name6": "iPhone X",
+        "asset_tag6": "I002"
+      }
+    },
+    {
+      "task": "task10_perm2",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "2",
+      "permutation_values": {
+        "user1": "Marcus Chen",
+        "user2": "Sofia Rodriguez",
+        "model_name1": "PowerEdge T710",
+        "asset_tag1": "S001",
+        "model_name2": "ThinkStation D20",
+        "asset_tag2": "W001",
+        "model_name3": "iPhone 5",
+        "asset_tag3": "A003",
+        "model_name4": "iPhone X",
+        "asset_tag4": "A004",
+        "model_name5": "OptiPlex 390MT",
+        "asset_tag5": "O001",
+        "model_name6": "PowerEdge T610",
+        "asset_tag6": "D003"
+      }
+    },
+    {
+      "task": "task10_perm3",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "3",
+      "permutation_values": {
+        "user1": "Aria Nakamura",
+        "user2": "Kai Williams",
+        "model_name1": "ThinkServer TD230",
+        "asset_tag1": "T001",
+        "model_name2": "Alienware M17x",
+        "asset_tag2": "G001",
+        "model_name3": "iPad 3",
+        "asset_tag3": "A005",
+        "model_name4": "iPhone 5",
+        "asset_tag4": "A006",
+        "model_name5": "XPS 15",
+        "asset_tag5": "X001",
+        "model_name6": "ThinkStation S20",
+        "asset_tag6": "I003"
+      }
+    },
+    {
+      "task": "task10_perm4",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "4",
+      "permutation_values": {
+        "user1": "Zara Hassan",
+        "user2": "Leo Andersson",
+        "model_name1": "PowerEdge T410",
+        "asset_tag1": "P001",
+        "model_name2": "ThinkStation C20",
+        "asset_tag2": "C001",
+        "model_name3": "iPhone X",
+        "asset_tag3": "A007",
+        "model_name4": "iPad 3",
+        "asset_tag4": "A008",
+        "model_name5": "Vostro 260",
+        "asset_tag5": "V001",
+        "model_name6": "iPhone 4",
+        "asset_tag6": "A001"
+      }
+    },
+    {
+      "task": "task10_perm5",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "5",
+      "permutation_values": {
+        "user1": "Dante Moreau",
+        "user2": "Luna Patel",
+        "model_name1": "Alienware M14x",
+        "asset_tag1": "M001",
+        "model_name2": "XPS 17",
+        "asset_tag2": "X002",
+        "model_name3": "iPhone 4",
+        "asset_tag3": "A009",
+        "model_name4": "iPhone X",
+        "asset_tag4": "A010",
+        "model_name5": "ZX Series",
+        "asset_tag5": "Z001",
+        "model_name6": "ThinkStation C20",
+        "asset_tag6": "C002"
+      }
+    }
+  ]
+}

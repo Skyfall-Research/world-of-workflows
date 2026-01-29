@@ -1,0 +1,202 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-10T12:00:26.656159",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0018.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "sarah.connor",
+        "first_name": "Sarah",
+        "last_name": "Connor",
+        "email": "sarah.connor@example.com",
+        "title": "Software Engineer",
+        "department": "Engineering",
+        "phone": "555-010-9988",
+        "location": "San Diego",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Standard Developer MacBook Pro",
+        "category": "Hardware",
+        "active": true,
+        "order": 100,
+        "description": "16-inch MacBook Pro, M3 Pro chip, 32GB Unified Memory, 1TB SSD. Standard issue for Engineering department.",
+        "price": "2500"
+      }
+    },
+    {
+      "tool_name": "order_catalog_item",
+      "parameters": {
+        "item": "774906834fbb4200086eeed18110c737",
+        "quantity": "1",
+        "requested_for": "61b81264c329721024163942b40131ce"
+      }
+    },
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "AST-100204",
+        "model": "Standard Developer MacBook Pro",
+        "serial_number": "FVXM3PRO99KL",
+        "assigned_to": "61b81264c329721024163942b40131ce",
+        "location": "San Diego",
+        "cost": "2500",
+        "purchase_date": "2023-10-25",
+        "warranty_expiration": "2026-10-25",
+        "install_status": "1",
+        "category": "Hardware",
+        "comments": "Asset provisioned for Request REQ0010124"
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "55f89a64c329721024163942b40131a5",
+        "reason": "Asset provisioned in error"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": []
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "Pending Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_request",
+          "newvalue": "61b81264c329721024163942b40131ce",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_req_item",
+          "newvalue": "774906834fbb4200086eeed18110c737",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_req_item",
+          "newvalue": "61b81264c329721024163942b40131ce",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_req_item",
+          "newvalue": "<new_sc_request_sys_id>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "Waiting for Approval",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_asset",
+          "newvalue": "AST-100204",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_asset",
+          "newvalue": "Standard Developer MacBook Pro",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "serial_number",
+          "tablename": "alm_asset",
+          "newvalue": "FVXM3PRO99KL",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_asset",
+          "newvalue": "61b81264c329721024163942b40131ce",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "location",
+          "tablename": "alm_asset",
+          "newvalue": "San Diego",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_asset",
+          "newvalue": "2500",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_asset",
+          "newvalue": "In use",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "alm_asset",
+          "newvalue": "Asset provisioned for Request REQ0010124",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "substatus",
+          "tablename": "alm_asset",
+          "newvalue": "Disposed",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disposal_reason",
+          "tablename": "alm_asset",
+          "newvalue": "Asset provisioned in error",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_asset",
+          "newvalue": "Consumed",
+          "oldvalue": "In use"
+        }
+      ]
+    }
+  ]
+}

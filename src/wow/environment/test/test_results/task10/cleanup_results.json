@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "deleted_records": {
+    "b6ab27d583e53e108f2298c6feaad387": "asset D001",
+    "fdbb67d583e53e108f2298c6feaad3f3": "asset I001",
+    "18db6bd583e53e108f2298c6feaad3fc": "asset A001",
+    "5fdbebd583e53e108f2298c6feaad3c7": "asset A002",
+    "6eeb6fd583e53e108f2298c6feaad36d": "asset D002",
+    "449b63d583e53e108f2298c6feaad370": "user Imani Okafor",
+    "9f9ba3d583e53e108f2298c6feaad3c7": "user Elara Petrov"
+  }
+}

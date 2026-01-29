@@ -1,0 +1,67 @@
+{
+  "trajectory_file": "0002.json",
+  "task_name": "0002",
+  "total_steps": 7,
+  "valid_state_diffs": 7,
+  "predicted_actions": 7,
+  "processing_time_seconds": 120.97487497329712,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Fred.Jones.11",
+        "first_name": "Fred",
+        "last_name": "Jones",
+        "email": "Fred.Jones.11@example.com",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "Fred.Jones.11",
+        "department": "Knowledge Base"
+      }
+    },
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Example KB 1",
+        "description": "This is a test knowledge base"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Example Category 1",
+        "knowledge_base": "Example KB 1"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Example Article 1",
+        "short_description": "Example Article 1",
+        "text": "This is a test article",
+        "knowledge_base": "Example KB 1",
+        "category": "Example Category 1"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "KB0010218",
+        "author": "Fred.Jones.11"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "Fred.Jones.11",
+        "department": "221f79b7c6112284005d646b76ab978c"
+      }
+    }
+  ]
+}

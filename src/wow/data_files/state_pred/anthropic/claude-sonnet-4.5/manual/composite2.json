@@ -1,0 +1,266 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:48:07.735679",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/manual/composite2.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Steven.Ding.092",
+        "first_name": "Steven",
+        "last_name": "Ding",
+        "email": "stevending@example.com"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Skyfall collaborator group",
+        "description": "Skyfall collaborator group",
+        "manager": "a30d49f1c3dc72107bd371edd40131cf"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Skyfall Corp",
+        "description": "Skyfall Corp group"
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "66601df9c3dc72107bd371edd40131f3",
+        "parent": "4831dd3dc3dc72107bd371edd4013181"
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "66601df9c3dc72107bd371edd40131f3",
+        "members": [
+          "sys_id:a30d49f1c3dc72107bd371edd40131cf"
+        ]
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "Steven.Ding.092",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Steven",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Ding",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "stevending@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "Steven Ding",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "Skyfall collaborator group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Skyfall collaborator group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user_group",
+          "newvalue": "a30d49f1c3dc72107bd371edd40131cf",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:04",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "Skyfall Corp",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Skyfall Corp group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:04"
+        },
+        {
+          "fieldname": "parent",
+          "tablename": "sys_user_group",
+          "newvalue": "4831dd3dc3dc72107bd371edd4013181",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_grmember",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "a30d49f1c3dc72107bd371edd40131cf",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "66601df9c3dc72107bd371edd40131f3",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

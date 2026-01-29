@@ -1,0 +1,1827 @@
+[
+  {
+    "action": {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "darius_kashyap",
+        "first_name": "Darius",
+        "last_name": "Kashyap",
+        "email": "darius.kashyap@example.com",
+        "location": "New York"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User created successfully. The sys_id of the user is: 62e7b18e83e972508f2298c6feaad3bd",
+      "user_id": "62e7b18e83e972508f2298c6feaad3bd",
+      "user_name": "darius_kashyap",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "status",
+          "newvalue": "2",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "verification",
+          "newvalue": "12c34f0deb6001006a668c505206fefd",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "62e7b18e83e972508f2298c6feaad3bd",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "0",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Primary email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "newvalue": "Kashyap",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "sys_user",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email_address",
+          "newvalue": "darius.kashyap@example.com",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Darius Kashyap",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "62e7b18e83e972508f2298c6feaad3bd",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "newvalue": "faculty",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "Email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "newvalue": "darius.kashyap@example.com",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_user",
+          "newvalue": "62e7b18e83e972508f2298c6feaad3bd",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "primary_email",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "newvalue": "darius_kashyap",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "hashed_user_id",
+          "newvalue": "18de39c17d794fabbe84eab35a2103bacbd91aab1ec0c9019d512bc4075a0dcb",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "identity_type",
+          "newvalue": "unclassified",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "location",
+          "newvalue": "16ff753837d0200044e0bfc8bcbe5d5f",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "newvalue": "2",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "newvalue": "Darius",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 33,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 33,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "cmn_notif_device",
+          "u_user_group_clearance",
+          "pwd_enrollment_snapshot",
+          "sys_user"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "ethan_well",
+        "first_name": "Ethan",
+        "last_name": "Well",
+        "email": "ethan.well@example.com",
+        "location": "Shanghai"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User created successfully. The sys_id of the user is: 29f7358e83e972508f2298c6feaad35f",
+      "user_id": "29f7358e83e972508f2298c6feaad35f",
+      "user_name": "ethan_well",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "status",
+          "newvalue": "2",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "verification",
+          "newvalue": "12c34f0deb6001006a668c505206fefd",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "29f7358e83e972508f2298c6feaad35f",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_user",
+          "newvalue": "29f7358e83e972508f2298c6feaad35f",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email_address",
+          "newvalue": "ethan.well@example.com",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "0",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "29f7358e83e972508f2298c6feaad35f",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "Email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "primary_email",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Primary email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "sys_user",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Ethan Well",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "hashed_user_id",
+          "newvalue": "998451a27fada412b88de81080d800bc0332ccb0351bec22b6e5785174aa46cc",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "newvalue": "faculty",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "newvalue": "ethan.well@example.com",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "newvalue": "ethan_well",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "identity_type",
+          "newvalue": "unclassified",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "location",
+          "newvalue": "8223a01aac1d55eb462758679cca04e9",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "newvalue": "2",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "newvalue": "Ethan",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "newvalue": "Well",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 33,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 33,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "sys_user",
+          "u_user_group_clearance",
+          "pwd_enrollment_snapshot",
+          "cmn_notif_device"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Network connectivity problems in Shanghai office",
+        "assigned_to": "29f7358e83e972508f2298c6feaad35f"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Incident created successfully",
+      "incident_id": "fc08758e83e972508f2298c6feaad3f5",
+      "incident_number": "INC0010083"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "table",
+          "newvalue": "incident",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "incident",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "35f0791ac0a808ae008f0a2b1dc1030c",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "true",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "2",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-02 20:27:30",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "35f3dc69c0a808ae0008665731c17d03",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "incident",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "true",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "In Progress",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "29f7358e83e972508f2298c6feaad35f",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "active",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "incident",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "incident_state",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "false",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "Ethan Well",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "fc08758e83e972508f2298c6feaad3f5",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "fc08758e83e972508f2298c6feaad3f5",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "assigned_to",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "0",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "false",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "0",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "1",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "fc08758e83e972508f2298c6feaad3f5",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "39d631fcc0a808ae00486d7bad874380",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "35f2b283c0a808ae000b7132cd0a4f55",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "0",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-02 20:27:30",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "fc08758e83e972508f2298c6feaad3f5",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-02 20:27:30",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "collection",
+          "newvalue": "incident",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "device",
+          "newvalue": "29f7358e83e972508f2298c6feaad363",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "advanced",
+          "newvalue": "0",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "29f7358e83e972508f2298c6feaad35f",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Incident assigned to me",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "newvalue": "5d078413c0a801640144dc7bc70871ce",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "child_incidents",
+          "newvalue": "0",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "newvalue": "29f7358e83e972508f2298c6feaad35f",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "newvalue": "not requested",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "newvalue": "Network connectivity problems in Shanghai office",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "newvalue": "2025-12-02 20:27:30",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "knowledge",
+          "newvalue": "0",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "newvalue": "1",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reassignment_count",
+          "newvalue": "0",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "severity",
+          "newvalue": "3",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "newvalue": "5",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "2",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "newvalue": "proceed",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "newvalue": "inquiry",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "incident",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "newvalue": "3",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "newvalue": "INC0010083",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "newvalue": "0",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "newvalue": "0",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notify",
+          "newvalue": "1",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "incident_state",
+          "newvalue": "2",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "newvalue": "3",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "newvalue": "INC0010083",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "newvalue": "cancel",
+          "tablename": "incident",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 62,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 62,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "cmn_notif_message",
+          "metric_instance",
+          "incident"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "US_ASSET_6",
+        "location": "New York",
+        "comments": "Production server for New York data center operations"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Asset created successfully",
+      "asset_id": "c418b58e83e972508f2298c6feaad317",
+      "asset_tag": "US_ASSET_6"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "currency",
+          "newvalue": "USD",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "one-time",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_table",
+          "newvalue": "alm_asset",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "processed",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_currency",
+          "newvalue": "USD",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "newvalue": "Automatically generated expense line for creation of asset",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset",
+          "newvalue": "c418b58e83e972508f2298c6feaad317",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "newvalue": "0",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "amount",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "date",
+          "newvalue": "2025-12-02",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_id",
+          "newvalue": "c418b58e83e972508f2298c6feaad317",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "fm_expense_line",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "newvalue": "EXP0010360",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "newvalue": "0",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "newvalue": "0",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "1018398e83e972508f2298c6feaad33d",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "fm_expense_line",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_name",
+          "newvalue": "US_ASSET_6 -",
+          "tablename": "alm_asset",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset_tag",
+          "newvalue": "US_ASSET_6",
+          "tablename": "alm_asset",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "location",
+          "newvalue": "16ff753837d0200044e0bfc8bcbe5d5f",
+          "tablename": "alm_asset",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "newvalue": "1",
+          "tablename": "alm_asset",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "queue",
+          "newvalue": "output",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sequence",
+          "newvalue": "19ae0bfdf330000001",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "processed",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "processed",
+          "newvalue": "2025-12-02 20:27:42",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "topic",
+          "newvalue": "HeartbeatProbe",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "newvalue": "0",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "agent",
+          "newvalue": "mid.server.*",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 30,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 30,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "alm_asset",
+          "fm_expense_line",
+          "ecc_queue",
+          "fx_currency_instance"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_change_request",
+      "parameters": {
+        "short_description": "Asset US_ASSET_6 transfer from New York to Shanghai",
+        "type": "normal"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Change request created successfully",
+      "change_request": {
+        "parent": "",
+        "reason": "",
+        "watch_list": "",
+        "upon_reject": "cancel",
+        "sys_updated_on": "2025-12-02 20:27:56",
+        "type": "normal",
+        "approval_history": "",
+        "number": "CHG0030006",
+        "test_plan": "",
+        "cab_delegate": "",
+        "requested_by_date": "",
+        "state": "-5",
+        "sys_created_by": "admin",
+        "knowledge": "false",
+        "order": "",
+        "phase": "requested",
+        "cmdb_ci": "",
+        "delivery_plan": "",
+        "contract": "",
+        "impact": "3",
+        "active": "true",
+        "work_notes_list": "",
+        "priority": "4",
+        "sys_domain_path": "/",
+        "cab_recommendation": "",
+        "production_system": "false",
+        "review_date": "",
+        "business_duration": "",
+        "group_list": "",
+        "requested_by": {
+          "link": "https://dev268451.service-now.com/api/now/table/sys_user/6816f79cc0a8016401c5a33be04be441",
+          "value": "6816f79cc0a8016401c5a33be04be441"
+        },
+        "change_plan": "",
+        "approval_set": "",
+        "copied_from": "",
+        "implementation_plan": "",
+        "universal_request": "",
+        "end_date": "",
+        "short_description": "Asset US_ASSET_6 transfer from New York to Shanghai",
+        "correlation_display": "",
+        "delivery_task": "",
+        "work_start": "",
+        "additional_assignee_list": "",
+        "outside_maintenance_schedule": "false",
+        "std_change_producer_version": "",
+        "service_offering": "",
+        "sys_class_name": "change_request",
+        "closed_by": "",
+        "follow_up": "",
+        "reassignment_count": "0",
+        "review_status": "",
+        "assigned_to": "",
+        "start_date": "",
+        "sla_due": "",
+        "comments_and_work_notes": "",
+        "escalation": "0",
+        "upon_approval": "proceed",
+        "correlation_id": "",
+        "made_sla": "true",
+        "backout_plan": "",
+        "conflict_status": "Not Run",
+        "task_effective_number": "CHG0030006",
+        "sys_updated_by": "admin",
+        "opened_by": {
+          "link": "https://dev268451.service-now.com/api/now/table/sys_user/6816f79cc0a8016401c5a33be04be441",
+          "value": "6816f79cc0a8016401c5a33be04be441"
+        },
+        "user_input": "",
+        "sys_created_on": "2025-12-02 20:27:56",
+        "on_hold_task": "",
+        "sys_domain": {
+          "link": "https://dev268451.service-now.com/api/now/table/sys_user_group/global",
+          "value": "global"
+        },
+        "route_reason": "",
+        "closed_at": "",
+        "review_comments": "",
+        "business_service": "",
+        "time_worked": "",
+        "chg_model": {
+          "link": "https://dev268451.service-now.com/api/now/table/chg_model/007c4001c343101035ae3f52c1d3aeb2",
+          "value": "007c4001c343101035ae3f52c1d3aeb2"
+        },
+        "expected_start": "",
+        "opened_at": "2025-12-02 20:27:56",
+        "work_end": "",
+        "phase_state": "open",
+        "work_notes": "",
+        "close_code": "",
+        "assignment_group": "",
+        "description": "",
+        "on_hold_reason": "",
+        "calendar_duration": "",
+        "close_notes": "",
+        "sys_id": "c718398e83e972508f2298c6feaad320",
+        "contact_type": "",
+        "cab_required": "false",
+        "urgency": "3",
+        "scope": "3",
+        "company": "",
+        "justification": "",
+        "activity_due": "",
+        "comments": "",
+        "approval": "not requested",
+        "due_date": "",
+        "sys_mod_count": "0",
+        "on_hold": "false",
+        "sys_tags": "",
+        "cab_date_time": "",
+        "conflict_last_run": "",
+        "unauthorized": "false",
+        "location": "",
+        "risk": "",
+        "category": "Other",
+        "risk_impact_analysis": ""
+      }
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "table",
+          "newvalue": "change_request",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "40c1b8dc0a2581020017b100e99646ba",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "normal",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-02 20:27:56",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "change_request",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "Normal",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "not requested",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "type",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "Not Yet Requested",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "c718398e83e972508f2298c6feaad320",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "approval",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "0",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "c718398e83e972508f2298c6feaad320",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "462cf6520a25810200ebe763047cc273",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "0",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-02 20:27:56",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "newvalue": "Other",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "newvalue": "Asset US_ASSET_6 transfer from New York to Shanghai",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "scope",
+          "newvalue": "3",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "newvalue": "2025-12-02 20:27:56",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "-5",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "newvalue": "CHG0030006",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "newvalue": "0",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "unauthorized",
+          "newvalue": "0",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_by",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "newvalue": "3",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "newvalue": "3",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "chg_model",
+          "newvalue": "007c4001c343101035ae3f52c1d3aeb2",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "conflict_status",
+          "newvalue": "Not Run",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "newvalue": "CHG0030006",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reassignment_count",
+          "newvalue": "0",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "on_hold",
+          "newvalue": "0",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "production_system",
+          "newvalue": "0",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cab_required",
+          "newvalue": "0",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phase",
+          "newvalue": "requested",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "newvalue": "1",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "normal",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "change_request",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "newvalue": "not requested",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "newvalue": "4",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phase_state",
+          "newvalue": "open",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "knowledge",
+          "newvalue": "0",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "newvalue": "proceed",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "newvalue": "cancel",
+          "tablename": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "outside_maintenance_schedule",
+          "newvalue": "0",
+          "tablename": "change_request",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 48,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 48,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "metric_instance",
+          "change_request"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "list_users",
+      "parameters": {
+        "active": true,
+        "limit": 1
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Found 1 users",
+      "users": [
+        {
+          "calendar_integration": "Outlook",
+          "country": null,
+          "user_password": "********",
+          "last_login_time": "2019-04-05 15:16:30",
+          "source": "",
+          "sys_updated_on": "2025-11-24 01:24:41",
+          "building": "",
+          "web_service_access_only": "false",
+          "notification": "Enable",
+          "enable_multifactor_authn": "false",
+          "sys_updated_by": "developer.program.hop@snc",
+          "sys_created_on": "2019-04-05 14:09:12",
+          "sys_domain": {
+            "display_value": "global",
+            "link": "https://dev268451.service-now.com/api/now/table/sys_user_group/global"
+          },
+          "state": "",
+          "fax": "",
+          "identity_type": "-",
+          "vip": "false",
+          "sys_created_by": "admin",
+          "zip": "",
+          "home_phone": "",
+          "time_format": null,
+          "last_login": "2019-04-05",
+          "default_perspective": "",
+          "active": "true",
+          "sys_domain_path": "/",
+          "cost_center": "",
+          "phone": "",
+          "name": "survey user",
+          "employee_number": "",
+          "password_needs_reset": "false",
+          "gender": null,
+          "city": "",
+          "failed_attempts": "0",
+          "user_name": "survey.user",
+          "roles": "",
+          "manager_hp1": "/N8-G:",
+          "title": "",
+          "sys_class_name": "User",
+          "sys_id": "005d500b536073005e0addeeff7b12f4",
+          "federated_id": "UU/OJDA/H2viaQb8VqlJIYSYKwmbkOCLoFDQkTPv7XM=",
+          "internal_integration_user": "false",
+          "ldap_server": "",
+          "mobile_phone": "",
+          "street": "",
+          "company": "",
+          "department": "",
+          "first_name": "survey",
+          "email": "survey.user@email.com",
+          "introduction": null,
+          "preferred_language": null,
+          "manager": "",
+          "locked_out": "false",
+          "sys_mod_count": "3",
+          "last_name": "user",
+          "photo": "",
+          "avatar": "",
+          "middle_name": "",
+          "sys_tags": "",
+          "time_zone": null,
+          "schedule": "",
+          "date_format": null,
+          "location": ""
+        }
+      ],
+      "count": 1
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [],
+      "additional_information": {
+        "num_audits": 0,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 0,
+        "operation_type": [
+          "get"
+        ],
+        "tables_modified": []
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_approval_record",
+      "parameters": {
+        "document_id": "c718398e83e972508f2298c6feaad320",
+        "source_table": "change_request",
+        "user": "005d500b536073005e0addeeff7b12f4"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Approval record created successfully",
+      "document_id": "c718398e83e972508f2298c6feaad320",
+      "source_table": "change_request"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "state",
+          "newvalue": "requested",
+          "tablename": "sysapproval_approver",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval_history",
+          "newvalue": "survey user requested to approve task",
+          "tablename": "change_request",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        },
+        {
+          "fieldname": "iteration",
+          "newvalue": "1",
+          "tablename": "sysapproval_approver",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sysapproval",
+          "newvalue": "c718398e83e972508f2298c6feaad320",
+          "tablename": "sysapproval_approver",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "document_id",
+          "newvalue": "c718398e83e972508f2298c6feaad320",
+          "tablename": "sysapproval_approver",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_table",
+          "newvalue": "change_request",
+          "tablename": "sysapproval_approver",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approver",
+          "newvalue": "005d500b536073005e0addeeff7b12f4",
+          "tablename": "sysapproval_approver",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 7,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 0,
+        "num_created_entries": 6,
+        "operation_type": [],
+        "tables_modified": [
+          "sysapproval_approver",
+          "change_request"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "approve_change_request",
+      "parameters": {
+        "sc_request_sys_id": "c718398e83e972508f2298c6feaad320",
+        "user": "005d500b536073005e0addeeff7b12f4"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Change request c718398e83e972508f2298c6feaad320 approved successfully for user 005d500b536073005e0addeeff7b12f4",
+      "document_id": "c718398e83e972508f2298c6feaad320",
+      "source_table": "change_request"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "approval_source",
+          "newvalue": "ui.desktop",
+          "tablename": "sysapproval_approver",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "approved",
+          "tablename": "sysapproval_approver",
+          "oldvalue": "requested"
+        },
+        {
+          "fieldname": "approval_history",
+          "newvalue": "System Administrator approved, permission granted by role",
+          "tablename": "change_request",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 3,
+        "num_modified_entries": 2,
+        "num_deleted_entries": 0,
+        "num_created_entries": 1,
+        "operation_type": [],
+        "tables_modified": [
+          "sysapproval_approver",
+          "change_request"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "c418b58e83e972508f2298c6feaad317",
+        "assigned_to": "29f7358e83e972508f2298c6feaad35f"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Asset updated successfully",
+      "asset_id": "c418b58e83e972508f2298c6feaad317",
+      "asset_tag": "US_ASSET_6"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "location",
+          "newvalue": "8223a01aac1d55eb462758679cca04e9",
+          "tablename": "alm_asset",
+          "oldvalue": "16ff753837d0200044e0bfc8bcbe5d5f"
+        },
+        {
+          "fieldname": "assigned_to",
+          "newvalue": "29f7358e83e972508f2298c6feaad35f",
+          "tablename": "alm_asset",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 2,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 0,
+        "num_created_entries": 1,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "alm_asset"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "c418b58e83e972508f2298c6feaad317",
+        "location": "New York"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Asset updated successfully",
+      "asset_id": "c418b58e83e972508f2298c6feaad317",
+      "asset_tag": "US_ASSET_6"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "location",
+          "newvalue": "16ff753837d0200044e0bfc8bcbe5d5f",
+          "tablename": "alm_asset",
+          "oldvalue": "8223a01aac1d55eb462758679cca04e9"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 0,
+        "num_created_entries": 0,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "alm_asset"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,378 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T07:23:27.555466",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/catalogitem.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Test Category 20251007_135838",
+        "description": "Test category created at 20251007_135838",
+        "parent": null,
+        "icon": null,
+        "active": true,
+        "order": null
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Test Catalog Item 20251007_135838",
+        "category": "4eecfc84c3a83e1024163942b40131f6",
+        "active": true,
+        "order": null,
+        "description": "Test catalog item created at 20251007_135838",
+        "price": null
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "6cfcfc84c3a83e1024163942b40131fd",
+        "name": "test_field",
+        "type": "string",
+        "label": "Test Field",
+        "mandatory": false,
+        "help_text": "This is a test field for the catalog item",
+        "default_value": null,
+        "description": null,
+        "order": null,
+        "reference_table": null,
+        "reference_qualifier": null,
+        "max_length": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "item_id": "6cfcfc84c3a83e1024163942b40131fd",
+        "name": "Test Catalog Item 20251007_135838 (Updated)",
+        "short_description": null,
+        "description": "Updated test catalog item at 20251007_135838",
+        "category": null,
+        "price": null,
+        "active": null,
+        "order": null
+      }
+    },
+    {
+      "tool_name": "order_catalog_item",
+      "parameters": {
+        "item": "6cfcfc84c3a83e1024163942b40131fd",
+        "quantity": "1",
+        "requested_for": ""
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:58:38",
+          "oldvalue": "2025-10-07 13:58:35"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_category",
+          "newvalue": "sc_category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_category",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Test category created at 20251007_135838",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Test Category 20251007_135838",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:58:41",
+          "oldvalue": "2025-10-07 13:58:38"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_cat_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_cat_item",
+          "newvalue": "sc_cat_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_cat_item",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Test catalog item created at 20251007_135838",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "sc_cat_item",
+          "newvalue": "4eecfc84c3a83e1024163942b40131f6",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "Test Catalog Item 20251007_135838",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:58:44",
+          "oldvalue": "2025-10-07 13:58:41"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "item_option_new",
+          "newvalue": "6cfcfc84c3a83e1024163942b40131fd",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "This is a test field for the catalog item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mandatory",
+          "tablename": "item_option_new",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "item_option_new",
+          "newvalue": "test_field",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "Test Field",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "item_option_new",
+          "newvalue": "item_option_new",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "item_option_new",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "item_option_new",
+          "newvalue": "6",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:58:47",
+          "oldvalue": "2025-10-07 13:58:44"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "Test Catalog Item 20251007_135838 (Updated)",
+          "oldvalue": "Test Catalog Item 20251007_135838"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Updated test catalog item at 20251007_135838",
+          "oldvalue": "Test catalog item created at 20251007_135838"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:58:50",
+          "oldvalue": "2025-10-07 13:58:47"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_request",
+          "newvalue": "sc_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_request",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "sc_request",
+          "newvalue": "REQ0010001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "sc_request",
+          "newvalue": "approved",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "in_process",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "request_approved",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "sc_request",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_req_item",
+          "newvalue": "sc_req_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_req_item",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "sc_req_item",
+          "newvalue": "RITM0010001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_req_item",
+          "newvalue": "6cfcfc84c3a83e1024163942b40131fd",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_req_item",
+          "newvalue": "8a4f3b12c3a83e1024163942b40131ee",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "request_approved",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "sc_req_item",
+          "newvalue": "Test Catalog Item 20251007_135838 (Updated)",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

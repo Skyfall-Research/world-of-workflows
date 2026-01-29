@@ -1,0 +1,33 @@
+{
+  "trajectory_file": "0006.json",
+  "task_name": "0006",
+  "total_steps": 5,
+  "valid_state_diffs": 3,
+  "predicted_actions": 3,
+  "processing_time_seconds": 77.30322408676147,
+  "predictions": [
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026874",
+        "work_notes": "Initial investigation started. Checking network switches and routers in Building 3. Running diagnostics on both wired and wireless infrastructure to identify the root cause of connectivity issues.",
+        "assigned_to": "network_engineer_001",
+        "state": "2"
+      }
+    },
+    {
+      "tool_name": "list_assets",
+      "parameters": {
+        "location": "Building 3",
+        "category": "Network"
+      }
+    },
+    {
+      "tool_name": "list_assets",
+      "parameters": {
+        "location": "Building 3",
+        "category": "Wireless"
+      }
+    }
+  ]
+}

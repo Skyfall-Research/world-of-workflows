@@ -1,0 +1,55 @@
+{
+  "trajectory_file": "0014.json",
+  "task_name": "0014",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 116.76540994644165,
+  "predictions": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "IT Operations Knowledge Base"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Server Maintenance",
+        "knowledge_base": "IT Operations Knowledge Base"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Quarterly Server Maintenance Guide",
+        "short_description": "Quarterly Server Maintenance Guide",
+        "text": "<p><strong>Purpose:</strong> To define steps for quarterly server maintenance.</p><p><strong>Steps:</strong></p><ol><li>Check disk usage</li><li>Review system logs</li><li>Verify backup integrity</li><li>Apply OS updates</li></ol>",
+        "knowledge_base": "IT Operations Knowledge Base",
+        "category": "Server Maintenance"
+      }
+    },
+    {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "KB0010471"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "IT Server Operations",
+        "description": "Group responsible for server maintenance execution, log reviews, and infrastructure updates described in the Quarterly Server Maintenance Guide.",
+        "manager": "6816f79cc0a8016401c5a33be04be441",
+        "email": "it.server.ops@example.com"
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "IT Server Operations",
+        "description": "Group responsible for server maintenance execution. Governance Document: Quarterly Server Maintenance Guide (ID: b08616a0c329721024163942b40131ec)."
+      }
+    }
+  ]
+}

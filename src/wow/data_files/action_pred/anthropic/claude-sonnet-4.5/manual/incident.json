@@ -1,0 +1,41 @@
+{
+  "trajectory_file": "incident.json",
+  "task_name": "incident",
+  "total_steps": 4,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 4.737104177474976,
+  "predictions": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Test Incident 20251007_135757",
+        "description": "This is a test incident created at 20251007_135757 for testing purposes."
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0010091",
+        "description": "This is a test incident created at 20251007_135757 for testing purposes. Updated with additional details.",
+        "work_notes": "Initial investigation completed. Working on resolution."
+      }
+    },
+    {
+      "tool_name": "add_comment",
+      "parameters": {
+        "incident_id": "INC0010091",
+        "comment": "Test comment added at 20251007_135757. This incident is being processed for testing purposes.",
+        "is_work_note": true
+      }
+    },
+    {
+      "tool_name": "resolve_incident",
+      "parameters": {
+        "incident_id": "INC0010091",
+        "resolution_code": "Resolved by caller",
+        "resolution_notes": "closed"
+      }
+    }
+  ]
+}

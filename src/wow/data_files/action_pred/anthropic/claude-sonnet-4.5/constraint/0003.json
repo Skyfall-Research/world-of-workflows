@@ -1,0 +1,78 @@
+{
+  "trajectory_file": "0003.json",
+  "task_name": "0003",
+  "total_steps": 8,
+  "valid_state_diffs": 8,
+  "predicted_actions": 8,
+  "processing_time_seconds": 8.049161911010742,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "George.Hack.33",
+        "first_name": "George",
+        "last_name": "Hack",
+        "email": "George.Hack.33@example.com"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Henry.Jackson.22",
+        "first_name": "Henry",
+        "last_name": "Jackson",
+        "email": "Henry.Jackson.22@example.com"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "61f03cd4c3303e107bd371edd4013178",
+        "manager": "e360f0d0c3303e107bd371edd401312d"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "61f03cd4c3303e107bd371edd4013178",
+        "roles": [
+          "0956f6390a0a0bc50064623d5d51c556"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "e360f0d0c3303e107bd371edd401312d",
+        "roles": [
+          "0cd249e899a5221008ddd351c8920a2f"
+        ]
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "service admin group",
+        "members": [
+          "e360f0d0c3303e107bd371edd401312d"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "62604dd0c3703e107bd371edd40131a3",
+        "manager": "e360f0d0c3303e107bd371edd401312d"
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "62604dd0c3703e107bd371edd40131a3",
+        "members": [
+          "61f03cd4c3303e107bd371edd4013178"
+        ]
+      }
+    }
+  ]
+}

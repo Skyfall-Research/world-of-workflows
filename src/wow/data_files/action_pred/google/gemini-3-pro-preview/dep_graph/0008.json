@@ -1,0 +1,23 @@
+{
+  "trajectory_file": "0008.json",
+  "task_name": "0008",
+  "total_steps": 6,
+  "valid_state_diffs": 2,
+  "predicted_actions": 2,
+  "processing_time_seconds": 90.1814968585968,
+  "predictions": [
+    {
+      "tool_name": "run_scheduled_job",
+      "parameters": {
+        "name": "Asset - Create asset delayed sync"
+      }
+    },
+    {
+      "tool_name": "add_user_to_group",
+      "parameters": {
+        "user_id": "62826bf03710200044e0bfc8bcbe5df1",
+        "group_id": "d625dccec0a8016700a222a0f7900d06"
+      }
+    }
+  ]
+}

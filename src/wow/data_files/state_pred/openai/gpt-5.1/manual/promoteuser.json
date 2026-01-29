@@ -1,0 +1,250 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T03:07:12.413129",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/promoteuser.json",
+    "k": 6,
+    "total_actions_predicted": 6,
+    "total_states_generated": 6
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "user_a_20251007_140912_5773",
+        "first_name": "User",
+        "last_name": "A",
+        "email": "user_a_20251007_140912_5773@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "user_b_20251007_140912_1334",
+        "first_name": "User",
+        "last_name": "B",
+        "email": "user_b_20251007_140912_1334@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "b85fbc48c3a83e1024163942b401318e",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": "db5fbc48c3a83e1024163942b4013193",
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": null
+      }
+    },
+    {
+      "tool_name": "assign_roles_to_user",
+      "parameters": {
+        "user_id": "db5fbc48c3a83e1024163942b4013193",
+        "roles": [
+          "admin"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "b85fbc48c3a83e1024163942b401318e",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": false
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "db5fbc48c3a83e1024163942b4013193",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": false
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "user_a_20251007_140912_5773",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "User",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "A",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "User A",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "user_a_20251007_140912_5773@example.com",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "user_b_20251007_140912_1334",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "User",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "B",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "User B",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "user_b_20251007_140912_1334@example.com",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user",
+          "newvalue": "db5fbc48c3a83e1024163942b4013193",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_has_role",
+          "newvalue": "db5fbc48c3a83e1024163942b4013193",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "tablename": "sys_user_has_role",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_user_has_role",
+          "newvalue": "Active",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": "1"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": "1"
+        }
+      ]
+    }
+  ]
+}

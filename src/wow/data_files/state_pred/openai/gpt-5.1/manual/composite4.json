@@ -1,0 +1,92 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T03:03:05.861231",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/composite4.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "CIVH1929",
+        "display_name": "AMD Sample",
+        "serial_number": "CIVH1929",
+        "location": "San Francisco",
+        "cost": "1000",
+        "category": "Network",
+        "subcategory": "Server",
+        "manufacturer": "AMD"
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "9a07e1b5c350b2107bd371edd401312b",
+        "assigned_to": "admin",
+        "comments": "AMD Sample"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "May.June.092",
+        "first_name": "May",
+        "last_name": "June",
+        "email": "may.june@example.com"
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "9a07e1b5c350b2107bd371edd401312b",
+        "assigned_to": "be48edfdc350b2107bd371edd4013162"
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "9a07e1b5c350b2107bd371edd401312b"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_asset",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "alm_asset",
+          "newvalue": "AMD Sample",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_asset",
+          "newvalue": "be48edfdc350b2107bd371edd4013162",
+          "oldvalue": "admin"
+        }
+      ]
+    },
+    {
+      "audits": []
+    }
+  ]
+}

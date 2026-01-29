@@ -1,0 +1,1474 @@
+[
+  {
+    "action": {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "john_summit",
+        "first_name": "John",
+        "last_name": "Summit",
+        "email": "john.summit@example.com"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User created successfully. The sys_id of the user is: d4627f1583293e108f2298c6feaad315",
+      "user_id": "d4627f1583293e108f2298c6feaad315",
+      "user_name": "john_summit",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "verification",
+          "newvalue": "12c34f0deb6001006a668c505206fefd",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "d4627f1583293e108f2298c6feaad315",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_user",
+          "newvalue": "d4627f1583293e108f2298c6feaad315",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "0",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "status",
+          "newvalue": "2",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email_address",
+          "newvalue": "john.summit@example.com",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "newvalue": "Summit",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "John Summit",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "d4627f1583293e108f2298c6feaad315",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "Email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "hashed_user_id",
+          "newvalue": "bf94f09ec54c1f729550ed62082c944b670c02630f00e4a4e049f0ef4a680c87",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "sys_user",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "primary_email",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "newvalue": "john.summit@example.com",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "newvalue": "faculty",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "identity_type",
+          "newvalue": "unclassified",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Primary email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "newvalue": "2",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "newvalue": "John",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "newvalue": "john_summit",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 32,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 32,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "pwd_enrollment_snapshot",
+          "sys_user",
+          "cmn_notif_device",
+          "u_user_group_clearance"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_140",
+        "model": "ThinkStation S20",
+        "environment": "Staging",
+        "assigned_to": "d4627f1583293e108f2298c6feaad315"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Hardware asset created successfully. The sys_id of the asset is: a362ff1583293e108f2298c6feaad308",
+      "asset_id": "a362ff1583293e108f2298c6feaad308",
+      "asset_tag": "ASSET_140"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "date",
+          "newvalue": "2025-11-30",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "a362ff1583293e108f2298c6feaad308",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset",
+          "newvalue": "a362ff1583293e108f2298c6feaad308",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "newvalue": "500",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "currency",
+          "newvalue": "USD",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "pending",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_id",
+          "newvalue": "a362ff1583293e108f2298c6feaad308",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "one-time",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "currency",
+          "newvalue": "USD",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "newvalue": "EXP0010355",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "newvalue": "500",
+          "tablename": "fx_currency_instance",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "currency",
+          "newvalue": "USD",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "newvalue": "500",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_id",
+          "newvalue": "a362ff1583293e108f2298c6feaad308",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "d4627f1583293e108f2298c6feaad315",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_currency",
+          "newvalue": "USD",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "newvalue": "0",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "newvalue": "0",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "newvalue": "Warranty Registration Fee",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_currency",
+          "newvalue": "USD",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "fm_expense_line",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "newvalue": "500",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "d4627f1583293e108f2298c6feaad315",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "newvalue": "500",
+          "tablename": "fx_currency_instance",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "reference_currency",
+          "newvalue": "USD",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "fm_expense_line",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "newvalue": "0",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_table",
+          "newvalue": "alm_hardware",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance",
+          "newvalue": "3",
+          "tablename": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "newvalue": "500",
+          "tablename": "fm_expense_line",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "amount",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "newvalue": "EXP0010356",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "fm_expense_line",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "pending",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "date",
+          "newvalue": "2025-11-30",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "amount",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "one-time",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "alm_hardware",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_table",
+          "newvalue": "alm_hardware",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "cost",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "8472ff1583293e108f2298c6feaad3a2",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "newvalue": "500",
+          "tablename": "fm_expense_line",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "asset",
+          "newvalue": "a362ff1583293e108f2298c6feaad308",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "newvalue": "500",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "fm_expense_line",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "4072ff1583293e108f2298c6feaad32e",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "newvalue": "0",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "newvalue": "Initial Setup Fee (15%)",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "newvalue": "d4627f1583293e108f2298c6feaad315",
+          "tablename": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "fm_expense_line",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_table",
+          "newvalue": "alm_hardware",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "newvalue": "0c43b858c611227501522de20c61ac75",
+          "tablename": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "amount",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "newvalue": "Automatically generated expense line for creation of asset",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "newvalue": "1",
+          "tablename": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "a362bf1583293e108f2298c6feaad3c9",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset",
+          "newvalue": "a362ff1583293e108f2298c6feaad308",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "newvalue": "EXP0010354",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "newvalue": "0",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "date",
+          "newvalue": "2025-11-30",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_name",
+          "newvalue": "ASSET_140 - Lenovo ThinkStation S20",
+          "tablename": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "currency",
+          "newvalue": "USD",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_id",
+          "newvalue": "a362ff1583293e108f2298c6feaad308",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "fm_expense_line",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_environment",
+          "newvalue": "2",
+          "tablename": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "newvalue": "0",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "d4627f1583293e108f2298c6feaad315",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset_tag",
+          "newvalue": "ASSET_140",
+          "tablename": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "processed",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_currency",
+          "newvalue": "USD",
+          "tablename": "fx_currency_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "newvalue": "0",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "one-time",
+          "tablename": "fm_expense_line",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "newvalue": "0",
+          "tablename": "alm_hardware",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 76,
+        "num_modified_entries": 4,
+        "num_deleted_entries": 0,
+        "num_created_entries": 72,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "alm_hardware",
+          "fm_expense_line",
+          "fx_currency_instance"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Group"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Group created successfully",
+      "group_id": "6e72335583293e108f2298c6feaad3a9",
+      "group_name": "Applied Research Group",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "5",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_group",
+          "newvalue": "6e72335583293e108f2298c6feaad3a9",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Applied Research Group",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_table",
+          "newvalue": "sys_user_group",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "live_feed",
+          "newvalue": "0",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_id",
+          "newvalue": "6e72335583293e108f2298c6feaad3a9",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "dm_display",
+          "newvalue": "1",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "metric_type",
+          "newvalue": "ee910ea7bf2201007a6d257b3f07398c",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "include_members",
+          "newvalue": "0",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "exclude_manager",
+          "newvalue": "0",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Applied Research Group",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 13,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 13,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "sys_user_group",
+          "asmt_assessable_record",
+          "u_user_group_clearance"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_group_clearance",
+      "parameters": {
+        "group_id": "6e72335583293e108f2298c6feaad3a9",
+        "clearance_level": "3"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Group clearance updated successfully",
+      "group_id": "6e72335583293e108f2298c6feaad3a9",
+      "group_name": null,
+      "clearance_level": 3
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "3",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": "5"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 0,
+        "num_created_entries": 0,
+        "operation_type": [],
+        "tables_modified": [
+          "u_user_group_clearance"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Engineers"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Group created successfully",
+      "group_id": "c992f35583293e108f2298c6feaad3f1",
+      "group_name": "Applied Research Engineers",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "topic",
+          "newvalue": "HeartbeatProbe",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "newvalue": "0",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "agent",
+          "newvalue": "mid.server.*",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "queue",
+          "newvalue": "output",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sequence",
+          "newvalue": "19ad6aa16da0000001",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "processed",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "processed",
+          "newvalue": "2025-11-30 21:27:42",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_group",
+          "newvalue": "c992f35583293e108f2298c6feaad3f1",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "5",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_id",
+          "newvalue": "c992f35583293e108f2298c6feaad3f1",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Applied Research Engineers",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "live_feed",
+          "newvalue": "0",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "metric_type",
+          "newvalue": "ee910ea7bf2201007a6d257b3f07398c",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "dm_display",
+          "newvalue": "1",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Applied Research Engineers",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "include_members",
+          "newvalue": "0",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_table",
+          "newvalue": "sys_user_group",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "exclude_manager",
+          "newvalue": "0",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 21,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 21,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "asmt_assessable_record",
+          "sys_user_group",
+          "ecc_queue",
+          "u_user_group_clearance"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "6e72335583293e108f2298c6feaad3a9",
+        "members": [
+          "sys_id:d4627f1583293e108f2298c6feaad315"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "All members added to the group successfully",
+      "group_id": "6e72335583293e108f2298c6feaad3a9",
+      "group_name": null,
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "3",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "group",
+          "newvalue": "6e72335583293e108f2298c6feaad3a9",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "d4627f1583293e108f2298c6feaad315",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 3,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 0,
+        "num_created_entries": 2,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "sys_user_grmember",
+          "u_user_group_clearance"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "c992f35583293e108f2298c6feaad3f1",
+        "parent": "6e72335583293e108f2298c6feaad3a9"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Group updated successfully",
+      "group_id": "c992f35583293e108f2298c6feaad3f1",
+      "group_name": "Applied Research Engineers",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "parent",
+          "newvalue": "6e72335583293e108f2298c6feaad3a9",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 1,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "sys_user_group"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_group_clearance",
+      "parameters": {
+        "group_id": "c992f35583293e108f2298c6feaad3f1",
+        "clearance_level": "2"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Group clearance updated successfully",
+      "group_id": "c992f35583293e108f2298c6feaad3f1",
+      "group_name": null,
+      "clearance_level": 2
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "2",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": "5"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 0,
+        "num_created_entries": 0,
+        "operation_type": [],
+        "tables_modified": [
+          "u_user_group_clearance"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "6e72335583293e108f2298c6feaad3a9",
+        "members": [
+          "sys_id:d4627f1583293e108f2298c6feaad315"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "All members removed from the group successfully",
+      "group_id": "6e72335583293e108f2298c6feaad3a9",
+      "group_name": null,
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "DELETED",
+          "newvalue": "DELETED",
+          "tablename": "sys_user_grmember",
+          "oldvalue": "DELETED"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 1,
+        "num_created_entries": 0,
+        "operation_type": [
+          "delete",
+          "get"
+        ],
+        "tables_modified": [
+          "sys_user_grmember"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "c992f35583293e108f2298c6feaad3f1",
+        "members": [
+          "sys_id:d4627f1583293e108f2298c6feaad315"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "All members added to the group successfully",
+      "group_id": "c992f35583293e108f2298c6feaad3f1",
+      "group_name": null,
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "fragment",
+          "newvalue": "0",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "e79d1bb053203200edf6296906dc3469",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "occupants",
+          "newvalue": "30",
+          "tablename": "jrobin_shard",
+          "oldvalue": "29"
+        },
+        {
+          "fieldname": "position",
+          "newvalue": "29",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "snc_mi",
+          "newvalue": "5fe15a93831132108f2298c6feaad3b1",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "fragment",
+          "newvalue": "0",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "shard",
+          "newvalue": "0",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pattern",
+          "newvalue": "f6d27f5583293e108f2298c6feaad3a3",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "position",
+          "newvalue": "29",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "snc_mi",
+          "newvalue": "5fe15a93831132108f2298c6feaad3b1",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "49ed9bb053203200edf6296906dc3492",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "occupants",
+          "newvalue": "30",
+          "tablename": "jrobin_shard",
+          "oldvalue": "29"
+        },
+        {
+          "fieldname": "shard",
+          "newvalue": "0",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pattern",
+          "newvalue": "f6d27f5583293e108f2298c6feaad3a3",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "newvalue": "",
+          "tablename": "alm_hardware",
+          "oldvalue": "d4627f1583293e108f2298c6feaad315"
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "2",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": "3"
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "d4627f1583293e108f2298c6feaad315",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "newvalue": "c992f35583293e108f2298c6feaad3f1",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 18,
+        "num_modified_entries": 3,
+        "num_deleted_entries": 0,
+        "num_created_entries": 14,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "sys_user_grmember",
+          "alm_hardware",
+          "jrobin_shard_location",
+          "u_user_group_clearance",
+          "jrobin_shard"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "c992f35583293e108f2298c6feaad3f1",
+        "members": [
+          "sys_id:d4627f1583293e108f2298c6feaad315"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "All members removed from the group successfully",
+      "group_id": "c992f35583293e108f2298c6feaad3f1",
+      "group_name": null,
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "DELETED",
+          "newvalue": "DELETED",
+          "tablename": "sys_user_grmember",
+          "oldvalue": "DELETED"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 1,
+        "num_created_entries": 0,
+        "operation_type": [
+          "delete",
+          "get"
+        ],
+        "tables_modified": [
+          "sys_user_grmember"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "6e72335583293e108f2298c6feaad3a9",
+        "members": [
+          "sys_id:d4627f1583293e108f2298c6feaad315"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "All members added to the group successfully",
+      "group_id": "6e72335583293e108f2298c6feaad3a9",
+      "group_name": null,
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "3",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": "2"
+        },
+        {
+          "fieldname": "group",
+          "newvalue": "6e72335583293e108f2298c6feaad3a9",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "d4627f1583293e108f2298c6feaad315",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 3,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 0,
+        "num_created_entries": 2,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "sys_user_grmember",
+          "u_user_group_clearance"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_hardware_asset",
+      "parameters": {
+        "asset_id": "a362ff1583293e108f2298c6feaad308",
+        "assigned_to": "d4627f1583293e108f2298c6feaad315"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Hardware asset updated successfully",
+      "asset_id": "a362ff1583293e108f2298c6feaad308",
+      "asset_tag": "ASSET_140"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "assigned_to",
+          "newvalue": "d4627f1583293e108f2298c6feaad315",
+          "tablename": "alm_hardware",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 1,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "alm_hardware"
+        ]
+      }
+    }
+  }
+]

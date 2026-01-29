@@ -1,0 +1,100 @@
+{
+  "trajectory_file": "composite5.json",
+  "task_name": "composite5",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 7.472464084625244,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "July.August.022",
+        "first_name": "July",
+        "last_name": "August",
+        "email": "july.august@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Awesome Group",
+        "description": "A group of awesome people",
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": null,
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "July.March.032",
+        "first_name": "July",
+        "last_name": "March",
+        "email": "july.march@example.com",
+        "title": "Software Engineer",
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": "16ff753837d0200044e0bfc8bcbe5d5f",
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Office chair broken",
+        "description": "The office chairs are broken and people have to sit on the floor",
+        "caller_id": null,
+        "category": "Inquiry / Help",
+        "subcategory": null,
+        "priority": "1",
+        "impact": "1",
+        "urgency": "1",
+        "assigned_to": "382b29f1c390b2107bd371edd40131cb",
+        "assignment_group": null,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026904",
+        "short_description": null,
+        "description": null,
+        "state": null,
+        "category": null,
+        "subcategory": null,
+        "priority": null,
+        "impact": null,
+        "urgency": null,
+        "assigned_to": "3c6aedfdc350b2107bd371edd401316a",
+        "assignment_group": null,
+        "work_notes": null,
+        "close_notes": null,
+        "close_code": null
+      }
+    }
+  ]
+}

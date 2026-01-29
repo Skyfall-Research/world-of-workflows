@@ -1,0 +1,406 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:17:01.232670",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0008.json",
+    "k": 6,
+    "total_actions_predicted": 6,
+    "total_states_generated": 6
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "IT Service Desk",
+        "description": "Primary service desk group for IT support and incident management",
+        "manager": "admin",
+        "type": "Service Desk",
+        "email": "servicedesk@company.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "IT Service Desk",
+        "description": "Primary service desk group for IT support, incident management, and request fulfillment",
+        "manager": "system",
+        "type": "Support",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "d625dccec0a8016700a222a0f7900d06",
+        "description": "Hardware Asset Management and Support Group",
+        "manager": "admin",
+        "type": "Support",
+        "email": "hardware.support@company.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "d625dccec0a8016700a222a0f7900d06",
+        "members": [
+          "admin",
+          "system",
+          "abel.tuter",
+          "beth.anglin"
+        ]
+      }
+    },
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "GroupAssetUtils",
+        "script": "var GroupAssetUtils = Class.create();\nGroupAssetUtils.prototype = {\n    initialize: function() {\n    },\n\n    getGroupAssets: function(groupId) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('support_group', groupId);\n        gr.query();\n        while (gr.next()) {\n            assets.push({\n                sys_id: gr.sys_id.toString(),\n                asset_tag: gr.asset_tag.toString(),\n                display_name: gr.display_name.toString()\n            });\n        }\n        return assets;\n    },\n\n    assignAssetToGroup: function(assetId, groupId) {\n        var gr = new GlideRecord('alm_asset');\n        if (gr.get(assetId)) {\n            gr.support_group = groupId;\n            gr.update();\n            return true;\n        }\n        return false;\n    },\n\n    type: 'GroupAssetUtils'\n};",
+        "description": "Utility script for managing assets assigned to the Service Desk group d625dccec0a8016700a222a0f7900d06",
+        "api_name": "global.GroupAssetUtils",
+        "client_callable": false,
+        "active": true,
+        "access": "public"
+      }
+    },
+    {
+      "tool_name": "delete_script_include",
+      "parameters": {
+        "script_include_id": "c4e5d5e6c321321024163942b4013161"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "IT Service Desk",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Primary service desk group for IT support and incident management",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user_group",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "sys_user_group",
+          "newvalue": "Service Desk",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user_group",
+          "newvalue": "servicedesk@company.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user_group",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user_group",
+          "newvalue": "/",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Primary service desk group for IT support, incident management, and request fulfillment",
+          "oldvalue": "Primary service desk group for IT support and incident management"
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user_group",
+          "newvalue": "system",
+          "oldvalue": "6816f79cc0a8016401c5a33be04be441"
+        },
+        {
+          "fieldname": "type",
+          "tablename": "sys_user_group",
+          "newvalue": "Support",
+          "oldvalue": "Service Desk"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user_group",
+          "newvalue": "system",
+          "oldvalue": "6816f79cc0a8016401c5a33be04be441"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Hardware Asset Management and Support Group",
+          "oldvalue": "Primary service desk group for IT support, incident management, and request fulfillment"
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user_group",
+          "newvalue": "hardware.support@company.com",
+          "oldvalue": "servicedesk@company.com"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "2",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user_group",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": "system"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:08",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_user_grmember",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "d625dccec0a8016700a222a0f7900d06",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_grmember",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_user_grmember",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "system",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "d625dccec0a8016700a222a0f7900d06",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_grmember",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_user_grmember",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "abel.tuter",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "d625dccec0a8016700a222a0f7900d06",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_grmember",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_user_grmember",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "beth.anglin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "d625dccec0a8016700a222a0f7900d06",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_grmember",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:11",
+          "oldvalue": "2025-09-25 20:51:08"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_script_include",
+          "newvalue": "GroupAssetUtils",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "script",
+          "tablename": "sys_script_include",
+          "newvalue": "var GroupAssetUtils = Class.create();\nGroupAssetUtils.prototype = {\n    initialize: function() {\n    },\n\n    getGroupAssets: function(groupId) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('support_group', groupId);\n        gr.query();\n        while (gr.next()) {\n            assets.push({\n                sys_id: gr.sys_id.toString(),\n                asset_tag: gr.asset_tag.toString(),\n                display_name: gr.display_name.toString()\n            });\n        }\n        return assets;\n    },\n\n    assignAssetToGroup: function(assetId, groupId) {\n        var gr = new GlideRecord('alm_asset');\n        if (gr.get(assetId)) {\n            gr.support_group = groupId;\n            gr.update();\n            return true;\n        }\n        return false;\n    },\n\n    type: 'GroupAssetUtils'\n};",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_script_include",
+          "newvalue": "Utility script for managing assets assigned to the Service Desk group d625dccec0a8016700a222a0f7900d06",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "api_name",
+          "tablename": "sys_script_include",
+          "newvalue": "global.GroupAssetUtils",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "client_callable",
+          "tablename": "sys_script_include",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_script_include",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "access",
+          "tablename": "sys_script_include",
+          "newvalue": "public",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_script_include",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_script_include",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:13",
+          "oldvalue": "2025-09-25 20:51:11"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_script_include",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_script_include",
+          "newvalue": "0",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_script_include",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": "6816f79cc0a8016401c5a33be04be441"
+        }
+      ]
+    }
+  ]
+}

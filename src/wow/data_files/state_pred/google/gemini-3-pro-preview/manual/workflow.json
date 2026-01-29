@@ -1,0 +1,376 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T07:17:48.041752",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/workflow.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_workflow",
+      "parameters": {
+        "name": "GPU Order Workflow",
+        "description": "Workflow to order GPUs"
+      }
+    },
+    {
+      "tool_name": "update_workflow",
+      "parameters": {
+        "workflow_id": "f17306e9c3d832107bd371edd4013119",
+        "description": "Workflow to order GPUs, temporarily disabled",
+        "active": false
+      }
+    },
+    {
+      "tool_name": "add_workflow_activity",
+      "parameters": {
+        "workflow_version_id": "fff3f5a2eb113200c2b9666cd206fecf",
+        "name": "Change Review Process",
+        "activity_type": "approval"
+      }
+    },
+    {
+      "tool_name": "update_workflow_activity",
+      "parameters": {
+        "activity_id": "40758a6dc3d832107bd371edd4013127",
+        "name": "Knowledge Review Workflow"
+      }
+    },
+    {
+      "tool_name": "delete_workflow_activity",
+      "parameters": {
+        "activity_id": "40758a6dc3d832107bd371edd4013127"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "access",
+          "tablename": "wf_workflow",
+          "newvalue": "All application scopes",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_workflow",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "wf_workflow",
+          "newvalue": "Workflow to order GPUs",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "template",
+          "tablename": "wf_workflow",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_workflow",
+          "newvalue": "4f3c1d2e5b6a70891234567890abcdef",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_workflow",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_workflow",
+          "newvalue": "GPU Order Workflow",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:50:57",
+          "oldvalue": "2025-09-25 20:50:55"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "wf_workflow",
+          "newvalue": "Workflow to order GPUs, temporarily disabled",
+          "oldvalue": "Workflow to order GPUs"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "Change Review Process",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_version",
+          "tablename": "wf_activity",
+          "newvalue": "fff3f5a2eb113200c2b9666cd206fecf",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_activity",
+          "newvalue": "a2b4c6d8e0f24681a3c5d7e9f1a3b5c7",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_definition",
+          "tablename": "wf_activity",
+          "newvalue": "cb414100a0a0b0600c01d5102570086",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "x",
+          "tablename": "wf_activity",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "y",
+          "tablename": "wf_activity",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_condition",
+          "newvalue": "Approved",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity",
+          "tablename": "wf_condition",
+          "newvalue": "a2b4c6d8e0f24681a3c5d7e9f1a3b5c7",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_condition",
+          "newvalue": "b3c5d7e9f1a3b5c7a2b4c6d8e0f24681",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "condition_type",
+          "tablename": "wf_condition",
+          "newvalue": "Standard",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_positive",
+          "tablename": "wf_condition",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "wf_condition",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_condition",
+          "newvalue": "Rejected",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity",
+          "tablename": "wf_condition",
+          "newvalue": "a2b4c6d8e0f24681a3c5d7e9f1a3b5c7",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_condition",
+          "newvalue": "c4d6e8f0a2b4c6d8e0f24681a3c5d7e9",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "condition_type",
+          "tablename": "wf_condition",
+          "newvalue": "Standard",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_positive",
+          "tablename": "wf_condition",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "wf_condition",
+          "newvalue": "200",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:10",
+          "oldvalue": "2025-09-25 20:51:07"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:15",
+          "oldvalue": "2025-09-25 20:51:12"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "Knowledge Review Workflow",
+          "oldvalue": "Change Review Process"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:10"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:17",
+          "oldvalue": "2025-09-25 20:51:15"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_condition",
+          "newvalue": "",
+          "oldvalue": "Always"
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_condition",
+          "newvalue": "",
+          "oldvalue": "c5d7e9f1a3b5c7a2b4c6d8e0f24681a3"
+        },
+        {
+          "fieldname": "activity",
+          "tablename": "wf_condition",
+          "newvalue": "",
+          "oldvalue": "40758a6dc3d832107bd371edd4013127"
+        },
+        {
+          "fieldname": "condition_type",
+          "tablename": "wf_condition",
+          "newvalue": "",
+          "oldvalue": "Standard"
+        },
+        {
+          "fieldname": "is_positive",
+          "tablename": "wf_condition",
+          "newvalue": "",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "order",
+          "tablename": "wf_condition",
+          "newvalue": "",
+          "oldvalue": "100"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "Log Status"
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "40758a6dc3d832107bd371edd4013127"
+        },
+        {
+          "fieldname": "workflow_version",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "fff3f5a2eb113200c2b9666cd206fecf"
+        },
+        {
+          "fieldname": "activity_definition",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "cb414100a0a0b0600c01d5102570086"
+        },
+        {
+          "fieldname": "x",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "300"
+        },
+        {
+          "fieldname": "y",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "300"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:20",
+          "oldvalue": "2025-09-25 20:51:17"
+        }
+      ]
+    }
+  ]
+}

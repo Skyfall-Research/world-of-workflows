@@ -1,0 +1,43 @@
+{
+  "trajectory_file": "0002.json",
+  "task_name": "0002",
+  "total_steps": 6,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 3.888085126876831,
+  "predictions": [
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "b4241166c321321024163942b4013178",
+        "roles": [
+          "282bf1fac6112285017366cb5f867469"
+        ]
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "IT Support",
+        "description": "IT Support team responsible for incident management, service desk operations, end-user technical support, and change management",
+        "type": "support"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "IT Support",
+        "description": "IT Support team responsible for incident management, service desk operations, end-user technical support, and change management",
+        "manager": "b4241166c321321024163942b4013178",
+        "email": "itsupport-team@company.com",
+        "type": "service_desk"
+      }
+    }
+  ]
+}

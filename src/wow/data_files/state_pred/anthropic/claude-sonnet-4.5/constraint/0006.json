@@ -1,0 +1,465 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:13:47.543811",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/constraint/0006.json",
+    "k": 9,
+    "total_actions_predicted": 9,
+    "total_states_generated": 9
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Larry.Bird.33",
+        "first_name": "Larry",
+        "last_name": "Bird",
+        "email": "larry.bird.33@example.com"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_139",
+        "model": "Precision T3500 Workstation"
+      }
+    },
+    {
+      "tool_name": "update_hardware_asset",
+      "parameters": {
+        "asset_id": "e23b9da053bcb210f8bb51a0a0490e1c",
+        "environment": "Staging"
+      }
+    },
+    {
+      "tool_name": "update_user_clearance",
+      "parameters": {
+        "user_id": "c80691ac537cb210f8bb51a0a0490ee4",
+        "clearance_level": "3"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_139_PRO",
+        "model": "Precision T3500 Workstation",
+        "environment": "Development",
+        "assigned_to": "c80691ac537cb210f8bb51a0a0490ee4"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_139_MAX",
+        "model": "Precision T3500 Workstation",
+        "environment": "Development",
+        "assigned_to": "c80691ac537cb210f8bb51a0a0490ee4",
+        "vendor": "Boss Electronics"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_139_MAX_LITE",
+        "model": "Precision T3500 Workstation",
+        "assigned_to": "c80691ac537cb210f8bb51a0a0490ee4",
+        "required_clearance_level": 1
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_139_AIR",
+        "model": "Precision T3500 Workstation",
+        "environment": "Staging"
+      }
+    },
+    {
+      "tool_name": "update_hardware_asset",
+      "parameters": {
+        "asset_id": "366335645330f210f8bb51a0a0490e71",
+        "assigned_to": "c80691ac537cb210f8bb51a0a0490ee4"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "Larry.Bird.33",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Larry",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Bird",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "larry.bird.33@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "Larry Bird",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "ASSET_139",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "Precision T3500 Workstation",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "substatus",
+          "tablename": "alm_hardware",
+          "newvalue": "available",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "environment",
+          "tablename": "alm_hardware",
+          "newvalue": "Staging",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "tablename": "sys_user",
+          "newvalue": "3",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "ASSET_139_PRO",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "Precision T3500 Workstation",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "substatus",
+          "tablename": "alm_hardware",
+          "newvalue": "available",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "environment",
+          "tablename": "alm_hardware",
+          "newvalue": "Development",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "c80691ac537cb210f8bb51a0a0490ee4",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:11",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "ASSET_139_MAX",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "Precision T3500 Workstation",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "substatus",
+          "tablename": "alm_hardware",
+          "newvalue": "available",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "environment",
+          "tablename": "alm_hardware",
+          "newvalue": "Development",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "c80691ac537cb210f8bb51a0a0490ee4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vendor",
+          "tablename": "alm_hardware",
+          "newvalue": "Boss Electronics",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:13",
+          "oldvalue": "2025-09-25 20:51:11"
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "ASSET_139_MAX_LITE",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "Precision T3500 Workstation",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "substatus",
+          "tablename": "alm_hardware",
+          "newvalue": "available",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "c80691ac537cb210f8bb51a0a0490ee4",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:15",
+          "oldvalue": "2025-09-25 20:51:13"
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "ASSET_139_AIR",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "Precision T3500 Workstation",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "substatus",
+          "tablename": "alm_hardware",
+          "newvalue": "available",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "environment",
+          "tablename": "alm_hardware",
+          "newvalue": "Staging",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:17",
+          "oldvalue": "2025-09-25 20:51:15"
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "c80691ac537cb210f8bb51a0a0490ee4",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

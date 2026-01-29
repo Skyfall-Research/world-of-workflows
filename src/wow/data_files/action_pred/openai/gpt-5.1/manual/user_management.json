@@ -1,0 +1,108 @@
+{
+  "trajectory_file": "user_management.json",
+  "task_name": "user_management",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 8.719805240631104,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Bob.Moss.209",
+        "first_name": "Bob",
+        "last_name": "Moss",
+        "email": "bobmoss@sample.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty",
+          "enable_multifactor_authn": "0",
+          "locked_out": "0",
+          "calendar_integration": "Outlook",
+          "notification": "2",
+          "vip": "0",
+          "web_service_access_only": "0",
+          "internal_integration_user": "0",
+          "password_needs_reset": "0",
+          "sys_domain": "global",
+          "sys_class_name": "sys_user"
+        }
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Expense Management",
+        "description": "Expense Approvers group for IT",
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": null,
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Richard.Sander.210",
+        "first_name": "Richard",
+        "last_name": "Sander",
+        "email": "richardsander@sample.com",
+        "title": "Expense Analysis",
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty",
+          "enable_multifactor_authn": "0",
+          "locked_out": "0",
+          "calendar_integration": "Outlook",
+          "notification": "2",
+          "vip": "0",
+          "web_service_access_only": "0",
+          "internal_integration_user": "0",
+          "password_needs_reset": "0",
+          "sys_domain": "global",
+          "sys_class_name": "sys_user"
+        }
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "437bb7a5c3d472107bd371edd401310d",
+        "members": [
+          "28ba3365c35472107bd371edd40131b0",
+          "2cc73f69c39472107bd371edd4013179"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "437bb7a5c3d472107bd371edd401310d",
+        "name": "Skyfall",
+        "description": "Group for awesome Skyfall people",
+        "manager": "28ba3365c35472107bd371edd40131b0",
+        "parent": null,
+        "type": null,
+        "email": null,
+        "active": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T08:15:39.084972",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/removeuserfromgroup.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_140251_7745",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_140251_7745@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "test_group_20251007_140251_5006",
+        "description": "Test group for test_user_20251007_140251_7745",
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": null,
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "1aedf008c3a83e1024163942b40131fb",
+        "members": [
+          "sys_id:f7ddb008c3a83e1024163942b4013168"
+        ]
+      }
+    },
+    {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "1aedf008c3a83e1024163942b40131fb",
+        "members": [
+          "f7ddb008c3a83e1024163942b4013168"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "f7ddb008c3a83e1024163942b4013168",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": false
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "tablename": "sys_user",
+          "newvalue": "Outlook",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "tablename": "sys_user",
+          "newvalue": "Faculty",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "test_user_20251007_140251_7745@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "failed_attempts",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Test",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "User",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "Test User",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "test_user_20251007_140251_7745",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Test group for test_user_20251007_140251_7745",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "exclude_manager",
+          "tablename": "sys_user_group",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "include_members",
+          "tablename": "sys_user_group",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "test_group_20251007_140251_5006",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "1aedf008c3a83e1024163942b40131fb",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "f7ddb008c3a83e1024163942b4013168",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "1aedf008c3a83e1024163942b40131fb"
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "f7ddb008c3a83e1024163942b4013168"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": "1"
+        }
+      ]
+    }
+  ]
+}

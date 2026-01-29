@@ -1,0 +1,253 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T02:50:42.166734",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/constraint/0007.json",
+    "k": 10,
+    "total_actions_predicted": 10,
+    "total_states_generated": 10
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "John.Summit.123",
+        "first_name": "John",
+        "last_name": "Summit",
+        "email": "john.summit.123@example.com",
+        "clearance_level": 3
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_140",
+        "model": "Precision T3500 Workstation",
+        "environment": "Staging",
+        "assigned_to": "0529b96c5330f210f8bb51a0a0490eef"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Group",
+        "description": "Group for applied research"
+      }
+    },
+    {
+      "tool_name": "update_group_clearance",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "clearance_level": "3"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Engineers",
+        "description": "Group for applied research engineers"
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "members": [
+          "sys_id:0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "79e06d3c53303210f8bb51a0a0490eee",
+        "parent": "7cbd95f053303210f8bb51a0a0490ef0"
+      }
+    },
+    {
+      "tool_name": "update_group_clearance",
+      "parameters": {
+        "group_id": "79e06d3c53303210f8bb51a0a0490eee",
+        "clearance_level": "2"
+      }
+    },
+    {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "members": [
+          "sys_id:0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "79e06d3c53303210f8bb51a0a0490eee",
+        "members": [
+          "sys_id:0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "John.Summit.123",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "John",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Summit",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "john.summit.123@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "Applied Research Group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Group for applied research",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "Applied Research Engineers",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Group for applied research engineers",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "0529b96c5330f210f8bb51a0a0490eef",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "7cbd95f053303210f8bb51a0a0490ef0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "parent",
+          "tablename": "sys_user_group",
+          "newvalue": "7cbd95f053303210f8bb51a0a0490ef0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "0529b96c5330f210f8bb51a0a0490eef"
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "7cbd95f053303210f8bb51a0a0490ef0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "0529b96c5330f210f8bb51a0a0490eef",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "79e06d3c53303210f8bb51a0a0490eee",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

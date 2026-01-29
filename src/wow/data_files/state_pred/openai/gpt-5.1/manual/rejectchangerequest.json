@@ -1,0 +1,92 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T03:01:46.663410",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/rejectchangerequest.json",
+    "k": 3,
+    "total_actions_predicted": 3,
+    "total_states_generated": 3
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_change_request",
+      "parameters": {
+        "short_description": "Test Change Request 20251007_140013",
+        "description": "This is a test change request created at 20251007_140013 for testing purposes.",
+        "type": "normal",
+        "risk": "Low",
+        "impact": "Low",
+        "category": "General",
+        "requested_by": null,
+        "assignment_group": null,
+        "start_date": null,
+        "end_date": null,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "submit_change_for_approval",
+      "parameters": {
+        "change_id": "d94d38c4c3a83e1024163942b401312c",
+        "approval_comments": "Change request submitted for approval at 20251007_140013"
+      }
+    },
+    {
+      "tool_name": "reject_change",
+      "parameters": {
+        "change_id": "d94d38c4c3a83e1024163942b401312c",
+        "approver_id": null,
+        "rejection_reason": "Change request rejected at 20251007_140013 for testing purposes - insufficient documentation"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "phase_state",
+          "tablename": "change_request",
+          "newvalue": "Approved",
+          "oldvalue": "Open"
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "requested",
+          "oldvalue": "not requested"
+        },
+        {
+          "fieldname": "work_notes",
+          "tablename": "change_request",
+          "newvalue": "Change request submitted for approval at 20251007_140013",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "rejected",
+          "oldvalue": "requested"
+        },
+        {
+          "fieldname": "phase_state",
+          "tablename": "change_request",
+          "newvalue": "Rejected",
+          "oldvalue": "Approved"
+        },
+        {
+          "fieldname": "work_notes",
+          "tablename": "change_request",
+          "newvalue": "Change request rejected at 20251007_140013 for testing purposes - insufficient documentation",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        }
+      ]
+    }
+  ]
+}

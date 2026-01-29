@@ -1,0 +1,80 @@
+{
+  "trajectory_file": "incident2.json",
+  "task_name": "incident2",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 5.725769996643066,
+  "predictions": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "broken AC",
+        "description": null,
+        "caller_id": null,
+        "category": null,
+        "subcategory": null,
+        "priority": null,
+        "impact": null,
+        "urgency": null,
+        "assigned_to": null,
+        "assignment_group": null,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "add_comment",
+      "parameters": {
+        "incident_id": "INC0026902",
+        "comment": "AC is not working and the room is very hot",
+        "is_work_note": false
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026902",
+        "short_description": null,
+        "description": null,
+        "state": null,
+        "category": null,
+        "subcategory": null,
+        "priority": "3",
+        "impact": "2",
+        "urgency": "2",
+        "assigned_to": null,
+        "assignment_group": null,
+        "work_notes": null,
+        "close_notes": null,
+        "close_code": null
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026902",
+        "short_description": null,
+        "description": null,
+        "state": null,
+        "category": null,
+        "subcategory": null,
+        "priority": null,
+        "impact": null,
+        "urgency": null,
+        "assigned_to": null,
+        "assignment_group": null,
+        "work_notes": null,
+        "close_notes": null,
+        "close_code": null
+      }
+    },
+    {
+      "tool_name": "resolve_incident",
+      "parameters": {
+        "incident_id": "INC0026902",
+        "resolution_code": "Duplicate",
+        "resolution_notes": "This is a duplicate incident"
+      }
+    }
+  ]
+}

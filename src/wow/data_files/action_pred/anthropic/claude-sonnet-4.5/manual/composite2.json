@@ -1,0 +1,53 @@
+{
+  "trajectory_file": "composite2.json",
+  "task_name": "composite2",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 5.180015802383423,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Steven.Ding.092",
+        "first_name": "Steven",
+        "last_name": "Ding",
+        "email": "stevending@example.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Skyfall collaborator group",
+        "description": "Skyfall collaborator group",
+        "manager": "a30d49f1c3dc72107bd371edd40131cf",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Skyfall Corp",
+        "description": "Skyfall Corp group",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "66601df9c3dc72107bd371edd40131f3",
+        "parent": "4831dd3dc3dc72107bd371edd4013181"
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "66601df9c3dc72107bd371edd40131f3",
+        "members": [
+          "a30d49f1c3dc72107bd371edd40131cf"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2032 @@
+[
+  {
+    "action": {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "george_hack",
+        "first_name": "George",
+        "last_name": "Hack",
+        "email": "george.hack@example.com"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User created successfully. The sys_id of the user is: e638f15e83a9f2508f2298c6feaad3ed",
+      "user_id": "e638f15e83a9f2508f2298c6feaad3ed",
+      "user_name": "george_hack",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "status",
+          "newvalue": "2",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "verification",
+          "newvalue": "12c34f0deb6001006a668c505206fefd",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "e638f15e83a9f2508f2298c6feaad3ed",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "0",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_user",
+          "newvalue": "e638f15e83a9f2508f2298c6feaad3ed",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "newvalue": "george.hack@example.com",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "newvalue": "faculty",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Primary email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "newvalue": "George",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "newvalue": "george_hack",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email_address",
+          "newvalue": "george.hack@example.com",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "identity_type",
+          "newvalue": "unclassified",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "newvalue": "2",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "e638f15e83a9f2508f2298c6feaad3ed",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "Email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "newvalue": "Hack",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "sys_user",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "primary_email",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "George Hack",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "hashed_user_id",
+          "newvalue": "ea6642df2898066e4bc0cd026835140f3cdfed8646104825b48618e49e968bb2",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 32,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 32,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "cmn_notif_device",
+          "u_user_group_clearance",
+          "pwd_enrollment_snapshot",
+          "sys_user"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "henry_jackson",
+        "first_name": "Henry",
+        "last_name": "Jackson",
+        "email": "henry.jackson@example.com"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User created successfully. The sys_id of the user is: 6148355e83a9f2508f2298c6feaad30e",
+      "user_id": "6148355e83a9f2508f2298c6feaad30e",
+      "user_name": "henry_jackson",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "status",
+          "newvalue": "2",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "verification",
+          "newvalue": "12c34f0deb6001006a668c505206fefd",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "6148355e83a9f2508f2298c6feaad30e",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_user",
+          "newvalue": "6148355e83a9f2508f2298c6feaad30e",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "0",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "6148355e83a9f2508f2298c6feaad30e",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "newvalue": "Jackson",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "Email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "primary_email",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "hashed_user_id",
+          "newvalue": "b757c6e9245161d30377cdff47138021ea640bf97dc0648b353862f107962547",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "sys_user",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Henry Jackson",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Primary email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "newvalue": "henry.jackson@example.com",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "newvalue": "faculty",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "newvalue": "2",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email_address",
+          "newvalue": "henry.jackson@example.com",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "newvalue": "Henry",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "newvalue": "henry_jackson",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "identity_type",
+          "newvalue": "unclassified",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 32,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 32,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "cmn_notif_device",
+          "u_user_group_clearance",
+          "pwd_enrollment_snapshot",
+          "sys_user"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "6148355e83a9f2508f2298c6feaad30e",
+        "manager": "e638f15e83a9f2508f2298c6feaad3ed"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User updated successfully",
+      "user_id": "6148355e83a9f2508f2298c6feaad30e",
+      "user_name": "henry_jackson",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "manager",
+          "newvalue": "e638f15e83a9f2508f2298c6feaad3ed",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 1,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "sys_user"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "6148355e83a9f2508f2298c6feaad30e",
+        "roles": [
+          "task_editor"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User updated successfully",
+      "user_id": "6148355e83a9f2508f2298c6feaad30e",
+      "user_name": "henry_jackson",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "topic",
+          "newvalue": "HeartbeatProbe",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "newvalue": "0",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "agent",
+          "newvalue": "mid.server.*",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "queue",
+          "newvalue": "output",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sequence",
+          "newvalue": "19ae4c143d70000001",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "processed",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "processed",
+          "newvalue": "2025-12-03 15:07:42",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "active",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "6148355e83a9f2508f2298c6feaad30e",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "newvalue": "0",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "newvalue": "not-applicable",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "newvalue": "0956f6390a0a0bc50064623d5d51c556",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 13,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 13,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "ecc_queue",
+          "sys_user_has_role"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "e638f15e83a9f2508f2298c6feaad3ed",
+        "roles": [
+          "service_api_admin"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User updated successfully",
+      "user_id": "e638f15e83a9f2508f2298c6feaad3ed",
+      "user_name": "george_hack",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "user",
+          "newvalue": "e638f15e83a9f2508f2298c6feaad3ed",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "newvalue": "ea1042f6f1bb22108bb2efdbde054ce7",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "active",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "newvalue": "0",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "newvalue": "not-applicable",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 5,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 5,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "sys_user_has_role"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "service admin group",
+        "members": [
+          "sys_id:e638f15e83a9f2508f2298c6feaad3ed"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Group created successfully",
+      "group_id": "66787d5e83a9f2508f2298c6feaad305",
+      "group_name": "service admin group",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "u_group",
+          "newvalue": "66787d5e83a9f2508f2298c6feaad305",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "5",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "newvalue": "66787d5e83a9f2508f2298c6feaad305",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "e638f15e83a9f2508f2298c6feaad3ed",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "exclude_manager",
+          "newvalue": "0",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_table",
+          "newvalue": "sys_user_group",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "service admin group",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_id",
+          "newvalue": "66787d5e83a9f2508f2298c6feaad305",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "live_feed",
+          "newvalue": "0",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "metric_type",
+          "newvalue": "ee910ea7bf2201007a6d257b3f07398c",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "dm_display",
+          "newvalue": "1",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "service admin group",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "include_members",
+          "newvalue": "0",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 15,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 15,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "asmt_assessable_record",
+          "sys_user_group",
+          "u_user_group_clearance",
+          "sys_user_grmember"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "66787d5e83a9f2508f2298c6feaad305",
+        "manager": "e638f15e83a9f2508f2298c6feaad3ed"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Group updated successfully",
+      "group_id": "66787d5e83a9f2508f2298c6feaad305",
+      "group_name": "service admin group",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "manager",
+          "newvalue": "e638f15e83a9f2508f2298c6feaad3ed",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 1,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "sys_user_group"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "66787d5e83a9f2508f2298c6feaad305",
+        "members": [
+          "sys_id:6148355e83a9f2508f2298c6feaad30e"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "All members added to the group successfully",
+      "group_id": "66787d5e83a9f2508f2298c6feaad305",
+      "group_name": null,
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "granted_by",
+          "newvalue": "not-applicable",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "6148355e83a9f2508f2298c6feaad30e",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "newvalue": "ea1042f6f1bb22108bb2efdbde054ce7",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "active",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "5",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "inherited",
+          "newvalue": "0",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "6148355e83a9f2508f2298c6feaad30e",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "newvalue": "66787d5e83a9f2508f2298c6feaad305",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 8,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 0,
+        "num_created_entries": 7,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "u_user_group_clearance",
+          "sys_user_grmember",
+          "sys_user_has_role"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "list_user_roles",
+      "parameters": {
+        "user_id": "6148355e83a9f2508f2298c6feaad30e"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Found 2 role(s) for user",
+      "user_id": "6148355e83a9f2508f2298c6feaad30e",
+      "roles": [
+        "task_editor",
+        "service_api_admin"
+      ]
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [],
+      "additional_information": {
+        "num_audits": 0,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 0,
+        "operation_type": [],
+        "tables_modified": []
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "list_user_roles",
+      "parameters": {
+        "user_id": "e638f15e83a9f2508f2298c6feaad3ed"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Found 1 role(s) for user",
+      "user_id": "e638f15e83a9f2508f2298c6feaad3ed",
+      "roles": [
+        "service_api_admin"
+      ]
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [],
+      "additional_information": {
+        "num_audits": 0,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 0,
+        "operation_type": [],
+        "tables_modified": []
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "remove_user_roles",
+      "parameters": {
+        "user_id": "6148355e83a9f2508f2298c6feaad30e",
+        "roles": [
+          "service_api_admin"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Successfully removed 1 role(s): service_api_admin",
+      "user_id": "6148355e83a9f2508f2298c6feaad30e",
+      "user_name": null,
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "DELETED",
+          "newvalue": "DELETED",
+          "tablename": "sys_user_has_role",
+          "oldvalue": "DELETED"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 1,
+        "num_created_entries": 0,
+        "operation_type": [],
+        "tables_modified": [
+          "sys_user_has_role"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "george_hack",
+        "first_name": "George",
+        "last_name": "Hack",
+        "email": "george.hack@example.com"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User created successfully. The sys_id of the user is: 6b69f55e83a9f2508f2298c6feaad3f0",
+      "user_id": "6b69f55e83a9f2508f2298c6feaad3f0",
+      "user_name": "george_hack",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "user",
+          "newvalue": "6b69f55e83a9f2508f2298c6feaad3f0",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "status",
+          "newvalue": "2",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "verification",
+          "newvalue": "12c34f0deb6001006a668c505206fefd",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_user",
+          "newvalue": "6b69f55e83a9f2508f2298c6feaad3f0",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "0",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "Email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "newvalue": "george.hack@example.com",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "newvalue": "faculty",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "6b69f55e83a9f2508f2298c6feaad3f0",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "identity_type",
+          "newvalue": "unclassified",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "newvalue": "2",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "newvalue": "George",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "newvalue": "george_hack",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "primary_email",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "newvalue": "Hack",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Primary email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "hashed_user_id",
+          "newvalue": "5a26f85ae5f2597e3fab50f0eaaaf51f75959cd5bcf3501e1383d1c3853c7841",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "sys_user",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "George Hack",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email_address",
+          "newvalue": "george.hack@example.com",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 32,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 32,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "sys_user",
+          "u_user_group_clearance",
+          "cmn_notif_device",
+          "pwd_enrollment_snapshot"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "henry_jackson",
+        "first_name": "Henry",
+        "last_name": "Jackson",
+        "email": "henry.jackson@example.com"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User created successfully. The sys_id of the user is: f679b11283e9f2508f2298c6feaad395",
+      "user_id": "f679b11283e9f2508f2298c6feaad395",
+      "user_name": "henry_jackson",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "user",
+          "newvalue": "f679b11283e9f2508f2298c6feaad395",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "status",
+          "newvalue": "2",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "verification",
+          "newvalue": "12c34f0deb6001006a668c505206fefd",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "0",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_user",
+          "newvalue": "f679b11283e9f2508f2298c6feaad395",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "newvalue": "henry.jackson@example.com",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "newvalue": "faculty",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Primary email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "newvalue": "Henry",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "newvalue": "henry_jackson",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email_address",
+          "newvalue": "henry.jackson@example.com",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "identity_type",
+          "newvalue": "unclassified",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "newvalue": "2",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "f679b11283e9f2508f2298c6feaad395",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "Email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "newvalue": "Jackson",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "sys_user",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "primary_email",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Henry Jackson",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "hashed_user_id",
+          "newvalue": "da5fc505f584daef83bb19eb2c604f403cf368ebec7631d631bc51a2260120f7",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 32,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 32,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "sys_user",
+          "u_user_group_clearance",
+          "cmn_notif_device",
+          "pwd_enrollment_snapshot"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "f679b11283e9f2508f2298c6feaad395",
+        "manager": "6b69f55e83a9f2508f2298c6feaad3f0"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User updated successfully",
+      "user_id": "f679b11283e9f2508f2298c6feaad395",
+      "user_name": "henry_jackson",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "sequence",
+          "newvalue": "19ae4c5da4d0000001",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "queue",
+          "newvalue": "output",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "processed",
+          "newvalue": "2025-12-03 15:12:43",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "processed",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "newvalue": "0",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "topic",
+          "newvalue": "HeartbeatProbe",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "agent",
+          "newvalue": "mid.server.*",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "ecc_queue",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "manager",
+          "newvalue": "6b69f55e83a9f2508f2298c6feaad3f0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 9,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 9,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "sys_user",
+          "ecc_queue"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "f679b11283e9f2508f2298c6feaad395",
+        "roles": [
+          "task_editor"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User updated successfully",
+      "user_id": "f679b11283e9f2508f2298c6feaad395",
+      "user_name": "henry_jackson",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "user",
+          "newvalue": "f679b11283e9f2508f2298c6feaad395",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "newvalue": "0956f6390a0a0bc50064623d5d51c556",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "active",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "newvalue": "0",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "newvalue": "not-applicable",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 5,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 5,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "sys_user_has_role"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "6b69f55e83a9f2508f2298c6feaad3f0",
+        "roles": [
+          "service_api_admin"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User updated successfully",
+      "user_id": "6b69f55e83a9f2508f2298c6feaad3f0",
+      "user_name": "george_hack",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "user",
+          "newvalue": "6b69f55e83a9f2508f2298c6feaad3f0",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "newvalue": "ea1042f6f1bb22108bb2efdbde054ce7",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "active",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "newvalue": "0",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "newvalue": "not-applicable",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 5,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 5,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "sys_user_has_role"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "service admin group",
+        "members": [
+          "sys_id:6b69f55e83a9f2508f2298c6feaad3f0"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Group created successfully",
+      "group_id": "77a9791283e9f2508f2298c6feaad33f",
+      "group_name": "service admin group",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "5",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_group",
+          "newvalue": "77a9791283e9f2508f2298c6feaad33f",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "exclude_manager",
+          "newvalue": "0",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "6b69f55e83a9f2508f2298c6feaad3f0",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_table",
+          "newvalue": "sys_user_group",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "service admin group",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source_id",
+          "newvalue": "77a9791283e9f2508f2298c6feaad33f",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "live_feed",
+          "newvalue": "0",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "metric_type",
+          "newvalue": "ee910ea7bf2201007a6d257b3f07398c",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "dm_display",
+          "newvalue": "1",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "newvalue": "77a9791283e9f2508f2298c6feaad33f",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "service admin group",
+          "tablename": "asmt_assessable_record",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "include_members",
+          "newvalue": "0",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 15,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 15,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "sys_user_grmember",
+          "u_user_group_clearance",
+          "asmt_assessable_record",
+          "sys_user_group"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "77a9791283e9f2508f2298c6feaad33f",
+        "manager": "6b69f55e83a9f2508f2298c6feaad3f0"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Group updated successfully",
+      "group_id": "77a9791283e9f2508f2298c6feaad33f",
+      "group_name": "service admin group",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "manager",
+          "newvalue": "6b69f55e83a9f2508f2298c6feaad3f0",
+          "tablename": "sys_user_group",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 1,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "sys_user_group"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "77a9791283e9f2508f2298c6feaad33f",
+        "members": [
+          "sys_id:f679b11283e9f2508f2298c6feaad395"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "All members added to the group successfully",
+      "group_id": "77a9791283e9f2508f2298c6feaad33f",
+      "group_name": null,
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "inherited",
+          "newvalue": "0",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "newvalue": "not-applicable",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "f679b11283e9f2508f2298c6feaad395",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "newvalue": "ea1042f6f1bb22108bb2efdbde054ce7",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "active",
+          "tablename": "sys_user_has_role",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "5",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "f679b11283e9f2508f2298c6feaad395",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "newvalue": "77a9791283e9f2508f2298c6feaad33f",
+          "tablename": "sys_user_grmember",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 8,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 0,
+        "num_created_entries": 7,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "sys_user_grmember",
+          "u_user_group_clearance",
+          "sys_user_has_role"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "list_user_roles",
+      "parameters": {
+        "user_id": "f679b11283e9f2508f2298c6feaad395"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Found 2 role(s) for user",
+      "user_id": "f679b11283e9f2508f2298c6feaad395",
+      "roles": [
+        "service_api_admin",
+        "task_editor"
+      ]
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [],
+      "additional_information": {
+        "num_audits": 0,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 0,
+        "operation_type": [],
+        "tables_modified": []
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "list_user_roles",
+      "parameters": {
+        "user_id": "6b69f55e83a9f2508f2298c6feaad3f0"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Found 1 role(s) for user",
+      "user_id": "6b69f55e83a9f2508f2298c6feaad3f0",
+      "roles": [
+        "service_api_admin"
+      ]
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [],
+      "additional_information": {
+        "num_audits": 0,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 0,
+        "operation_type": [],
+        "tables_modified": []
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "remove_user_roles",
+      "parameters": {
+        "user_id": "f679b11283e9f2508f2298c6feaad395",
+        "roles": [
+          "service_api_admin"
+        ]
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Successfully removed 1 role(s): service_api_admin",
+      "user_id": "f679b11283e9f2508f2298c6feaad395",
+      "user_name": null,
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "DELETED",
+          "newvalue": "DELETED",
+          "tablename": "sys_user_has_role",
+          "oldvalue": "DELETED"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 1,
+        "num_deleted_entries": 1,
+        "num_created_entries": 0,
+        "operation_type": [],
+        "tables_modified": [
+          "sys_user_has_role"
+        ]
+      }
+    }
+  }
+]

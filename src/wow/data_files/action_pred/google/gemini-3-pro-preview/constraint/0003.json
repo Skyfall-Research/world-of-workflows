@@ -1,0 +1,84 @@
+{
+  "trajectory_file": "0003.json",
+  "task_name": "0003",
+  "total_steps": 8,
+  "valid_state_diffs": 8,
+  "predicted_actions": 8,
+  "processing_time_seconds": 112.3235011100769,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "George.Hack.33",
+        "first_name": "George",
+        "last_name": "Hack",
+        "email": "George.Hack.33@example.com",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Henry.Jackson.22",
+        "first_name": "Henry",
+        "last_name": "Jackson",
+        "email": "Henry.Jackson.22@example.com",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "Henry.Jackson.22",
+        "manager": "George.Hack.33"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "Henry.Jackson.22",
+        "roles": [
+          "itil"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "George.Hack.33",
+        "roles": [
+          "admin"
+        ]
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "service admin group",
+        "members": [
+          "George.Hack.33"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "service admin group",
+        "manager": "George.Hack.33"
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "service admin group",
+        "members": [
+          "Henry.Jackson.22"
+        ]
+      }
+    }
+  ]
+}

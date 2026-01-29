@@ -1,0 +1,55 @@
+{
+  "trajectory_file": "user_management.json",
+  "task_name": "user_management",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 64.92279505729675,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Bob.Moss.209",
+        "first_name": "Bob",
+        "last_name": "Moss",
+        "email": "bobmoss@sample.com"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Expense Management",
+        "description": "Expense Approvers group for IT"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Richard.Sander.210",
+        "first_name": "Richard",
+        "last_name": "Sander",
+        "email": "richardsander@sample.com",
+        "title": "Expense Analysis"
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "Expense Management",
+        "members": [
+          "Bob.Moss.209",
+          "Richard.Sander.210"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "Expense Management",
+        "name": "Skyfall",
+        "description": "Group for awesome Skyfall people",
+        "manager": "Richard.Sander.210"
+      }
+    }
+  ]
+}

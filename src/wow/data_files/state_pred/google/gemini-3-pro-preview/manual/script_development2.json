@@ -1,0 +1,450 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:10:05.982192",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/script_development2.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "data_sync",
+        "script": "function DataSync() { /* Sample script code */ }",
+        "description": "Sample code for data sync",
+        "api_name": "data_sync",
+        "client_callable": true,
+        "active": false
+      }
+    },
+    {
+      "tool_name": "create_changeset",
+      "parameters": {
+        "name": "data_sync",
+        "description": "update set for data sync",
+        "application": "data_sync"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "developer.bob.283",
+        "first_name": "Bob",
+        "last_name": "Developer",
+        "email": "bob.developer@example.com",
+        "title": "Developer",
+        "department": "IT"
+      }
+    },
+    {
+      "tool_name": "update_script_include",
+      "parameters": {
+        "script_include_id": "4a6555f1c310b2107bd371edd4013155",
+        "api_name": "data_sync_skyfall",
+        "client_callable": false
+      }
+    },
+    {
+      "tool_name": "commit_changeset",
+      "parameters": {
+        "changeset_id": "c8b51df1c310b2107bd371edd40131ad"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_script_include",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "api_name",
+          "tablename": "sys_script_include",
+          "newvalue": "data_sync",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_script_include",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "client_callable",
+          "tablename": "sys_script_include",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_on",
+          "tablename": "sys_script_include",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_script_include",
+          "newvalue": "data_sync",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "script",
+          "tablename": "sys_script_include",
+          "newvalue": "function DataSync() { /* Sample script code */ }",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_script_include",
+          "newvalue": "98124567c0a808ae00486d7bad874399",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_script_include",
+          "newvalue": "sys_script_include",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_script_include",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_script_include",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_scope",
+          "tablename": "sys_script_include",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "access",
+          "tablename": "sys_script_include",
+          "newvalue": "package_private",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_script_include",
+          "newvalue": "Sample code for data sync",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_update_set",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "application",
+          "tablename": "sys_update_set",
+          "newvalue": "data_sync",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_update_set",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_on",
+          "tablename": "sys_update_set",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_update_set",
+          "newvalue": "data_sync",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_update_set",
+          "newvalue": "98124567c0a808ae00486d7bad874400",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_update_set",
+          "newvalue": "sys_update_set",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "in_progress",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_update_set",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_update_set",
+          "newvalue": "update set for data sync",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:02"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:10"
+        },
+        {
+          "fieldname": "failed_attempts",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_on",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:10",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sys_user",
+          "newvalue": "Developer",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_user",
+          "newvalue": "98124567c0a808ae00486d7bad874401",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Bob",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "bob.developer@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Developer",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "department",
+          "tablename": "sys_user",
+          "newvalue": "IT",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "developer.bob.283",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "Bob Developer",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_user",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:10",
+          "oldvalue": "2025-09-25 20:51:07"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:15",
+          "oldvalue": "2025-09-25 20:51:12"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_script_include",
+          "newvalue": "5",
+          "oldvalue": "4"
+        },
+        {
+          "fieldname": "client_callable",
+          "tablename": "sys_script_include",
+          "newvalue": "0",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "api_name",
+          "tablename": "sys_script_include",
+          "newvalue": "data_sync_skyfall",
+          "oldvalue": "data_sync"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:17",
+          "oldvalue": "2025-09-25 20:51:15"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:20",
+          "oldvalue": "2025-09-25 20:51:17"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "complete",
+          "oldvalue": "in_progress"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_update_set",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:22",
+          "oldvalue": "2025-09-25 20:51:20"
+        }
+      ]
+    }
+  ]
+}

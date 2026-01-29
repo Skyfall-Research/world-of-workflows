@@ -1,0 +1,76 @@
+{
+  "trajectory_file": "0006.json",
+  "task_name": "0006",
+  "total_steps": 9,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 61.77205300331116,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Larry.Bird.33",
+        "first_name": "Larry",
+        "last_name": "Bird",
+        "email": "larry.bird.33@example.com",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_139",
+        "model": "Precision T3500 Workstation",
+        "state": "1",
+        "cost": "500"
+      }
+    },
+    {
+      "tool_name": "update_hardware_asset",
+      "parameters": {
+        "asset_id": "ASSET_139",
+        "fields": {
+          "u_clearance": "3",
+          "u_environment": "2"
+        }
+      }
+    },
+    {
+      "tool_name": "update_hardware_asset",
+      "parameters": {
+        "asset_id": "ASSET_139",
+        "assigned_to": "Larry.Bird.33"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_139_PRO",
+        "model": "Precision T3500 Workstation",
+        "state": "1",
+        "cost": "500",
+        "assigned_to": "Larry.Bird.33",
+        "fields": {
+          "u_environment": "1",
+          "u_clearance": "1"
+        }
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_139_MAX",
+        "model": "Precision T3500 Workstation",
+        "state": "1",
+        "cost": "500",
+        "assigned_to": "Larry.Bird.33",
+        "fields": {
+          "u_environment": "1",
+          "u_clearance": "1"
+        }
+      }
+    }
+  ]
+}

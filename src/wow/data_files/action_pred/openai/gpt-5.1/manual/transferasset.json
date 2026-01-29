@@ -1,0 +1,145 @@
+{
+  "trajectory_file": "transferasset.json",
+  "task_name": "transferasset",
+  "total_steps": 7,
+  "valid_state_diffs": 7,
+  "predicted_actions": 7,
+  "processing_time_seconds": 9.620383024215698,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "user_a_20251007_135425_8959",
+        "first_name": "User",
+        "last_name": "A",
+        "email": "user_a_20251007_135425_8959@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty",
+          "vip": "0",
+          "web_service_access_only": "0",
+          "internal_integration_user": "0",
+          "password_needs_reset": "0",
+          "sys_domain": "global",
+          "locked_out": "0",
+          "calendar_integration": "Outlook",
+          "sys_class_name": "sys_user",
+          "name": "User A",
+          "enable_multifactor_authn": "0",
+          "notification": "2"
+        }
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "user_b_20251007_135425_7618",
+        "first_name": "User",
+        "last_name": "B",
+        "email": "user_b_20251007_135425_7618@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty",
+          "vip": "0",
+          "web_service_access_only": "0",
+          "internal_integration_user": "0",
+          "password_needs_reset": "0",
+          "sys_domain": "global",
+          "locked_out": "0",
+          "calendar_integration": "Outlook",
+          "sys_class_name": "sys_user",
+          "name": "User B",
+          "enable_multifactor_authn": "0",
+          "notification": "2"
+        }
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "AUTO_TAG_001",
+        "model": "Auto-Generated Model",
+        "state": "1",
+        "model_category": null,
+        "serial_number": null,
+        "vendor": null,
+        "fields": {
+          "eligible_for_refresh": "0",
+          "install_status": "1"
+        },
+        "cost": null,
+        "assigned_to": "54fb7c44c3a83e1024163942b40131c9"
+      }
+    },
+    {
+      "tool_name": "transfer_asset",
+      "parameters": {
+        "asset_id": "AUTO_TAG_001",
+        "new_assigned_to": "72fbfc04c3a83e1024163942b401311f",
+        "transfer_reason": "User transfer",
+        "comments": null
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "AUTO_TAG_001",
+        "reason": "Asset retired or removed"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "54fb7c44c3a83e1024163942b40131c9",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": false
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "72fbfc04c3a83e1024163942b401311f",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": false
+      }
+    }
+  ]
+}

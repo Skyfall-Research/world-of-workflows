@@ -1,0 +1,66 @@
+{
+  "trajectory_file": "0005.json",
+  "task_name": "0005",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 136.4908058643341,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "chris.well.13",
+        "first_name": "Chris",
+        "last_name": "Well",
+        "email": "chris.well.13@example.com",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Test problem 1",
+        "urgency": "1",
+        "impact": "1",
+        "assigned_to": "chris.well.13"
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Test incident 1",
+        "urgency": "3",
+        "impact": "3",
+        "category": "inquiry"
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026923",
+        "assigned_to": "chris.well.13",
+        "state": "2"
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Test incident 1",
+        "urgency": "1",
+        "impact": "1",
+        "fields": {
+          "first_reported_by_task": "INC0026923"
+        }
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "chris.well.13",
+        "location": "Toronto"
+      }
+    }
+  ]
+}

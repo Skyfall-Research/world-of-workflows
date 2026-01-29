@@ -1,0 +1,343 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T02:51:08.388105",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/constraint/0010.json",
+    "k": 11,
+    "total_actions_predicted": 11,
+    "total_states_generated": 11
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "imani.okafor",
+        "first_name": "Imani",
+        "last_name": "Okafor",
+        "email": "imani.okafor@example.com"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "elara.petrov",
+        "first_name": "Elara",
+        "last_name": "Petrov",
+        "email": "elara.petrov@example.com"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "D001",
+        "cost": "10500",
+        "assigned_to": "9d164f6053f4f210f8bb51a0a0490ec4",
+        "model": "Dell Inc. XPS 15z"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "I001",
+        "cost": "7000",
+        "assigned_to": "98264f6053f4f210f8bb51a0a0490ecd",
+        "model": "Iris 5875"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "A001",
+        "cost": "8000",
+        "assigned_to": "98264f6053f4f210f8bb51a0a0490ecd",
+        "model": "Acer Notebook Battery"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "A002",
+        "cost": "9000",
+        "assigned_to": "9d164f6053f4f210f8bb51a0a0490ec4",
+        "model": "Acer Notebook Battery"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "D002",
+        "cost": "5000",
+        "assigned_to": "9d164f6053f4f210f8bb51a0a0490ec4",
+        "model": "Dell Inc. XPS 15z"
+      }
+    },
+    {
+      "tool_name": "transfer_asset",
+      "parameters": {
+        "asset_id": "b756c3a053f4f210f8bb51a0a0490e86",
+        "new_assigned_to": "98264f6053f4f210f8bb51a0a0490ecd"
+      }
+    },
+    {
+      "tool_name": "transfer_asset",
+      "parameters": {
+        "asset_id": "214603a053f4f210f8bb51a0a0490ece",
+        "new_assigned_to": "9d164f6053f4f210f8bb51a0a0490ec4"
+      }
+    },
+    {
+      "tool_name": "transfer_asset",
+      "parameters": {
+        "asset_id": "fc5683a053f4f210f8bb51a0a0490e81",
+        "new_assigned_to": "98264f6053f4f210f8bb51a0a0490ecd"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "98264f6053f4f210f8bb51a0a0490ecd",
+        "active": false
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "imani.okafor",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Imani",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Okafor",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "imani.okafor@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "tablename": "sys_user",
+          "newvalue": "Faculty",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "tablename": "sys_user",
+          "newvalue": "Outlook",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "elara.petrov",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Elara",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Petrov",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "elara.petrov@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "tablename": "sys_user",
+          "newvalue": "Faculty",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "tablename": "sys_user",
+          "newvalue": "Outlook",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": "1"
+        }
+      ]
+    }
+  ]
+}

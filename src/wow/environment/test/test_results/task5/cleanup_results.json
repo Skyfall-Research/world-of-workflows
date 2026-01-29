@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "deleted_records": {
+    "e095c61a832df2508f2298c6feaad3df": "problem PRB0040071: Recurring authentication failures across multiple systems",
+    "c3a5ca1a832df2508f2298c6feaad385": "problem PRB0040072: ",
+    "bb954a1a832df2508f2298c6feaad332": "incident INC0010099: Application server unresponsive",
+    "6d85461a832df2508f2298c6feaad3ac": "user Chris Well"
+  }
+}

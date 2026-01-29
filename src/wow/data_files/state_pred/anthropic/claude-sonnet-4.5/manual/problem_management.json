@@ -1,0 +1,623 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:39:23.836830",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/manual/problem_management.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Email server performance degradation"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "text": "Software installation and licensing information",
+        "short_description": "Problem Resolution Guide",
+        "knowledge_base": "Sample_knowledge_base_342",
+        "category": "Security"
+      }
+    },
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "Sample_asset_tag_465",
+        "display_name": "Nuclear Power Plant"
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "SQL database performance degradation",
+        "urgency": "1",
+        "impact": "1",
+        "assigned_to": "000753bdc3ff6a107bd371edd40131ab"
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "17370261c31c32107bd371edd401317f",
+        "location": "Toronto",
+        "assigned_to": "000e6e0dc33326107bd371edd4013118",
+        "cost": "Sample_cost_493",
+        "purchase_date": "Sample_purchase_date_515",
+        "warranty_expiration": "Sample_warranty_expiration_231",
+        "category": "Security"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "number",
+          "tablename": "problem",
+          "newvalue": "PRB0000001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "problem",
+          "newvalue": "Email server performance degradation",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "problem",
+          "newvalue": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "problem",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "problem",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "problem_state",
+          "tablename": "problem",
+          "newvalue": "New",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "problem",
+          "newvalue": "5",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "tablename": "problem",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "problem",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "known_error",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "major_problem",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "related_incidents",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workaround_applied",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "problem",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "tablename": "problem",
+          "newvalue": "proceed",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "tablename": "problem",
+          "newvalue": "cancel",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "tablename": "problem",
+          "newvalue": "PRB0000001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "problem",
+          "newvalue": "global",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "number",
+          "tablename": "kb_knowledge",
+          "newvalue": "KB0000001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Problem Resolution Guide",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "Software installation and licensing information",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "Sample_knowledge_base_342",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "HTML",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "use_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "helpful_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_suggesting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_commenting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_attachments",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "view_as_allowed",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_view_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "direct",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "generated_with_now_assist",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "kb_knowledge",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "author",
+          "tablename": "kb_knowledge",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_asset",
+          "newvalue": "Sample_asset_tag_465",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_name",
+          "tablename": "alm_asset",
+          "newvalue": "Nuclear Power Plant",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "alm_asset",
+          "newvalue": "alm_asset",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_asset",
+          "newvalue": "In use",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_asset",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "skip_sync",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pre_allocated",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active_to",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_asset",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "alm_asset",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "alm_asset",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "number",
+          "tablename": "problem",
+          "newvalue": "PRB0000002",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "problem",
+          "newvalue": "SQL database performance degradation",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "problem",
+          "newvalue": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "problem",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "problem",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "problem_state",
+          "tablename": "problem",
+          "newvalue": "New",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "problem",
+          "newvalue": "000753bdc3ff6a107bd371edd40131ab",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "known_error",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "major_problem",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "related_incidents",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workaround_applied",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "problem",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "tablename": "problem",
+          "newvalue": "proceed",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "tablename": "problem",
+          "newvalue": "cancel",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "tablename": "problem",
+          "newvalue": "PRB0000002",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "problem",
+          "newvalue": "global",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "location",
+          "tablename": "alm_asset",
+          "newvalue": "Toronto",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_asset",
+          "newvalue": "000e6e0dc33326107bd371edd4013118",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_asset",
+          "newvalue": "Sample_cost_493",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "purchase_date",
+          "tablename": "alm_asset",
+          "newvalue": "Sample_purchase_date_515",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "warranty_expiration",
+          "tablename": "alm_asset",
+          "newvalue": "Sample_warranty_expiration_231",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_asset",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "alm_asset",
+          "newvalue": "admin",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

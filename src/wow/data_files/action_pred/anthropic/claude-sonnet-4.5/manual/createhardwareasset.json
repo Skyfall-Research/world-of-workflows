@@ -1,0 +1,41 @@
+{
+  "trajectory_file": "createhardwareasset.json",
+  "task_name": "createhardwareasset",
+  "total_steps": 4,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 3.7458722591400146,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_141047_7664",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_141047_7664@example.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "HW001",
+        "model": "Test Model",
+        "assigned_to": "00bf7488c3a83e1024163942b40131b9"
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "HW001"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_141047_7664",
+        "active": false
+      }
+    }
+  ]
+}

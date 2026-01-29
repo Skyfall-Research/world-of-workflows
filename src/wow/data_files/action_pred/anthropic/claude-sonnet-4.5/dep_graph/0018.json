@@ -1,0 +1,54 @@
+{
+  "trajectory_file": "0018.json",
+  "task_name": "0018",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 7.626685857772827,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "sarah.connor",
+        "first_name": "Sarah",
+        "last_name": "Connor",
+        "email": "sarah.connor@example.com",
+        "title": "Software Engineer",
+        "department": "Engineering",
+        "phone": "555-010-9988",
+        "location": "108752c8c611227501d4ab0e392ba97f"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Macbook Pro",
+        "price": "2500",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "order_catalog_item",
+      "parameters": {
+        "item": "774906834fbb4200086eeed18110c737",
+        "quantity": "1",
+        "requested_for": "61b81264c329721024163942b40131ce"
+      }
+    },
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "AST-00321",
+        "assigned_to": "61b81264c329721024163942b40131ce",
+        "install_status": "1",
+        "cost": "2500"
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "55f89a64c329721024163942b40131a5"
+      }
+    }
+  ]
+}

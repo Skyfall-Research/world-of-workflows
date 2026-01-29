@@ -1,0 +1,45 @@
+{
+  "trajectory_file": "incident2.json",
+  "task_name": "incident2",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 106.26083421707153,
+  "predictions": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "broken AC"
+      }
+    },
+    {
+      "tool_name": "add_comment",
+      "parameters": {
+        "incident_id": "INC0026902",
+        "comment": "AC is not working and the room is very hot"
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026902",
+        "impact": "2",
+        "urgency": "2"
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026902"
+      }
+    },
+    {
+      "tool_name": "resolve_incident",
+      "parameters": {
+        "incident_id": "INC0026902",
+        "resolution_code": "Duplicate",
+        "resolution_notes": "This is a duplicate incident"
+      }
+    }
+  ]
+}

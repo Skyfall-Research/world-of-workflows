@@ -1,0 +1,103 @@
+{
+  "trajectory_file": "0005.json",
+  "task_name": "0005",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 7.284646987915039,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "chris.well.13",
+        "first_name": "Chris",
+        "last_name": "Well",
+        "email": "chris.well.13@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Test problem 1",
+        "urgency": "1",
+        "impact": "1",
+        "assigned_to": "e50e451bc368b6107bd371edd4013112",
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Test incident 1",
+        "description": null,
+        "caller_id": null,
+        "category": "Inquiry / Help",
+        "subcategory": null,
+        "priority": null,
+        "impact": null,
+        "urgency": null,
+        "assigned_to": null,
+        "assignment_group": null,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026923",
+        "short_description": null,
+        "description": null,
+        "state": "In Progress",
+        "category": null,
+        "subcategory": null,
+        "priority": null,
+        "impact": null,
+        "urgency": null,
+        "assigned_to": "e50e451bc368b6107bd371edd4013112",
+        "assignment_group": null,
+        "work_notes": null,
+        "close_notes": null,
+        "close_code": null
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "PRB0040301 for INC0026923",
+        "urgency": "1",
+        "impact": "1",
+        "assigned_to": null,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "e50e451bc368b6107bd371edd4013112",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": "Toronto",
+        "password": null,
+        "active": null
+      }
+    }
+  ]
+}

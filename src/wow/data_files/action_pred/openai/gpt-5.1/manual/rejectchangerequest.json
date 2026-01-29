@@ -1,0 +1,67 @@
+{
+  "trajectory_file": "rejectchangerequest.json",
+  "task_name": "rejectchangerequest",
+  "total_steps": 3,
+  "valid_state_diffs": 3,
+  "predicted_actions": 3,
+  "processing_time_seconds": 3.7437360286712646,
+  "predictions": [
+    {
+      "tool_name": "create_change_request",
+      "parameters": {
+        "short_description": "Test Change Request 20251007_140013",
+        "description": "This is a test change request created at 20251007_140013 for testing purposes.",
+        "type": "normal",
+        "risk": "4",
+        "impact": "3",
+        "category": "Other",
+        "requested_by": "6816f79cc0a8016401c5a33be04be441",
+        "assignment_group": null,
+        "start_date": null,
+        "end_date": null,
+        "fields": {
+          "production_system": "0",
+          "sys_domain": "global",
+          "phase": "requested",
+          "made_sla": "1",
+          "approval": "not requested",
+          "sys_class_name": "change_request",
+          "phase_state": "open",
+          "priority": "4",
+          "knowledge": "0",
+          "upon_approval": "proceed",
+          "upon_reject": "cancel",
+          "scope": "3",
+          "outside_maintenance_schedule": "0",
+          "opened_at": "2025-10-07 18:00:14",
+          "active": "1",
+          "task_effective_number": "CHG0030092",
+          "state": "-5",
+          "unauthorized": "0",
+          "escalation": "0",
+          "urgency": "3",
+          "chg_model": "007c4001c343101035ae3f52c1d3aeb2",
+          "conflict_status": "Not Run",
+          "number": "CHG0030092",
+          "on_hold": "0",
+          "reassignment_count": "0",
+          "cab_required": "0"
+        }
+      }
+    },
+    {
+      "tool_name": "submit_change_for_approval",
+      "parameters": {
+        "change_id": "CHG0030092",
+        "approval_comments": null
+      }
+    },
+    {
+      "tool_name": "submit_change_for_approval",
+      "parameters": {
+        "change_id": "CHG0030092",
+        "approval_comments": null
+      }
+    }
+  ]
+}

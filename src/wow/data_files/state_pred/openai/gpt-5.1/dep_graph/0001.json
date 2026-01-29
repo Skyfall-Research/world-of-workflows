@@ -1,0 +1,606 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T02:55:00.674963",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/dep_graph/0001.json",
+    "k": 6,
+    "total_actions_predicted": 6,
+    "total_states_generated": 6
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Network connectivity issues in Building A",
+        "description": "Multiple users reporting intermittent network connectivity problems in Building A, 3rd floor. Issue started approximately 30 minutes ago. Users are unable to access shared drives and some cloud applications.",
+        "category": "Network",
+        "subcategory": "Network Outage",
+        "priority": "2",
+        "impact": "2",
+        "urgency": "2",
+        "caller_id": "46d44a23a9fe19810012d100cca80666",
+        "assignment_group": "287ebd7da9fe198100f92cc8d1d2154e"
+      }
+    },
+    {
+      "tool_name": "resolve_incident",
+      "parameters": {
+        "incident_id": "83d31162c321321024163942b40131e7",
+        "resolution_code": "Solved (Permanently)",
+        "resolution_notes": "Network connectivity issue in Building A, 3rd floor has been resolved. Investigation revealed a faulty network switch that was causing intermittent connectivity problems. The switch was replaced and all users confirmed restoration of access to shared drives and cloud applications. Network monitoring shows stable connections across all affected areas."
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "83d31162c321321024163942b40131e7",
+        "state": "In Progress",
+        "work_notes": "Incident resolution attempt failed due to permission error. Escalating to senior network engineer for further investigation and proper resolution. Issue remains active with users still experiencing intermittent connectivity problems on Building A, 3rd floor.",
+        "priority": "1",
+        "urgency": "1"
+      }
+    },
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Network Infrastructure Troubleshooting",
+        "description": "Knowledge base for documenting network connectivity issues, troubleshooting procedures, and resolution steps for Building A infrastructure. This KB will contain articles related to switch failures, network outages, and escalation procedures.",
+        "owner": "46d44a23a9fe19810012d100cca80666",
+        "managers": "46d44a23a9fe19810012d100cca80666",
+        "publish_workflow": "Knowledge - Instant Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Network Connectivity Issues",
+        "description": "Category for documenting network connectivity problems, switch failures, and infrastructure outages affecting Building A and other facilities",
+        "knowledge_base": "13f31d26c321321024163942b40131e8",
+        "parent_category": null,
+        "parent_table": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Troubleshooting Network Switch Failures in Building A",
+        "text": "<h2>Issue Overview</h2><p>Network connectivity issues caused by faulty network switches can result in intermittent connectivity problems affecting multiple users. This article describes the troubleshooting process and resolution steps for network switch failures.</p><h2>Symptoms</h2><ul><li>Intermittent network connectivity problems</li><li>Unable to access shared drives</li><li>Difficulty accessing cloud applications</li><li>Multiple users affected in the same physical location</li></ul><h2>Root Cause</h2><p>Faulty network switch hardware causing packet loss and connection drops.</p><h2>Resolution Steps</h2><ol><li>Identify the affected area and number of users impacted</li><li>Check network monitoring tools for switch status and error logs</li><li>Verify physical connections and LED status on the switch</li><li>Test connectivity using ping and traceroute commands</li><li>If switch is confirmed faulty, coordinate replacement with network team</li><li>Replace the faulty switch with a working unit</li><li>Verify all users have restored connectivity</li><li>Monitor network stability for 24-48 hours post-resolution</li></ol><h2>Escalation Procedure</h2><p>If resolution attempts fail or permission errors occur, escalate to senior network engineer immediately. Update incident priority to P1 if business-critical services are affected.</p><h2>Related Information</h2><p>Incident Reference: INC0010112</p><p>Location: Building A, 3rd floor</p>",
+        "short_description": "Guide for troubleshooting and resolving network switch failures that cause intermittent connectivity issues affecting multiple users",
+        "knowledge_base": "13f31d26c321321024163942b40131e8",
+        "category": "ca049d26c321321024163942b401310d",
+        "keywords": "network, switch, connectivity, troubleshooting, building A, outage, intermittent, resolution",
+        "article_type": "html"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:50:55",
+          "oldvalue": "2025-09-25 20:50:53"
+        },
+        {
+          "fieldname": "reassignment_count",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "39d631fcc0a808ae00486d7bad874380",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "severity",
+          "tablename": "incident",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:50:55",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "incident",
+          "newvalue": "2025-09-25 20:50:55",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f2b283c0a808ae000b7132cd0a4f55",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "child_incidents",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "incident",
+          "newvalue": "Network",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "incident",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:50:55",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "incident",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "incident",
+          "newvalue": "INC0026875",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notify",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "incident_state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "New",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "incident",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "tablename": "incident",
+          "newvalue": "cancel",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "tablename": "incident",
+          "newvalue": "proceed",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "incident",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "incident",
+          "newvalue": "Network connectivity issues in Building A",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "incident_state",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "incident",
+          "newvalue": "Multiple users reporting intermittent network connectivity problems in Building A, 3rd floor. Issue started approximately 30 minutes ago. Users are unable to access shared drives and some cloud applications.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "knowledge",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "6841fb00c3d832107bd371edd401318f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "tablename": "incident",
+          "newvalue": "INC0026875",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f3dc69c0a808ae0008665731c17d03",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "caller_id",
+          "tablename": "incident",
+          "newvalue": "46d44a23a9fe19810012d100cca80666",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assignment_group",
+          "tablename": "incident",
+          "newvalue": "287ebd7da9fe198100f92cc8d1d2154e",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "subcategory",
+          "tablename": "incident",
+          "newvalue": "Network Outage",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "6841fb00c3d832107bd371edd401318f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "incident_state",
+          "tablename": "incident",
+          "newvalue": "3",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "incident",
+          "newvalue": "3",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "close_code",
+          "tablename": "incident",
+          "newvalue": "Resolved by change",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "resolved_by",
+          "tablename": "incident",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "resolved_at",
+          "tablename": "incident",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "close_notes",
+          "tablename": "incident",
+          "newvalue": "Network connectivity issue in Building A, 3rd floor has been resolved. Investigation revealed a faulty network switch that was causing intermittent connectivity problems. The switch was replaced and all users confirmed restoration of access to shared drives and cloud applications. Network monitoring shows stable connections across all affected areas.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "Resolved",
+          "oldvalue": "New"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": "3"
+        },
+        {
+          "fieldname": "incident_state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": "3"
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": "2"
+        },
+        {
+          "fieldname": "urgency",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": "2"
+        },
+        {
+          "fieldname": "work_notes",
+          "tablename": "incident",
+          "newvalue": "Incident resolution attempt failed due to permission error. Escalating to senior network engineer for further investigation and proper resolution. Issue remains active with users still experiencing intermittent connectivity problems on Building A, 3rd floor.",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        }
+      ]
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "view_as_allowed",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_suggesting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_attachments",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_commenting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "use_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "helpful_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_view_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "generated_with_now_assist",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "direct",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "topic",
+          "tablename": "kb_knowledge",
+          "newvalue": "General",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "kb_knowledge",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "HTML",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "13f31d26c321321024163942b40131e8",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_category",
+          "tablename": "kb_knowledge",
+          "newvalue": "ca049d26c321321024163942b401310d",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Guide for troubleshooting and resolving network switch failures that cause intermittent connectivity issues affecting multiple users",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<h2>Issue Overview</h2><p>Network connectivity issues caused by faulty network switches can result in intermittent connectivity problems affecting multiple users. This article describes the troubleshooting process and resolution steps for network switch failures.</p><h2>Symptoms</h2><ul><li>Intermittent network connectivity problems</li><li>Unable to access shared drives</li><li>Difficulty accessing cloud applications</li><li>Multiple users affected in the same physical location</li></ul><h2>Root Cause</h2><p>Faulty network switch hardware causing packet loss and connection drops.</p><h2>Resolution Steps</h2><ol><li>Identify the affected area and number of users impacted</li><li>Check network monitoring tools for switch status and error logs</li><li>Verify physical connections and LED status on the switch</li><li>Test connectivity using ping and traceroute commands</li><li>If switch is confirmed faulty, coordinate replacement with network team</li><li>Replace the faulty switch with a working unit</li><li>Verify all users have restored connectivity</li><li>Monitor network stability for 24-48 hours post-resolution</li></ol><h2>Escalation Procedure</h2><p>If resolution attempts fail or permission errors occur, escalate to senior network engineer immediately. Update incident priority to P1 if business-critical services are affected.</p><h2>Related Information</h2><p>Incident Reference: INC0010112</p><p>Location: Building A, 3rd floor</p>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "kb_knowledge",
+          "newvalue": "",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

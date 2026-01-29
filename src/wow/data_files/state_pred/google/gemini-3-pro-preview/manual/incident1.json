@@ -1,0 +1,658 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T08:52:23.636283",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/incident1.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Server outage in production environment",
+        "description": "The server is down and we are unable to access the production environment",
+        "impact": "1",
+        "urgency": "1"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "John.Doe.250",
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "john.doe@example.com",
+        "department": "IT"
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "3c1c1c39c39872107bd371edd4013147",
+        "assigned_to": "ae7cd479c39872107bd371edd401313f"
+      }
+    },
+    {
+      "tool_name": "add_comment",
+      "parameters": {
+        "incident_id": "3c1c1c39c39872107bd371edd4013147",
+        "comment": "There seems to be a power outage in the server room.",
+        "is_work_note": true
+      }
+    },
+    {
+      "tool_name": "resolve_incident",
+      "parameters": {
+        "incident_id": "3c1c1c39c39872107bd371edd4013147",
+        "resolution_code": "Resolved by caller",
+        "resolution_notes": "Power is restored"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "reassignment_count",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "39d631fcc0a808ae00486d7bad874380",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "severity",
+          "tablename": "incident",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "incident",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f2b283c0a808ae000b7132cd0a4f55",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "child_incidents",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "incident",
+          "newvalue": "inquiry",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "incident",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "incident",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "incident",
+          "newvalue": "INC0026875",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notify",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "incident_state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "New",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "incident",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "tablename": "incident",
+          "newvalue": "cancel",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "b451fc22d3d832107bd371edd401319f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "tablename": "incident",
+          "newvalue": "proceed",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "incident",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "incident",
+          "newvalue": "Server outage in production environment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "incident_state",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "incident",
+          "newvalue": "The server is down and we are unable to access the production environment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "knowledge",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "b451fc22d3d832107bd371edd401319f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "tablename": "incident",
+          "newvalue": "INC0026875",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f3dc69c0a808ae0008665731c17d03",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:52"
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "b451fc22d3d832107bd371edd401319f",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "John.Doe.250",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "John Doe",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "John",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Doe",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "tablename": "sys_user",
+          "newvalue": "Faculty",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "department",
+          "tablename": "sys_user",
+          "newvalue": "IT",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "failed_attempts",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "john.doe@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "tablename": "sys_user",
+          "newvalue": "Outlook",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "incident",
+          "newvalue": "ae7cd479c39872107bd371edd401313f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f46254c0a808ae000b713d28892a08",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "ae7cd479c39872107bd371edd401313f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "assigned_to",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "ae7cd479c39872107bd371edd401313f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "3c1c1c39c39872107bd371edd4013147",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:10",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "work_notes",
+          "tablename": "incident",
+          "newvalue": "There seems to be a power outage in the server room.",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:10"
+        },
+        {
+          "fieldname": "incident_state",
+          "tablename": "incident",
+          "newvalue": "6",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "incident",
+          "newvalue": "6",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "resolved_by",
+          "tablename": "incident",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "resolved_at",
+          "tablename": "incident",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "close_code",
+          "tablename": "incident",
+          "newvalue": "Resolved by caller",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "close_notes",
+          "tablename": "incident",
+          "newvalue": "Power is restored",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f3dc69c0a808ae0008665731c17d03",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "Resolved",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "incident_state",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "3c1c1c39c39872107bd371edd4013147",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

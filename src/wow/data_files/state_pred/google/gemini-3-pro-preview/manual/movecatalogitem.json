@@ -1,0 +1,210 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T09:58:04.225511",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/movecatalogitem.json",
+    "k": 4,
+    "total_actions_predicted": 4,
+    "total_states_generated": 4
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Source Category 20251007_140809",
+        "description": "Source category created at 20251007_140809",
+        "parent": null,
+        "icon": null,
+        "active": true,
+        "order": null
+      }
+    },
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Target Category 20251007_140809",
+        "description": "Target category created at 20251007_140809",
+        "parent": null,
+        "icon": null,
+        "active": true,
+        "order": null
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Test Catalog Item 20251007_140809",
+        "category": "e91f3848c3a83e1024163942b4013183",
+        "active": true,
+        "order": null,
+        "description": "Test catalog item created at 20251007_140809",
+        "price": null
+      }
+    },
+    {
+      "tool_name": "move_catalog_items",
+      "parameters": {
+        "item_ids": [
+          "a22fb848c3a83e1024163942b40131bf"
+        ],
+        "target_category_id": "482fb848c3a83e1024163942b40131b9"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:08:11",
+          "oldvalue": "2025-10-07 14:08:09"
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_category",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Source category created at 20251007_140809",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_category",
+          "newvalue": "sc_category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Source Category 20251007_140809",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:08:09",
+          "oldvalue": "2025-10-07 14:08:07"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:08:15",
+          "oldvalue": "2025-10-07 14:08:13"
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_category",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Target category created at 20251007_140809",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_category",
+          "newvalue": "sc_category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Target Category 20251007_140809",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:08:13",
+          "oldvalue": "2025-10-07 14:08:11"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:08:17",
+          "oldvalue": "2025-10-07 14:08:15"
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_cat_item",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Test catalog item created at 20251007_140809",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_cat_item",
+          "newvalue": "sc_cat_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "sc_cat_item",
+          "newvalue": "e91f3848c3a83e1024163942b4013183",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "Test Catalog Item 20251007_140809",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:08:19",
+          "oldvalue": "2025-10-07 14:08:17"
+        },
+        {
+          "fieldname": "category",
+          "tablename": "sc_cat_item",
+          "newvalue": "482fb848c3a83e1024163942b40131b9",
+          "oldvalue": "e91f3848c3a83e1024163942b4013183"
+        }
+      ]
+    }
+  ]
+}

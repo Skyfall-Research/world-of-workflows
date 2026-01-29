@@ -1,0 +1,502 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T11:40:33.285466",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/promoteuser.json",
+    "k": 6,
+    "total_actions_predicted": 6,
+    "total_states_generated": 6
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "user_a_20251007_140912_5773",
+        "first_name": "User",
+        "last_name": "A",
+        "email": "user_a_20251007_140912_5773@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "user_b_20251007_140912_1334",
+        "first_name": "User",
+        "last_name": "B",
+        "email": "user_b_20251007_140912_1334@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "b85fbc48c3a83e1024163942b401318e",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": "db5fbc48c3a83e1024163942b4013193",
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": null
+      }
+    },
+    {
+      "tool_name": "assign_roles_to_user",
+      "parameters": {
+        "user_id": "db5fbc48c3a83e1024163942b4013193",
+        "roles": [
+          "admin"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "b85fbc48c3a83e1024163942b401318e",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": false
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "db5fbc48c3a83e1024163942b4013193",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": false
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:15",
+          "oldvalue": "2025-10-07 14:09:12"
+        },
+        {
+          "fieldname": "calendar_integration",
+          "tablename": "sys_user",
+          "newvalue": "Outlook",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "failed_attempts",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "A",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "user_a_20251007_140912_5773",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "User A",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "tablename": "sys_user",
+          "newvalue": "Faculty",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "User",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "user_a_20251007_140912_5773@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "tablename": "sys_user",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:12",
+          "oldvalue": "2025-10-07 14:09:10"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:20",
+          "oldvalue": "2025-10-07 14:09:17"
+        },
+        {
+          "fieldname": "calendar_integration",
+          "tablename": "sys_user",
+          "newvalue": "Outlook",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "failed_attempts",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "B",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "user_b_20251007_140912_1334",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "User B",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "tablename": "sys_user",
+          "newvalue": "Faculty",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "User",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "user_b_20251007_140912_1334@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "tablename": "sys_user",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:17",
+          "oldvalue": "2025-10-07 14:09:15"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:25",
+          "oldvalue": "2025-10-07 14:09:22"
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user",
+          "newvalue": "db5fbc48c3a83e1024163942b4013193",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:22",
+          "oldvalue": "2025-10-07 14:09:20"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:30",
+          "oldvalue": "2025-10-07 14:09:27"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_user_has_role",
+          "newvalue": "Active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "tablename": "sys_user_has_role",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "tablename": "sys_user_has_role",
+          "newvalue": "not-applicable",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_has_role",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "tablename": "sys_user_has_role",
+          "newvalue": "2831a114c611228501d4ea6c309d626d",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_has_role",
+          "newvalue": "db5fbc48c3a83e1024163942b4013193",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_user_has_role",
+          "newvalue": "c5d832107bd371edd401318e8816f79c",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inh_count",
+          "tablename": "sys_user_has_role",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:27",
+          "oldvalue": "2025-10-07 14:09:25"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:35",
+          "oldvalue": "2025-10-07 14:09:32"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:32",
+          "oldvalue": "2025-10-07 14:09:30"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:40",
+          "oldvalue": "2025-10-07 14:09:37"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:09:37",
+          "oldvalue": "2025-10-07 14:09:35"
+        }
+      ]
+    }
+  ]
+}

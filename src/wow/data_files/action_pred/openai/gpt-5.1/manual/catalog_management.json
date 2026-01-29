@@ -1,0 +1,57 @@
+{
+  "trajectory_file": "catalog_management.json",
+  "task_name": "catalog_management",
+  "total_steps": 5,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 4.49389910697937,
+  "predictions": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Graphics Card",
+        "description": null,
+        "parent": null,
+        "icon": null,
+        "active": true,
+        "order": 0
+      }
+    },
+    {
+      "tool_name": "create_item_request",
+      "parameters": {
+        "number": "RITM0015406",
+        "cat_item": "e8d5f2f29792cd1021983d1e6253af31",
+        "requested_for": "3b8601d5c37766107bd371edd401310a",
+        "quantity": "4",
+        "request": null,
+        "state": "1",
+        "short_description": "requesting four Ipad Minis for Aaron Fisher"
+      }
+    },
+    {
+      "tool_name": "create_item_request",
+      "parameters": {
+        "number": "RITM0015407",
+        "cat_item": "c3b9cbf29716cd1021983d1e6253afad",
+        "requested_for": "ed17f709c3f726107bd371edd40131e0",
+        "quantity": "5",
+        "request": null,
+        "state": "1",
+        "short_description": "requesting four Ipad Minis for Aaron Jenkins"
+      }
+    },
+    {
+      "tool_name": "update_catalog_category",
+      "parameters": {
+        "category_id": "UNKNOWN",
+        "title": "Nvidia GPU",
+        "description": "Nvidia GPU is a graphics processing unit for gaming and AI",
+        "parent": null,
+        "icon": null,
+        "active": null,
+        "order": null
+      }
+    }
+  ]
+}

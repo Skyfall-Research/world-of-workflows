@@ -1,0 +1,92 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T02:58:55.459871",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/script_development.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "UserValidation",
+        "script": "function DataSync() { /* Sample script code */ }"
+      }
+    },
+    {
+      "tool_name": "update_script_include",
+      "parameters": {
+        "script_include_id": "ce1d8ae9c31c32107bd371edd40131fd",
+        "script": "function ReportGenerator() { /* Sample script code */ }",
+        "description": "Sample_description_420",
+        "api_name": "Sample_api_name_383"
+      }
+    },
+    {
+      "tool_name": "delete_script_include",
+      "parameters": {
+        "script_include_id": "ce1d8ae9c31c32107bd371edd40131fd"
+      }
+    },
+    {
+      "tool_name": "create_changeset",
+      "parameters": {
+        "name": "Sample Name 809",
+        "description": "Sample_description_296",
+        "application": "Sample_application_166",
+        "developer": "Sample_developer_696"
+      }
+    },
+    {
+      "tool_name": "commit_changeset",
+      "parameters": {
+        "changeset_id": "a21e0a6dc31c32107bd371edd4013101"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "api_name",
+          "tablename": "sys_script_include",
+          "newvalue": "Sample_api_name_383",
+          "oldvalue": "Sample_api_name_383"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_script_include",
+          "newvalue": "Sample_description_420",
+          "oldvalue": "Sample_description_420"
+        },
+        {
+          "fieldname": "script",
+          "tablename": "sys_script_include",
+          "newvalue": "function ReportGenerator() { /* Sample script code */ }",
+          "oldvalue": "function ReportGenerator() { /* Sample script code */ }"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_script_include",
+          "newvalue": "",
+          "oldvalue": "ce1d8ae9c31c32107bd371edd40131fd"
+        }
+      ]
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": []
+    }
+  ]
+}

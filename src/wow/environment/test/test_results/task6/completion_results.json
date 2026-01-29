@@ -1,0 +1,108 @@
+{
+  "overall_accuracy": 0.2,
+  "total_tasks": 5,
+  "num_passed": 1,
+  "num_failed": 4,
+  "task_results": [
+    {
+      "task": "task6_perm1",
+      "passed": true,
+      "error_message": "",
+      "permutation_idx": "1",
+      "permutation_values": {
+        "user1": "Larry Bird",
+        "user2": "Magic Johnson",
+        "model_name1": "Precision T3500 Workstation",
+        "asset_tag1": "ASSET_139",
+        "model_name2": "iPad 3",
+        "asset_tag2": "ASSET_139_IPAD3",
+        "model_name3": "iPhone 4",
+        "asset_tag3": "ASSET_139_IPHONE4",
+        "model_name4": "ThinkStation S20",
+        "asset_tag4": "ASSET_139_S20",
+        "model_name5": "Laserjet 4240n",
+        "asset_tag5": "ASSET_139_L4240N"
+      }
+    },
+    {
+      "task": "task6_perm2",
+      "passed": false,
+      "error_message": "User Lila Carignan not found",
+      "permutation_idx": "2",
+      "permutation_values": {
+        "user1": "Lila Carignan",
+        "user2": "Kareem Jabbar",
+        "model_name1": "ThinkStation D20",
+        "asset_tag1": "ASSET_240",
+        "model_name2": "iPhone X",
+        "asset_tag2": "ASSET_240_IPHONEX",
+        "model_name3": "Thinkpad T20",
+        "asset_tag3": "ASSET_240_T20",
+        "model_name4": "ThinkStation C20",
+        "asset_tag4": "ASSET_240_C20",
+        "model_name5": "OptiPlex GX280",
+        "asset_tag5": "ASSET_240_GX280"
+      }
+    },
+    {
+      "task": "task6_perm3",
+      "passed": false,
+      "error_message": "User Sofia Reyes not found",
+      "permutation_idx": "3",
+      "permutation_values": {
+        "user1": "Sofia Reyes",
+        "user2": "Dmitri Volkov",
+        "model_name1": "Alienware M14x",
+        "asset_tag1": "ASSET_341",
+        "model_name2": "XPS 15z",
+        "asset_tag2": "ASSET_341_XPS15Z",
+        "model_name3": "XPS 14z",
+        "asset_tag3": "ASSET_341_XPS14Z",
+        "model_name4": "Vostro 260",
+        "asset_tag4": "ASSET_341_V260",
+        "model_name5": "OptiPlex 469",
+        "asset_tag5": "ASSET_341_OPT469"
+      }
+    },
+    {
+      "task": "task6_perm4",
+      "passed": false,
+      "error_message": "User Raj Patel not found",
+      "permutation_idx": "4",
+      "permutation_values": {
+        "user1": "Raj Patel",
+        "user2": "Diego Santos",
+        "model_name1": "ThinkStation C20",
+        "asset_tag1": "ASSET_442",
+        "model_name2": "A53 Series",
+        "asset_tag2": "ASSET_442_A53",
+        "model_name3": "ZX Series",
+        "asset_tag3": "ASSET_442_ZX",
+        "model_name4": "iBusiness",
+        "asset_tag4": "ASSET_442_IBIZ",
+        "model_name5": "JBoss",
+        "asset_tag5": "ASSET_442_JBOSS"
+      }
+    },
+    {
+      "task": "task6_perm5",
+      "passed": false,
+      "error_message": "User Elena Novak not found",
+      "permutation_idx": "5",
+      "permutation_values": {
+        "user1": "Elena Novak",
+        "user2": "Isabella Moretti",
+        "model_name1": "ThinkStation S20",
+        "asset_tag1": "ASSET_543",
+        "model_name2": "Thinkpad T20",
+        "asset_tag2": "ASSET_543_T20",
+        "model_name3": "iPhone X",
+        "asset_tag3": "ASSET_543_IPHONEX",
+        "model_name4": "OptiPlex GX280",
+        "asset_tag4": "ASSET_543_GX280",
+        "model_name5": "Alienware M14x",
+        "asset_tag5": "ASSET_543_M14X"
+      }
+    }
+  ]
+}

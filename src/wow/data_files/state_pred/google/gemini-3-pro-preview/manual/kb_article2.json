@@ -1,0 +1,331 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T07:28:31.328473",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/kb_article2.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Skyfall code best practices",
+        "description": "How to write good code for Skyfall and become a better developer",
+        "owner": "admin"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "How to write good ML code",
+        "text": "Writing good ML code is important for the success of the company, here are some tips to help you write good ML code",
+        "short_description": "How to write good ML code",
+        "knowledge_base": "6eaa7cf1c35c72107bd371edd40131bf",
+        "category": "educational"
+      }
+    },
+    {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "f18b38f9c35c72107bd371edd4013181"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "f18b38f9c35c72107bd371edd4013181",
+        "keywords": "ML, code"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "f18b38f9c35c72107bd371edd4013181",
+        "category": "Tutorial",
+        "title": "Write good ML code"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "How to write good code for Skyfall and become a better developer",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_category_editing",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_commenting",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_mark_as_helpful",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_rating",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_suggesting",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_socialqa",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_version",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "owner",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Skyfall code best practices",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "HTML",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "kb_knowledge",
+          "newvalue": "educational",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "direct",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_commenting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_suggesting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_attachments",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "generated_with_now_assist",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "6eaa7cf1c35c72107bd371edd40131bf",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "kb_knowledge",
+          "newvalue": "KB0000001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "How to write good ML code",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "kb_knowledge",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "kb_knowledge",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "Writing good ML code is important for the success of the company, here are some tips to help you write good ML code",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "topic",
+          "tablename": "kb_knowledge",
+          "newvalue": "General",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "view_as_allowed",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Published",
+          "oldvalue": "Draft"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "meta",
+          "tablename": "kb_knowledge",
+          "newvalue": "ML, code",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "category",
+          "tablename": "kb_knowledge",
+          "newvalue": "Tutorial",
+          "oldvalue": "educational"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Write good ML code",
+          "oldvalue": "How to write good ML code"
+        }
+      ]
+    }
+  ]
+}

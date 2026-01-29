@@ -1,0 +1,189 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:14:18.352483",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/changeset.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_changeset",
+      "parameters": {
+        "name": "Business Rule Fix",
+        "application": "Business Rules"
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "state": "Completed"
+      }
+    },
+    {
+      "tool_name": "commit_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "commit_message": "a new update set for business rules"
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "description": "an updated update set for business rules"
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "state": "in progress"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:15:02",
+          "oldvalue": "2025-09-25 21:15:00"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "in_progress",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "application",
+          "tablename": "sys_update_set",
+          "newvalue": "Business Rules",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_update_set",
+          "newvalue": "Business Rule Fix",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_update_set",
+          "newvalue": "9a3d2e1fc0a8016401f84b6d05e2d1a8",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_update_set",
+          "newvalue": "sys_update_set",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_default",
+          "tablename": "sys_update_set",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:15:06",
+          "oldvalue": "2025-09-25 21:15:04"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "complete",
+          "oldvalue": "in_progress"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:15:04",
+          "oldvalue": "2025-09-25 21:15:02"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:15:10",
+          "oldvalue": "2025-09-25 21:15:08"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_update_set",
+          "newvalue": "a new update set for business rules",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "complete",
+          "oldvalue": "in_progress"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:15:08",
+          "oldvalue": "2025-09-25 21:15:06"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:15:14",
+          "oldvalue": "2025-09-25 21:15:12"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_update_set",
+          "newvalue": "an updated update set for business rules",
+          "oldvalue": "a new update set for business rules"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:15:12",
+          "oldvalue": "2025-09-25 21:15:10"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:15:18",
+          "oldvalue": "2025-09-25 21:15:16"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "in_progress",
+          "oldvalue": "complete"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:15:16",
+          "oldvalue": "2025-09-25 21:15:14"
+        }
+      ]
+    }
+  ]
+}

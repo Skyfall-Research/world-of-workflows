@@ -1,0 +1,552 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-10T11:52:52.769338",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0018.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "sarah.connor",
+        "first_name": "Sarah",
+        "last_name": "Connor",
+        "email": "sarah.connor@example.com",
+        "title": "Software Engineer",
+        "department": "Engineering",
+        "phone": "555-010-9988",
+        "location": "San Diego",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Standard Developer MacBook Pro",
+        "category": "Hardware",
+        "active": true,
+        "order": 100,
+        "description": "16-inch MacBook Pro, M3 Pro chip, 32GB Unified Memory, 1TB SSD. Standard issue for Engineering department.",
+        "price": "2500"
+      }
+    },
+    {
+      "tool_name": "order_catalog_item",
+      "parameters": {
+        "item": "774906834fbb4200086eeed18110c737",
+        "quantity": "1",
+        "requested_for": "61b81264c329721024163942b40131ce"
+      }
+    },
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "AST-100204",
+        "model": "Standard Developer MacBook Pro",
+        "serial_number": "FVXM3PRO99KL",
+        "assigned_to": "61b81264c329721024163942b40131ce",
+        "location": "San Diego",
+        "cost": "2500",
+        "purchase_date": "2023-10-25",
+        "warranty_expiration": "2026-10-25",
+        "install_status": "1",
+        "category": "Hardware",
+        "comments": "Asset provisioned for Request REQ0010124"
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "55f89a64c329721024163942b40131a5",
+        "reason": "Asset provisioned in error"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "sarah.connor",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Sarah",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Connor",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "Sarah Connor",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "sarah.connor@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sys_user",
+          "newvalue": "Software Engineer",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phone",
+          "tablename": "sys_user",
+          "newvalue": "555-010-9988",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "Standard Developer MacBook Pro",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "sc_cat_item",
+          "newvalue": "Hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "16-inch MacBook Pro, M3 Pro chip, 32GB Unified Memory, 1TB SSD. Standard issue for Engineering department.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_cat_item",
+          "newvalue": "2500",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_cat_item",
+          "newvalue": "sc_cat_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_cat_item",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sc_cat_item",
+          "newvalue": "/",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "number",
+          "tablename": "sc_request",
+          "newvalue": "REQ0010001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_request",
+          "newvalue": "61b81264c329721024163942b40131ce",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "in_process",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_request",
+          "newvalue": "2500",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_request",
+          "newvalue": "sc_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "sc_request",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "sc_req_item",
+          "newvalue": "RITM0010001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_req_item",
+          "newvalue": "sc_request_sys_id",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_req_item",
+          "newvalue": "774906834fbb4200086eeed18110c737",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_req_item",
+          "newvalue": "61b81264c329721024163942b40131ce",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_req_item",
+          "newvalue": "2500",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "waiting_for_approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_req_item",
+          "newvalue": "sc_req_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "sc_req_item",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "sc_req_item",
+          "newvalue": "Standard Developer MacBook Pro",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_asset",
+          "newvalue": "AST-100204",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "serial_number",
+          "tablename": "alm_asset",
+          "newvalue": "FVXM3PRO99KL",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_asset",
+          "newvalue": "61b81264c329721024163942b40131ce",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_asset",
+          "newvalue": "2500",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_asset",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "alm_asset",
+          "newvalue": "Asset provisioned for Request REQ0010124",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "alm_asset",
+          "newvalue": "alm_asset",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_asset",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "alm_asset",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_asset",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "skip_sync",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pre_allocated",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active_to",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "AST-100204"
+        },
+        {
+          "fieldname": "serial_number",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "FVXM3PRO99KL"
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "61b81264c329721024163942b40131ce"
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "2500"
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "Asset provisioned for Request REQ0010124"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "alm_asset"
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "global"
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "/"
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "skip_sync",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "pre_allocated",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "active_to",
+          "tablename": "alm_asset",
+          "newvalue": "",
+          "oldvalue": "0"
+        }
+      ]
+    }
+  ]
+}

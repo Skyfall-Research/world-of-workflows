@@ -1,0 +1,379 @@
+{
+  "update_sc_request_priority": {
+    "mandatory_reference_inputs": [
+      "sc_request.sc_request_sys_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "sc_req_item",
+    "tool_type": "patch"
+  },
+  "create_item_request": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [],
+    "output": "sc_req_item",
+    "tool_type": "post"
+  },
+  "create_asset": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [
+      "cmdb_model.model",
+      "cmn_location.location",
+      "cmdb_model_category.model_category",
+      "sys_user.assigned_to"
+    ],
+    "output": "alm_asset",
+    "tool_type": "post"
+  },
+  "update_asset": {
+    "mandatory_reference_inputs": [
+      "alm_asset.asset_id"
+    ],
+    "optional_reference_inputs": [
+      "cmdb_model.model",
+      "cmn_location.location",
+      "cmdb_model_category.model_category",
+      "sys_user.assigned_to"
+    ],
+    "output": "alm_asset",
+    "tool_type": "patch"
+  },
+  "delete_asset": {
+    "mandatory_reference_inputs": [
+      "alm_asset.asset_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "",
+    "tool_type": "delete"
+  },
+  "update_hardware_asset": {
+    "mandatory_reference_inputs": [
+      "alm_hardware.asset_id"
+    ],
+    "optional_reference_inputs": [
+      "cmdb_model_category.model_category",
+      "core_company.vendor",
+      "sys_user.assigned_to"
+    ],
+    "output": "alm_hardware",
+    "tool_type": "patch"
+  },
+  "update_catalog_item": {
+    "mandatory_reference_inputs": [
+      "sc_cat_item.item_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "sc_cat_item",
+    "tool_type": "patch"
+  },
+  "create_catalog_category": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [],
+    "output": "sc_category",
+    "tool_type": "post"
+  },
+  "delete_catalog_category": {
+    "mandatory_reference_inputs": [
+      "sc_category.category_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "",
+    "tool_type": "delete"
+  },
+  "create_catalog_item": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [],
+    "output": "sc_cat_item",
+    "tool_type": "post"
+  },
+  "update_catalog_category": {
+    "mandatory_reference_inputs": [
+      "sc_category.category_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "sc_category",
+    "tool_type": "patch"
+  },
+  "order_catalog_item": {
+    "mandatory_reference_inputs": [
+      "sc_cat_item.item_id",
+      "sys_user.requested_for"
+    ],
+    "optional_reference_inputs": [],
+    "output": "sc_request",
+    "tool_type": "post"
+  },
+  "create_catalog_item_variable": {
+    "mandatory_reference_inputs": [
+      "sc_cat_item.catalog_item_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "item_option_new",
+    "tool_type": "post"
+  },
+  "update_catalog_item_variable": {
+    "mandatory_reference_inputs": [
+      "item_option_new.variable_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "item_option_new",
+    "tool_type": "patch"
+  },
+  "add_change_task": {
+    "mandatory_reference_inputs": [
+      "change_request.change_id"
+    ],
+    "optional_reference_inputs": [
+      "sys_user.assigned_to"
+    ],
+    "output": "change_task",
+    "tool_type": "post"
+  },
+  "approve_change": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [],
+    "output": "sysapproval_approver",
+    "tool_type": "patch"
+  },
+  "create_change_request": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [
+      "sys_user.requested_by",
+      "sys_user_group.assignment_group",
+      "sys_user.assigned_to"
+    ],
+    "output": "change_request",
+    "tool_type": "post"
+  },
+  "reject_change": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [],
+    "output": "sysapproval_approver",
+    "tool_type": "patch"
+  },
+  "submit_change_for_approval": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [],
+    "output": "sysapproval_approver",
+    "tool_type": "post"
+  },
+  "update_change_request": {
+    "mandatory_reference_inputs": [
+      "change_request.change_id"
+    ],
+    "optional_reference_inputs": [
+      "sys_user_group.assignment_group",
+      "sys_user.assigned_to"
+    ],
+    "output": "change_request",
+    "tool_type": "put"
+  },
+  "add_file_to_changeset": {
+    "mandatory_reference_inputs": [
+      "sys_update_set.changeset_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "sys_update_xml",
+    "tool_type": "post"
+  },
+  "commit_changeset": {
+    "mandatory_reference_inputs": [
+      "sys_update_set.changeset_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "sys_update_set",
+    "tool_type": "patch"
+  },
+  "publish_changeset": {
+    "mandatory_reference_inputs": [
+      "sys_update_set.changeset_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "sys_update_set",
+    "tool_type": "patch"
+  },
+  "update_changeset": {
+    "mandatory_reference_inputs": [
+      "sys_update_set.changeset_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "sys_update_set",
+    "tool_type": "patch"
+  },
+  "add_comment": {
+    "mandatory_reference_inputs": [
+      "incident.incident_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "incident",
+    "tool_type": "put"
+  },
+  "create_incident": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [
+      "sys_user.caller_id",
+      "sys_user_group.assignment_group",
+      "sys_user.assigned_to"
+    ],
+    "output": "incident",
+    "tool_type": "post"
+  },
+  "resolve_incident": {
+    "mandatory_reference_inputs": [
+      "incident.incident_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "incident",
+    "tool_type": "put"
+  },
+  "update_incident": {
+    "mandatory_reference_inputs": [
+      "incident.incident_id"
+    ],
+    "optional_reference_inputs": [
+      "sys_user.assigned_to",
+      "sys_user_group.assignment_group"
+    ],
+    "output": "incident",
+    "tool_type": "put"
+  },
+  "create_article": {
+    "mandatory_reference_inputs": [
+      "kb_knowledge_base.knowledge_base",
+      "kb_category.category"
+    ],
+    "optional_reference_inputs": [
+      "sys_user.author"
+    ],
+    "output": "kb_knowledge",
+    "tool_type": "post"
+  },
+  "create_category": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [],
+    "output": "kb_category",
+    "tool_type": "post"
+  },
+  "create_knowledge_base": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [
+      "sys_user.owner"
+    ],
+    "output": "kb_knowledge_base",
+    "tool_type": "post"
+  },
+  "publish_article": {
+    "mandatory_reference_inputs": [
+      "kb_knowledge.article_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "kb_knowledge",
+    "tool_type": "patch"
+  },
+  "update_article": {
+    "mandatory_reference_inputs": [
+      "kb_knowledge.article_id"
+    ],
+    "optional_reference_inputs": [
+      "kb_category.category",
+      "sys_user.author"
+    ],
+    "output": "kb_knowledge",
+    "tool_type": "patch"
+  },
+  "create_script_include": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [],
+    "output": "sys_script_include",
+    "tool_type": "post"
+  },
+  "delete_script_include": {
+    "mandatory_reference_inputs": [
+      "sys_script_include.script_include_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "",
+    "tool_type": "delete"
+  },
+  "update_script_include": {
+    "mandatory_reference_inputs": [
+      "sys_script_include.script_include_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "sys_script_include",
+    "tool_type": "patch"
+  },
+  "create_user": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [
+      "cmn_department.department",
+      "sys_user.manager",
+      "cmn_location.location"
+    ],
+    "output": "sys_user",
+    "tool_type": "post"
+  },
+  "update_user": {
+    "mandatory_reference_inputs": [
+      "sys_user.user_id"
+    ],
+    "optional_reference_inputs": [
+      "cmn_department.department",
+      "sys_user.manager",
+      "cmn_location.location"
+    ],
+    "output": "sys_user",
+    "tool_type": "patch"
+  },
+  "create_group": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [
+      "sys_user.manager",
+      "sys_user_group.parent"
+    ],
+    "output": "sys_user_group",
+    "tool_type": "post"
+  },
+  "update_group": {
+    "mandatory_reference_inputs": [
+      "sys_user_group.group_id"
+    ],
+    "optional_reference_inputs": [
+      "sys_user.manager",
+      "sys_user_group.parent"
+    ],
+    "output": "sys_user_group",
+    "tool_type": "patch"
+  },
+  "add_group_members": {
+    "mandatory_reference_inputs": [
+      "sys_user_group.group_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "sys_user_grmember",
+    "tool_type": "post"
+  },
+  "update_group_clearance": {
+    "mandatory_reference_inputs": [
+      "sys_user_group.group_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "u_user_group_clearance",
+    "tool_type": "patch"
+  },
+  "update_user_clearance": {
+    "mandatory_reference_inputs": [
+      "sys_user.user_id"
+    ],
+    "optional_reference_inputs": [],
+    "output": "u_user_group_clearance",
+    "tool_type": "patch"
+  },
+  "create_problem": {
+    "mandatory_reference_inputs": [],
+    "optional_reference_inputs": [
+      "sys_user.assigned_to"
+    ],
+    "output": "problem",
+    "tool_type": "post"
+  }
+}

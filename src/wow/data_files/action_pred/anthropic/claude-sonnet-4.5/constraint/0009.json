@@ -1,0 +1,80 @@
+{
+  "trajectory_file": "0009.json",
+  "task_name": "0009",
+  "total_steps": 14,
+  "valid_state_diffs": 7,
+  "predicted_actions": 7,
+  "processing_time_seconds": 8.70781421661377,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "noah.bennett",
+        "first_name": "Noah",
+        "last_name": "Bennett",
+        "email": "noah.bennett@example.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "victor.ivanov",
+        "first_name": "Victor",
+        "last_name": "Ivanov",
+        "email": "victor.ivanov@example.com",
+        "manager": "733275245330f210f8bb51a0a0490e4b",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "julian.ortiz",
+        "first_name": "Julian",
+        "last_name": "Ortiz",
+        "email": "julian.ortiz@example.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "mia.park",
+        "first_name": "Mia",
+        "last_name": "Park",
+        "email": "mia.park@example.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Database connection timeout",
+        "assigned_to": "fe4275245330f210f8bb51a0a0490e54",
+        "impact": "3",
+        "urgency": "3",
+        "priority": "5"
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Users unable to reset their passwords",
+        "urgency": "2",
+        "impact": "1",
+        "assigned_to": "bd52b5245330f210f8bb51a0a0490ead"
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Email system outage affecting multiple departments",
+        "assigned_to": "bd52b5245330f210f8bb51a0a0490ead",
+        "impact": "1",
+        "urgency": "2",
+        "priority": "2"
+      }
+    }
+  ]
+}

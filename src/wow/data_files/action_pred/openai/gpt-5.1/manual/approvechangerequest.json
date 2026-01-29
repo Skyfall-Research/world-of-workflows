@@ -1,0 +1,58 @@
+{
+  "trajectory_file": "approvechangerequest.json",
+  "task_name": "approvechangerequest",
+  "total_steps": 4,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 3.962846279144287,
+  "predictions": [
+    {
+      "tool_name": "create_change_request",
+      "parameters": {
+        "short_description": "Test Change Request 20251007_135930",
+        "description": "This is a test change request created at 20251007_135930 for testing purposes.",
+        "type": "normal",
+        "risk": "4",
+        "impact": "3",
+        "category": "Other",
+        "requested_by": "6816f79cc0a8016401c5a33be04be441",
+        "assignment_group": null,
+        "start_date": null,
+        "end_date": null,
+        "fields": {
+          "priority": "4",
+          "urgency": "3",
+          "chg_model": "007c4001c343101035ae3f52c1d3aeb2"
+        }
+      }
+    },
+    {
+      "tool_name": "update_change_request",
+      "parameters": {
+        "change_id": "CHG0030091",
+        "short_description": null,
+        "description": "This is a test change request created at 20251007_135930 for testing purposes. Updated with additional details.",
+        "state": null,
+        "risk": null,
+        "impact": null,
+        "category": null,
+        "assignment_group": null,
+        "start_date": null,
+        "end_date": null,
+        "work_notes": "Initial assessment completed. Ready for approval."
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:42:35.404471",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/manual/composite4.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "CIVH1929",
+        "display_name": "AMD Sample",
+        "serial_number": "CIVH1929",
+        "location": "San Francisco",
+        "cost": "1000",
+        "category": "Network",
+        "subcategory": "Server",
+        "manufacturer": "AMD"
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "9a07e1b5c350b2107bd371edd401312b",
+        "assigned_to": "admin",
+        "comments": "AMD Sample"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "May.June.092",
+        "first_name": "May",
+        "last_name": "June",
+        "email": "may.june@example.com"
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "9a07e1b5c350b2107bd371edd401312b",
+        "assigned_to": "be48edfdc350b2107bd371edd4013162"
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "9a07e1b5c350b2107bd371edd401312b"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_asset",
+          "newvalue": "CIVH1929",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_name",
+          "tablename": "alm_asset",
+          "newvalue": "AMD Sample",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "serial_number",
+          "tablename": "alm_asset",
+          "newvalue": "CIVH1929",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_asset",
+          "newvalue": "1000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_asset",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_asset",
+          "newvalue": "In use",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "skip_sync",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pre_allocated",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active_to",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_asset",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "alm_asset",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_asset",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "alm_asset",
+          "newvalue": "AMD Sample",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_asset",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "alm_asset",
+          "newvalue": "admin",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "May.June.092",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "May",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "June",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "may.june@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "May June",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:08",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_asset",
+          "newvalue": "be48edfdc350b2107bd371edd4013162",
+          "oldvalue": "6816f79cc0a8016401c5a33be04be441"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_asset",
+          "newvalue": "2",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "alm_asset",
+          "newvalue": "admin",
+          "oldvalue": "admin"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:11",
+          "oldvalue": "2025-09-25 20:51:08"
+        }
+      ]
+    }
+  ]
+}

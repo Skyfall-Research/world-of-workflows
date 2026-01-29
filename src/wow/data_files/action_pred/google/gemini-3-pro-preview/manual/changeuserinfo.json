@@ -1,0 +1,34 @@
+{
+  "trajectory_file": "changeuserinfo.json",
+  "task_name": "changeuserinfo",
+  "total_steps": 3,
+  "valid_state_diffs": 3,
+  "predicted_actions": 3,
+  "processing_time_seconds": 67.51462912559509,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_140138_5570",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_140138_5570@example.com",
+        "phone": "555-0100"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_140138_5570",
+        "phone": "555-5137"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_140138_5570",
+        "active": false
+      }
+    }
+  ]
+}

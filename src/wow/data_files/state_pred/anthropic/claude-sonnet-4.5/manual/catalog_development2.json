@@ -1,0 +1,345 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:45:23.086837",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/manual/catalog_development2.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Meeting Room Booking",
+        "description": "Catalog category for meeting room booking",
+        "active": false
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "99c1de1081136500772e95d75e286273",
+        "name": "requested_for",
+        "type": "31",
+        "label": "Number of USB C Ports",
+        "mandatory": true
+      }
+    },
+    {
+      "tool_name": "update_catalog_category",
+      "parameters": {
+        "category_id": "64f91939c310b2107bd371edd401313b",
+        "title": "Office Supplies",
+        "active": true,
+        "order": 24,
+        "icon": "Meeting Room Booking"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item_variable",
+      "parameters": {
+        "variable_id": "913bd9f5c310b2107bd371edd40131c2",
+        "label": "Sample_label_965",
+        "mandatory": false,
+        "help_text": "Sample_help_text_661",
+        "default_value": "Sample_default_value_404",
+        "description": "Sample_description_676",
+        "order": 39,
+        "reference_qualifier": "Sample_reference_qualifier_250",
+        "max_length": 27,
+        "min": 45,
+        "max": 96
+      }
+    },
+    {
+      "tool_name": "move_catalog_items",
+      "parameters": {
+        "item_ids": [
+          "99c1de1081136500772e95d75e286273"
+        ],
+        "target_category_id": "64f91939c310b2107bd371edd401313b"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Meeting Room Booking",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Catalog category for meeting room booking",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_hide_description",
+          "tablename": "sc_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_subcategory_render_type",
+          "tablename": "sc_category",
+          "newvalue": "List",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "homepage_renderer",
+          "tablename": "sc_category",
+          "newvalue": "",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "item_option_new",
+          "newvalue": "99c1de1081136500772e95d75e286273",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "item_option_new",
+          "newvalue": "requested_for",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "item_option_new",
+          "newvalue": "31",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "Number of USB C Ports",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mandatory",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "visible_bundle",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "visible_standalone",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "visible_guide",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "visible_summary",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "visibility",
+          "tablename": "item_option_new",
+          "newvalue": "Always",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_also_request_for",
+          "tablename": "item_option_new",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Office Supplies",
+          "oldvalue": "Meeting Room Booking"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_category",
+          "newvalue": "24",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "icon",
+          "tablename": "sc_category",
+          "newvalue": "Meeting Room Booking",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sc_category",
+          "newvalue": "admin",
+          "oldvalue": "admin"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "Sample_label_965",
+          "oldvalue": "Number of USB C Ports"
+        },
+        {
+          "fieldname": "mandatory",
+          "tablename": "item_option_new",
+          "newvalue": "0",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "Sample_help_text_661",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "default_value",
+          "tablename": "item_option_new",
+          "newvalue": "Sample_default_value_404",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "item_option_new",
+          "newvalue": "Sample_description_676",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "item_option_new",
+          "newvalue": "39",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_qual",
+          "tablename": "item_option_new",
+          "newvalue": "Sample_reference_qualifier_250",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "max_length",
+          "tablename": "item_option_new",
+          "newvalue": "27",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "min",
+          "tablename": "item_option_new",
+          "newvalue": "45",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "max",
+          "tablename": "item_option_new",
+          "newvalue": "96",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "item_option_new",
+          "newvalue": "admin",
+          "oldvalue": "admin"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "sc_category",
+          "tablename": "sc_cat_item_category",
+          "newvalue": "64f91939c310b2107bd371edd401313b",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sc_cat_item",
+          "tablename": "sc_cat_item_category",
+          "newvalue": "99c1de1081136500772e95d75e286273",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

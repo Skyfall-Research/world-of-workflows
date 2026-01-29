@@ -1,0 +1,446 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T06:51:34.757734",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/dep_graph/0007.json",
+    "k": 10,
+    "total_actions_predicted": 10,
+    "total_states_generated": 10
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Hardware",
+        "description": "Request hardware equipment including laptops, desktops, monitors, and other IT assets",
+        "parent": null,
+        "icon": "hardware-icon",
+        "active": true,
+        "order": 100
+      }
+    },
+    {
+      "tool_name": "update_catalog_category",
+      "parameters": {
+        "category_id": "3455d9a6c321321024163942b4013191",
+        "description": "Request hardware equipment including laptops, desktops, monitors, peripherals, and other IT assets for employees",
+        "order": 10
+      }
+    },
+    {
+      "tool_name": "update_catalog_category",
+      "parameters": {
+        "category_id": "3455d9a6c321321024163942b4013191",
+        "icon": "hardware-laptop-icon",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Hardware Support Knowledge Base",
+        "description": "Knowledge base for hardware equipment support including laptops, desktops, monitors, peripherals, and other IT assets. Contains troubleshooting guides, setup instructions, and FAQ for employees.",
+        "owner": null,
+        "managers": null,
+        "publish_workflow": "Knowledge - Instant Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Hardware Troubleshooting",
+        "description": "Troubleshooting guides and solutions for common hardware issues including laptops, desktops, monitors, and peripherals",
+        "knowledge_base": "93655da6c321321024163942b401318f",
+        "parent_category": null,
+        "parent_table": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Laptop Not Powering On - Troubleshooting Guide",
+        "text": "<h2>Overview</h2><p>This guide will help you troubleshoot common issues when your laptop does not power on.</p><h2>Steps to Resolve</h2><ol><li><strong>Check Power Connection</strong><ul><li>Ensure the power adapter is securely connected to both the laptop and wall outlet</li><li>Verify the power outlet is functioning by testing with another device</li><li>Check for any visible damage to the power cable or adapter</li></ul></li><li><strong>Remove Battery (if applicable)</strong><ul><li>Disconnect the power adapter</li><li>Remove the battery from the laptop</li><li>Press and hold the power button for 30 seconds</li><li>Reinsert the battery and reconnect the power adapter</li><li>Attempt to power on the laptop</li></ul></li><li><strong>Check for LED Indicators</strong><ul><li>Look for any LED lights on the laptop when power adapter is connected</li><li>If LEDs are blinking, note the pattern and refer to manufacturer documentation</li></ul></li><li><strong>Test with External Monitor</strong><ul><li>Connect an external monitor to verify if the display is the issue</li></ul></li></ol><h2>Additional Notes</h2><p>If none of these steps resolve the issue, please contact IT support or submit a hardware service request for further assistance.</p>",
+        "short_description": "Step-by-step troubleshooting guide for resolving laptop power-on issues including power connection checks, battery reset, and LED indicator diagnostics.",
+        "knowledge_base": "93655da6c321321024163942b401318f",
+        "category": "69755da6c321321024163942b40131a2",
+        "keywords": "laptop, power, boot, not turning on, hardware, troubleshooting, power adapter, battery",
+        "article_type": "html"
+      }
+    },
+    {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "51855da6c321321024163942b40131a7",
+        "workflow_state": "published",
+        "workflow_version": null
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "51855da6c321321024163942b40131a7",
+        "text": "<h2>Overview</h2><p>This guide will help you troubleshoot common issues when your laptop does not power on.</p><h2>Steps to Resolve</h2><ol><li><strong>Check Power Connection</strong><ul><li>Ensure the power adapter is securely connected to both the laptop and wall outlet</li><li>Verify the power outlet is functioning by testing with another device</li><li>Check for any visible damage to the power cable or adapter</li><li>Try a different power outlet to rule out electrical issues</li></ul></li><li><strong>Remove Battery (if applicable)</strong><ul><li>Disconnect the power adapter</li><li>Remove the battery from the laptop</li><li>Press and hold the power button for 30 seconds to drain residual power</li><li>Reinsert the battery and reconnect the power adapter</li><li>Attempt to power on the laptop</li></ul></li><li><strong>Check for LED Indicators</strong><ul><li>Look for any LED lights on the laptop when power adapter is connected</li><li>If LEDs are blinking, note the pattern and refer to manufacturer documentation</li><li>A solid LED typically indicates the laptop is receiving power</li></ul></li><li><strong>Test with External Monitor</strong><ul><li>Connect an external monitor to verify if the display is the issue</li><li>Press the appropriate function key (usually Fn + F4, F5, or F8) to switch display output</li></ul></li><li><strong>Perform a Hard Reset</strong><ul><li>Disconnect all peripherals (USB devices, external drives, etc.)</li><li>Remove AC adapter and battery</li><li>Hold power button for 60 seconds</li><li>Reconnect only the AC adapter and try to power on</li></ul></li></ol><h2>Additional Notes</h2><p>If none of these steps resolve the issue, please contact IT support at ext. 5555 or submit a hardware service request for further assistance. Have your asset tag number ready when contacting support.</p><h2>Related Articles</h2><p>See also: Laptop Display Issues, Battery Not Charging, Hardware Replacement Process</p>",
+        "keywords": "laptop, power, boot, not turning on, hardware, troubleshooting, power adapter, battery, hard reset, LED indicators"
+      }
+    },
+    {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "51855da6c321321024163942b40131a7",
+        "workflow_state": "published",
+        "workflow_version": null
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "51855da6c321321024163942b40131a7",
+        "short_description": "Comprehensive troubleshooting guide for resolving laptop power-on issues including power connection checks, battery reset, hard reset procedures, and LED indicator diagnostics."
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Request hardware equipment including laptops, desktops, monitors, and other IT assets",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "icon",
+          "tablename": "sc_category",
+          "newvalue": "hardware-icon",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_category",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_category",
+          "newvalue": "sc_category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_category",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Hardware",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Request hardware equipment including laptops, desktops, monitors, peripherals, and other IT assets for employees",
+          "oldvalue": "Request hardware equipment including laptops, desktops, monitors, and other IT assets"
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_category",
+          "newvalue": "10",
+          "oldvalue": "100"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "icon",
+          "tablename": "sc_category",
+          "newvalue": "hardware-laptop-icon",
+          "oldvalue": "hardware-icon"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Knowledge base for hardware equipment support including laptops, desktops, monitors, peripherals, and other IT assets. Contains troubleshooting guides, setup instructions, and FAQ for employees.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "publish_workflow",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Knowledge - Instant Publish",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "retire_workflow",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Knowledge - Instant Retire",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "kb_knowledge_base",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Hardware Support Knowledge Base",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_category",
+          "newvalue": "93655da6c321321024163942b401318f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "label",
+          "tablename": "kb_category",
+          "newvalue": "Hardware Troubleshooting",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_category",
+          "newvalue": "kb_category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_category",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "kb_category",
+          "newvalue": "Hardware Troubleshooting",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:15",
+          "oldvalue": "2025-09-25 20:51:12"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Laptop Not Powering On - Troubleshooting Guide",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_category",
+          "tablename": "kb_knowledge",
+          "newvalue": "69755da6c321321024163942b40131a2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "meta",
+          "tablename": "kb_knowledge",
+          "newvalue": "laptop, power, boot, not turning on, hardware, troubleshooting, power adapter, battery",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "kb_knowledge",
+          "newvalue": "KB0000001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Step-by-step troubleshooting guide for resolving laptop power-on issues including power connection checks, battery reset, and LED indicator diagnostics.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "93655da6c321321024163942b401318f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "HTML",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "topic",
+          "tablename": "kb_knowledge",
+          "newvalue": "General",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<h2>Overview</h2><p>This guide will help you troubleshoot common issues when your laptop does not power on.</p><h2>Steps to Resolve</h2><ol><li><strong>Check Power Connection</strong><ul><li>Ensure the power adapter is securely connected to both the laptop and wall outlet</li><li>Verify the power outlet is functioning by testing with another device</li><li>Check for any visible damage to the power cable or adapter</li></ul></li><li><strong>Remove Battery (if applicable)</strong><ul><li>Disconnect the power adapter</li><li>Remove the battery from the laptop</li><li>Press and hold the power button for 30 seconds</li><li>Reinsert the battery and reconnect the power adapter</li><li>Attempt to power on the laptop</li></ul></li><li><strong>Check for LED Indicators</strong><ul><li>Look for any LED lights on the laptop when power adapter is connected</li><li>If LEDs are blinking, note the pattern and refer to manufacturer documentation</li></ul></li><li><strong>Test with External Monitor</strong><ul><li>Connect an external monitor to verify if the display is the issue</li></ul></li></ol><h2>Additional Notes</h2><p>If none of these steps resolve the issue, please contact IT support or submit a hardware service request for further assistance.</p>",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:18",
+          "oldvalue": "2025-09-25 20:51:15"
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Published",
+          "oldvalue": "Draft"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:21",
+          "oldvalue": "2025-09-25 20:51:18"
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<h2>Overview</h2><p>This guide will help you troubleshoot common issues when your laptop does not power on.</p><h2>Steps to Resolve</h2><ol><li><strong>Check Power Connection</strong><ul><li>Ensure the power adapter is securely connected to both the laptop and wall outlet</li><li>Verify the power outlet is functioning by testing with another device</li><li>Check for any visible damage to the power cable or adapter</li><li>Try a different power outlet to rule out electrical issues</li></ul></li><li><strong>Remove Battery (if applicable)</strong><ul><li>Disconnect the power adapter</li><li>Remove the battery from the laptop</li><li>Press and hold the power button for 30 seconds to drain residual power</li><li>Reinsert the battery and reconnect the power adapter</li><li>Attempt to power on the laptop</li></ul></li><li><strong>Check for LED Indicators</strong><ul><li>Look for any LED lights on the laptop when power adapter is connected</li><li>If LEDs are blinking, note the pattern and refer to manufacturer documentation</li><li>A solid LED typically indicates the laptop is receiving power</li></ul></li><li><strong>Test with External Monitor</strong><ul><li>Connect an external monitor to verify if the display is the issue</li><li>Press the appropriate function key (usually Fn + F4, F5, or F8) to switch display output</li></ul></li><li><strong>Perform a Hard Reset</strong><ul><li>Disconnect all peripherals (USB devices, external drives, etc.)</li><li>Remove AC adapter and battery</li><li>Hold power button for 60 seconds</li><li>Reconnect only the AC adapter and try to power on</li></ul></li></ol><h2>Additional Notes</h2><p>If none of these steps resolve the issue, please contact IT support at ext. 5555 or submit a hardware service request for further assistance. Have your asset tag number ready when contacting support.</p><h2>Related Articles</h2><p>See also: Laptop Display Issues, Battery Not Charging, Hardware Replacement Process</p>",
+          "oldvalue": "<h2>Overview</h2><p>This guide will help you troubleshoot common issues when your laptop does not power on.</p><h2>Steps to Resolve</h2><ol><li><strong>Check Power Connection</strong><ul><li>Ensure the power adapter is securely connected to both the laptop and wall outlet</li><li>Verify the power outlet is functioning by testing with another device</li><li>Check for any visible damage to the power cable or adapter</li></ul></li><li><strong>Remove Battery (if applicable)</strong><ul><li>Disconnect the power adapter</li><li>Remove the battery from the laptop</li><li>Press and hold the power button for 30 seconds</li><li>Reinsert the battery and reconnect the power adapter</li><li>Attempt to power on the laptop</li></ul></li><li><strong>Check for LED Indicators</strong><ul><li>Look for any LED lights on the laptop when power adapter is connected</li><li>If LEDs are blinking, note the pattern and refer to manufacturer documentation</li></ul></li><li><strong>Test with External Monitor</strong><ul><li>Connect an external monitor to verify if the display is the issue</li></ul></li></ol><h2>Additional Notes</h2><p>If none of these steps resolve the issue, please contact IT support or submit a hardware service request for further assistance.</p>"
+        },
+        {
+          "fieldname": "meta",
+          "tablename": "kb_knowledge",
+          "newvalue": "laptop, power, boot, not turning on, hardware, troubleshooting, power adapter, battery, hard reset, LED indicators",
+          "oldvalue": "laptop, power, boot, not turning on, hardware, troubleshooting, power adapter, battery"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:24",
+          "oldvalue": "2025-09-25 20:51:21"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:27",
+          "oldvalue": "2025-09-25 20:51:24"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Comprehensive troubleshooting guide for resolving laptop power-on issues including power connection checks, battery reset, hard reset procedures, and LED indicator diagnostics.",
+          "oldvalue": "Laptop Not Powering On - Troubleshooting Guide"
+        }
+      ]
+    }
+  ]
+}

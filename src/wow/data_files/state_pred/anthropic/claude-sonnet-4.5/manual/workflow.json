@@ -1,0 +1,262 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:32:29.496602",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/manual/workflow.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_workflow",
+      "parameters": {
+        "name": "GPU Order Workflow",
+        "description": "Workflow to order GPUs"
+      }
+    },
+    {
+      "tool_name": "update_workflow",
+      "parameters": {
+        "workflow_id": "f17306e9c3d832107bd371edd4013119",
+        "description": "Workflow to order GPUs, temporarily disabled",
+        "active": false
+      }
+    },
+    {
+      "tool_name": "add_workflow_activity",
+      "parameters": {
+        "workflow_version_id": "fff3f5a2eb113200c2b9666cd206fecf",
+        "name": "Change Review Process",
+        "activity_type": "approval"
+      }
+    },
+    {
+      "tool_name": "update_workflow_activity",
+      "parameters": {
+        "activity_id": "40758a6dc3d832107bd371edd4013127",
+        "name": "Knowledge Review Workflow"
+      }
+    },
+    {
+      "tool_name": "delete_workflow_activity",
+      "parameters": {
+        "activity_id": "40758a6dc3d832107bd371edd4013127"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_workflow",
+          "newvalue": "GPU Order Workflow",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "wf_workflow",
+          "newvalue": "Workflow to order GPUs",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "template",
+          "tablename": "wf_workflow",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_workflow",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_workflow",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "access",
+          "tablename": "wf_workflow",
+          "newvalue": "All application scopes",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "wf_workflow",
+          "newvalue": "Workflow to order GPUs, temporarily disabled",
+          "oldvalue": "Workflow to order GPUs"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "wf_workflow",
+          "newvalue": "0",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_workflow",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "workflow_version",
+          "tablename": "wf_activity",
+          "newvalue": "fff3f5a2eb113200c2b9666cd206fecf",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "Change Review Process",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_definition",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_parent",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_definition_updated",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pinned",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "out_of_date",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "Knowledge Review Workflow",
+          "oldvalue": "Change Review Process"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_activity",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:10",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "workflow_version",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "fff3f5a2eb113200c2b9666cd206fecf"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "Knowledge Review Workflow"
+        },
+        {
+          "fieldname": "activity_definition",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_parent",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "activity_definition_updated",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "pinned",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "out_of_date",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "1"
+        }
+      ]
+    }
+  ]
+}

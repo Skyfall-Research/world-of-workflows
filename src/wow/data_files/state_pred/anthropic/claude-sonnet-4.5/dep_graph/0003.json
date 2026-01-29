@@ -1,0 +1,525 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:17:41.022429",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0003.json",
+    "k": 7,
+    "total_actions_predicted": 7,
+    "total_states_generated": 7
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "IT Service Desk",
+        "description": "Primary support group for IT service requests and incidents",
+        "manager": "admin",
+        "type": "Support",
+        "email": "it.servicedesk@company.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "47545566c321321024163942b40131ea",
+        "description": "Primary support group for IT service requests, incidents, and technical assistance. Handles tier 1 and tier 2 support escalations.",
+        "parent": "IT Operations",
+        "email": "servicedesk@company.com"
+      }
+    },
+    {
+      "tool_name": "update_group_clearance",
+      "parameters": {
+        "group_id": "47545566c321321024163942b40131ea",
+        "clearance_level": "Level 2",
+        "security_classification": "Internal",
+        "access_type": "Standard",
+        "effective_date": "2024-01-15",
+        "approved_by": "admin",
+        "notes": "Standard clearance level for IT Service Desk personnel handling tier 1 and tier 2 support requests"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "IT Service Request - Standard Support",
+        "category": "IT Support Services",
+        "active": true,
+        "order": 100,
+        "description": "Submit a service request to the IT Service Desk for technical assistance, software access, or general IT support. Requests are handled by tier 1 and tier 2 support personnel.",
+        "price": "0"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "item_id": "79741966c321321024163942b40131d1",
+        "short_description": "Request technical assistance from IT Service Desk",
+        "description": "Submit a service request to the IT Service Desk for technical assistance, software access, hardware issues, or general IT support. Requests are handled by tier 1 and tier 2 support personnel with Level 2 clearance. Standard response times apply based on request priority.",
+        "order": 50
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "item_id": "79741966c321321024163942b40131d1",
+        "price": "25",
+        "active": true,
+        "category": "IT Support Services"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "79741966c321321024163942b40131d1",
+        "name": "request_type",
+        "type": "string",
+        "label": "Request Type",
+        "mandatory": true,
+        "help_text": "Select the type of IT support you require",
+        "description": "Category of IT service request being submitted",
+        "order": 10,
+        "default_value": "General Support"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "IT Service Desk",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Primary support group for IT service requests and incidents",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user_group",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "sys_user_group",
+          "newvalue": "Support",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user_group",
+          "newvalue": "it.servicedesk@company.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_user_group",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user_group",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Primary support group for IT service requests, incidents, and technical assistance. Handles tier 1 and tier 2 support escalations.",
+          "oldvalue": "Primary support group for IT service requests and incidents"
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user_group",
+          "newvalue": "servicedesk@company.com",
+          "oldvalue": "it.servicedesk@company.com"
+        },
+        {
+          "fieldname": "parent",
+          "tablename": "sys_user_group",
+          "newvalue": "IT Operations",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user_group",
+          "newvalue": "admin",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "clearance_level",
+          "tablename": "sys_user_group",
+          "newvalue": "Level 2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "security_classification",
+          "tablename": "sys_user_group",
+          "newvalue": "Internal",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "access_type",
+          "tablename": "sys_user_group",
+          "newvalue": "Standard",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "effective_date",
+          "tablename": "sys_user_group",
+          "newvalue": "2024-01-15",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approved_by",
+          "tablename": "sys_user_group",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notes",
+          "tablename": "sys_user_group",
+          "newvalue": "Standard clearance level for IT Service Desk personnel handling tier 1 and tier 2 support requests",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user_group",
+          "newvalue": "admin",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "2",
+          "oldvalue": "1"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "IT Service Request - Standard Support",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "sc_cat_item",
+          "newvalue": "IT Support Services",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Submit a service request to the IT Service Desk for technical assistance, software access, or general IT support. Requests are handled by tier 1 and tier 2 support personnel.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sc_cat_item",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sc_cat_item",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sc_cat_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "fx_price",
+          "newvalue": "fx_price",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "fx_price",
+          "newvalue": "price",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "fx_price",
+          "newvalue": "Fixed (single currency)",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "tablename": "fx_price",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "fx_price",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "fx_price",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "fx_price",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Request technical assistance from IT Service Desk",
+          "oldvalue": "IT Service Request - Standard Support"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Submit a service request to the IT Service Desk for technical assistance, software access, hardware issues, or general IT support. Requests are handled by tier 1 and tier 2 support personnel with Level 2 clearance. Standard response times apply based on request priority.",
+          "oldvalue": "Submit a service request to the IT Service Desk for technical assistance, software access, or general IT support. Requests are handled by tier 1 and tier 2 support personnel."
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "50",
+          "oldvalue": "100"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sc_cat_item",
+          "newvalue": "admin",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:15",
+          "oldvalue": "2025-09-25 20:51:12"
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_cat_item",
+          "newvalue": "25.00",
+          "oldvalue": "0.00"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sc_cat_item",
+          "newvalue": "admin",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sc_cat_item",
+          "newvalue": "2",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "amount",
+          "tablename": "fx_price",
+          "newvalue": "25.00",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "fx_price",
+          "newvalue": "admin",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "fx_price",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:18",
+          "oldvalue": "2025-09-25 20:51:15"
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "item_option_new",
+          "newvalue": "79741966c321321024163942b40131d1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "item_option_new",
+          "newvalue": "request_type",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "item_option_new",
+          "newvalue": "string",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "Request Type",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mandatory",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "Select the type of IT support you require",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "item_option_new",
+          "newvalue": "Category of IT service request being submitted",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "item_option_new",
+          "newvalue": "10",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "default_value",
+          "tablename": "item_option_new",
+          "newvalue": "General Support",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "item_option_new",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "item_option_new",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "item_option_new",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "trajectory_file": "0007.json",
+  "task_name": "0007",
+  "total_steps": 10,
+  "valid_state_diffs": 10,
+  "predicted_actions": 10,
+  "processing_time_seconds": 8.732737064361572,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "John.Summit.123",
+        "first_name": "John",
+        "last_name": "Summit",
+        "email": "john.summit.123@example.com"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_140",
+        "model": "Precision T3500 Workstation",
+        "assigned_to": "0529b96c5330f210f8bb51a0a0490eef",
+        "cost": "500"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Group",
+        "description": "Group for applied research"
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Engineers",
+        "description": "Group for applied research engineers"
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "members": [
+          "0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "79e06d3c53303210f8bb51a0a0490eee",
+        "parent": "7cbd95f053303210f8bb51a0a0490ef0"
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "79e06d3c53303210f8bb51a0a0490eee"
+      }
+    },
+    {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "members": [
+          "0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "79e06d3c53303210f8bb51a0a0490eee",
+        "members": [
+          "0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "deleted_records": {
+    "54dc3486832572508f2298c6feaad3b3": "incident INC0010058: Database connection timeout",
+    "1fdc3486832572508f2298c6feaad3c8": "problem PRB0040047: Recurring network latency",
+    "6aecf486832572508f2298c6feaad3c3": "requested item RITM0010074 for user Zara Hussain",
+    "aeecf486832572508f2298c6feaad3c2": "catalog request REQ0010074 for user Zara Hussain",
+    "510d3c86832572508f2298c6feaad329": "requested item RITM0010075 for user Oliver Nguyen",
+    "950d3c86832572508f2298c6feaad328": "catalog request REQ0010075 for user Oliver Nguyen",
+    "3b1d30c6832572508f2298c6feaad3c4": "requested item RITM0010076 for user Layla Thompson",
+    "7f1d30c6832572508f2298c6feaad3c3": "catalog request REQ0010076 for user Layla Thompson",
+    "b6acfc46832572508f2298c6feaad381": "user Zara Hussain",
+    "02bcfc46832572508f2298c6feaad3a2": "user Oliver Nguyen",
+    "09ccb086832572508f2298c6feaad37b": "user Layla Thompson"
+  }
+}

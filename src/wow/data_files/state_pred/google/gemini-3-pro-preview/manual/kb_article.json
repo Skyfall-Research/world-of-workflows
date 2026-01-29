@@ -1,0 +1,385 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T11:30:12.829680",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/kb_article.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "text": "Security guidelines and compliance requirements",
+        "short_description": "Security Best Practices",
+        "knowledge_base": "Sample_knowledge_base_948",
+        "category": "HR Services"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "62563d6dc35832107bd371edd4013158",
+        "short_description": "Security Best Practices for ServiceNow IT operations"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "62563d6dc35832107bd371edd4013158",
+        "category": "IT operations"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "text": "HR services are provided to the employees of the organization.",
+        "short_description": "HR Services with updated category",
+        "knowledge_base": "Sample_knowledge_base_949",
+        "category": "HR Services"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "b7c735e5c39832107bd371edd40131a6",
+        "short_description": "HR guidelines"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Security Best Practices",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "Security guidelines and compliance requirements",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "Sample_knowledge_base_948",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "kb_knowledge",
+          "newvalue": "HR Services",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "HTML",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "topic",
+          "tablename": "kb_knowledge",
+          "newvalue": "General",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "kb_knowledge",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "kb_knowledge",
+          "newvalue": "KB0010042",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "view_as_allowed",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "use_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "helpful_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_suggesting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_attachments",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "generated_with_now_assist",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_commenting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "direct",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_view_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "kb_knowledge",
+          "newvalue": "94c8e71b2d3f4a5b6c7d8e9f0a1b2c3d",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Security Best Practices for ServiceNow IT operations",
+          "oldvalue": "Security Best Practices"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "category",
+          "tablename": "kb_knowledge",
+          "newvalue": "IT operations",
+          "oldvalue": "HR Services"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "HR Services with updated category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "HR services are provided to the employees of the organization.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "Sample_knowledge_base_949",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "kb_knowledge",
+          "newvalue": "HR Services",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "HTML",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "topic",
+          "tablename": "kb_knowledge",
+          "newvalue": "General",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "kb_knowledge",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "kb_knowledge",
+          "newvalue": "KB0010043",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "view_as_allowed",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "use_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "helpful_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_suggesting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_attachments",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "generated_with_now_assist",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_commenting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "direct",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_view_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "kb_knowledge",
+          "newvalue": "b2c3d4e5f67890123456789abcdef012",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "HR guidelines",
+          "oldvalue": "HR Services with updated category"
+        }
+      ]
+    }
+  ]
+}

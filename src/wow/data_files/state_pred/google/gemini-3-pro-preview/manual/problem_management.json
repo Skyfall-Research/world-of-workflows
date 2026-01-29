@@ -1,0 +1,803 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T08:37:25.059217",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/problem_management.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Email server performance degradation"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "text": "Software installation and licensing information",
+        "short_description": "Problem Resolution Guide",
+        "knowledge_base": "Sample_knowledge_base_342",
+        "category": "Security"
+      }
+    },
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "Sample_asset_tag_465",
+        "display_name": "Nuclear Power Plant"
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "SQL database performance degradation",
+        "urgency": "1",
+        "impact": "1",
+        "assigned_to": "000753bdc3ff6a107bd371edd40131ab"
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "17370261c31c32107bd371edd401317f",
+        "location": "Toronto",
+        "assigned_to": "000e6e0dc33326107bd371edd4013118",
+        "cost": "Sample_cost_493",
+        "purchase_date": "Sample_purchase_date_515",
+        "warranty_expiration": "Sample_warranty_expiration_231",
+        "category": "Security"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:00:05",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "reopen_count",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "related_incidents",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workaround_applied",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "major_problem",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "problem",
+          "newvalue": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "problem_state",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "44g7429ddd0a808ae00486d7bad87444",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 21:00:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "problem_state",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "Open",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "9922fa11c4e932107bd371edd401329f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "problem",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "tablename": "problem",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "problem",
+          "newvalue": "4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "88h8530eee1b919bf11597e8bce98555",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 21:00:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "9922fa11c4e932107bd371edd401329f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "problem",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "problem",
+          "newvalue": "PRB0040001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "problem",
+          "newvalue": "Email server performance degradation",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "problem",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "problem",
+          "newvalue": "2025-09-25 21:00:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "problem",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:00:00",
+          "oldvalue": "2025-09-25 21:00:05"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:05:05",
+          "oldvalue": "2025-09-25 21:05:00"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "Software installation and licensing information",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "8472fa11c4e932107bd371edd401399a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "kb_knowledge",
+          "newvalue": "KB0010001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "HTML",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 21:05:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Problem Resolution Guide",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "workflow_state",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "kb_knowledge",
+          "newvalue": "Security",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "generated_with_now_assist",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "5562fa11c4e932107bd371edd401377b",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "Sample_knowledge_base_342",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_commenting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "topic",
+          "tablename": "kb_knowledge",
+          "newvalue": "General",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "view_as_allowed",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "ab33fa11c4e932107bd371edd401888e",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_suggesting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 21:05:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:05:00",
+          "oldvalue": "2025-09-25 21:00:05"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:05:10",
+          "oldvalue": "2025-09-25 21:05:05"
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_asset",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_name",
+          "tablename": "alm_asset",
+          "newvalue": "Nuclear Power Plant",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_asset",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_asset",
+          "newvalue": "In use",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_asset",
+          "newvalue": "Sample_asset_tag_465",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pre_allocated",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "skip_sync",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "alm_asset",
+          "newvalue": "alm_asset",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active_to",
+          "tablename": "alm_asset",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "9426fa12c4e932107bd371edd401311b",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "alm_asset",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "install_status",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "In use",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 21:05:10",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "bb44fa11c4e932107bd371edd401888e",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "In use",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:05:05",
+          "oldvalue": "2025-09-25 21:05:00"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:05:20",
+          "oldvalue": "2025-09-25 21:05:15"
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "problem",
+          "newvalue": "000753bdc3ff6a107bd371edd40131ab",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "related_incidents",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workaround_applied",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "major_problem",
+          "tablename": "problem",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "problem",
+          "newvalue": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "problem_state",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "44g7429ddd0a808ae00486d7bad87444",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 21:05:15",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "problem_state",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "Open",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "1122fa11c4e932107bd371edd401440g",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "problem",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "88h8530eee1b919bf11597e8bce98555",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 21:05:15",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "1122fa11c4e932107bd371edd401440g",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "problem",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "problem",
+          "newvalue": "PRB0040002",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "problem",
+          "newvalue": "SQL database performance degradation",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "problem",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "problem",
+          "newvalue": "2025-09-25 21:05:15",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "problem",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:05:15",
+          "oldvalue": "2025-09-25 21:05:10"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 21:05:25",
+          "oldvalue": "2025-09-25 21:05:20"
+        },
+        {
+          "fieldname": "location",
+          "tablename": "alm_asset",
+          "newvalue": "Toronto",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_asset",
+          "newvalue": "000e6e0dc33326107bd371edd4013118",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_asset",
+          "newvalue": "Sample_cost_493",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

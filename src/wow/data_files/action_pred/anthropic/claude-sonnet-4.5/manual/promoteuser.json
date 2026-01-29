@@ -1,0 +1,58 @@
+{
+  "trajectory_file": "promoteuser.json",
+  "task_name": "promoteuser",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 6.563470840454102,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "user_a_20251007_140912_5773",
+        "first_name": "User",
+        "last_name": "A",
+        "email": "user_a_20251007_140912_5773@example.com"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "user_b_20251007_140912_1334",
+        "first_name": "User",
+        "last_name": "B",
+        "email": "user_b_20251007_140912_1334@example.com"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "db5fbc48c3a83e1024163942b4013193",
+        "manager": "db5fbc48c3a83e1024163942b4013193"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "db5fbc48c3a83e1024163942b4013193",
+        "roles": [
+          "2831a114c611228501d4ea6c309d626d"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "db5fbc48c3a83e1024163942b4013193",
+        "active": false
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "db5fbc48c3a83e1024163942b4013193",
+        "active": false
+      }
+    }
+  ]
+}

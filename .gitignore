@@ -1,0 +1,17 @@
+**/__pycache__/**
+*.pyc
+**/.DS_Store
+**/*test*.py
+action_pred/**
+state_pred/**
+test_graph.py
+# test_results
+# Environment variables (keep .env.example but ignore .env)
+.env
+# Virtual environment
+.venv/
+venv/
+# Benchmark results
+benchmark_results/
+agentic_task_results*/
+audits.json

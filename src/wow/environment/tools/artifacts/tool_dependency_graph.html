@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Tool Dependency Graph</title>
+<style>body{margin:0;font-family:sans-serif;background:#fff;overflow:auto}
+svg{width:100%;height:100vh;display:block}
+.node{cursor:pointer;transition:opacity .3s}.node circle{stroke:#333;stroke-width:2.5}
+.node text{fill:#fff;font-size:12px;font-weight:bold;text-anchor:middle;pointer-events:none}
+.edge{stroke:#555;stroke-width:2;fill:none;opacity:.6;transition:opacity .3s}
+.dimmed{opacity:.15!important}
+marker path{transition:opacity .3s}
+.header{fill:#fff;font-size:16px;font-weight:bold;text-anchor:middle}
+.header-bg{stroke:#333;stroke-width:2.5}</style>
+</head>
+<body>
+<svg id="graph" viewBox="-150.0 -600.0 4140.0 1100.0">
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0,0 L0,12 L12,6 z" fill="#555"/></marker></defs>
+<g id="edges"></g><g id="nodes"></g><g id="headers"></g>
+</svg>
+<script>
+const nodes=[{"id": "change_request_item_priority", "x": 2480.0, "y": -400.0, "type": "patch", "color": "#FF9800"}, {"id": "create_item_request", "x": 0.0, "y": 200.0, "type": "post", "color": "#4CAF50"}, {"id": "create_asset", "x": 0.0, "y": -200.0, "type": "post", "color": "#4CAF50"}, {"id": "update_asset", "x": 2960.0, "y": -200.0, "type": "patch", "color": "#FF9800"}, {"id": "delete_asset", "x": 3360.0, "y": 0.0, "type": "delete", "color": "#F44336"}, {"id": "update_hardware_asset", "x": 2720.0, "y": 200.0, "type": "patch", "color": "#FF9800"}, {"id": "update_catalog_item", "x": 2480.0, "y": 0.0, "type": "patch", "color": "#FF9800"}, {"id": "create_catalog_category", "x": 240.0, "y": -200.0, "type": "post", "color": "#4CAF50"}, {"id": "delete_catalog_category", "x": 3600.0, "y": 0.0, "type": "delete", "color": "#F44336"}, {"id": "create_catalog_item", "x": 480.0, "y": -200.0, "type": "post", "color": "#4CAF50"}, {"id": "update_catalog_category", "x": 2240.0, "y": 0.0, "type": "patch", "color": "#FF9800"}, {"id": "order_catalog_item", "x": 240.0, "y": 400.0, "type": "post", "color": "#4CAF50"}, {"id": "create_catalog_item_variable", "x": 720.0, "y": -200.0, "type": "post", "color": "#4CAF50"}, {"id": "update_catalog_item_variable", "x": 2720.0, "y": 0.0, "type": "patch", "color": "#FF9800"}, {"id": "add_change_task", "x": 0.0, "y": -400.0, "type": "post", "color": "#4CAF50"}, {"id": "approve_change", "x": 2240.0, "y": -400.0, "type": "patch", "color": "#FF9800"}, {"id": "create_change_request", "x": 240.0, "y": 0.0, "type": "post", "color": "#4CAF50"}, {"id": "reject_change", "x": 2480.0, "y": -200.0, "type": "patch", "color": "#FF9800"}, {"id": "submit_change_for_approval", "x": 480.0, "y": 400.0, "type": "post", "color": "#4CAF50"}, {"id": "update_change_request", "x": 1600.0, "y": 0.0, "type": "put", "color": "#2196F3"}, {"id": "add_file_to_changeset", "x": 240.0, "y": -400.0, "type": "post", "color": "#4CAF50"}, {"id": "commit_changeset", "x": 2720.0, "y": -400.0, "type": "patch", "color": "#FF9800"}, {"id": "publish_changeset", "x": 2240.0, "y": -200.0, "type": "patch", "color": "#FF9800"}, {"id": "update_changeset", "x": 2960.0, "y": 0.0, "type": "patch", "color": "#FF9800"}, {"id": "add_comment", "x": 1120.0, "y": 0.0, "type": "put", "color": "#2196F3"}, {"id": "create_incident", "x": 720.0, "y": 0.0, "type": "post", "color": "#4CAF50"}, {"id": "resolve_incident", "x": 1360.0, "y": 0.0, "type": "put", "color": "#2196F3"}, {"id": "update_incident", "x": 1840.0, "y": 0.0, "type": "put", "color": "#2196F3"}, {"id": "create_article", "x": 720.0, "y": -400.0, "type": "post", "color": "#4CAF50"}, {"id": "create_category", "x": 0.0, "y": 0.0, "type": "post", "color": "#4CAF50"}, {"id": "create_knowledge_base", "x": 240.0, "y": 200.0, "type": "post", "color": "#4CAF50"}, {"id": "publish_article", "x": 2960.0, "y": -400.0, "type": "patch", "color": "#FF9800"}, {"id": "update_article", "x": 2720.0, "y": -200.0, "type": "patch", "color": "#FF9800"}, {"id": "create_script_include", "x": 720.0, "y": 200.0, "type": "post", "color": "#4CAF50"}, {"id": "delete_script_include", "x": 3840.0, "y": 0.0, "type": "delete", "color": "#F44336"}, {"id": "update_script_include", "x": 2960.0, "y": 200.0, "type": "patch", "color": "#FF9800"}, {"id": "create_user", "x": 0.0, "y": 400.0, "type": "post", "color": "#4CAF50"}, {"id": "update_user", "x": 2240.0, "y": 400.0, "type": "patch", "color": "#FF9800"}, {"id": "create_group", "x": 480.0, "y": 0.0, "type": "post", "color": "#4CAF50"}, {"id": "update_group", "x": 2240.0, "y": 200.0, "type": "patch", "color": "#FF9800"}, {"id": "add_group_members", "x": 480.0, "y": -400.0, "type": "post", "color": "#4CAF50"}, {"id": "update_group_clearance", "x": 2480.0, "y": 200.0, "type": "patch", "color": "#FF9800"}, {"id": "update_user_clearance", "x": 2480.0, "y": 400.0, "type": "patch", "color": "#FF9800"}, {"id": "create_problem", "x": 480.0, "y": 200.0, "type": "post", "color": "#4CAF50"}],edges=[{"source": "create_asset", "target": "update_asset"}, {"source": "create_asset", "target": "delete_asset"}, {"source": "update_asset", "target": "update_asset"}, {"source": "update_asset", "target": "delete_asset"}, {"source": "update_hardware_asset", "target": "update_hardware_asset"}, {"source": "update_catalog_item", "target": "update_catalog_item"}, {"source": "update_catalog_item", "target": "order_catalog_item"}, {"source": "update_catalog_item", "target": "create_catalog_item_variable"}, {"source": "create_catalog_category", "target": "delete_catalog_category"}, {"source": "create_catalog_category", "target": "update_catalog_category"}, {"source": "create_catalog_item", "target": "update_catalog_item"}, {"source": "create_catalog_item", "target": "order_catalog_item"}, {"source": "create_catalog_item", "target": "create_catalog_item_variable"}, {"source": "update_catalog_category", "target": "delete_catalog_category"}, {"source": "update_catalog_category", "target": "update_catalog_category"}, {"source": "order_catalog_item", "target": "change_request_item_priority"}, {"source": "create_catalog_item_variable", "target": "update_catalog_item_variable"}, {"source": "update_catalog_item_variable", "target": "update_catalog_item_variable"}, {"source": "create_change_request", "target": "add_change_task"}, {"source": "create_change_request", "target": "update_change_request"}, {"source": "update_change_request", "target": "add_change_task"}, {"source": "update_change_request", "target": "update_change_request"}, {"source": "commit_changeset", "target": "add_file_to_changeset"}, {"source": "commit_changeset", "target": "commit_changeset"}, {"source": "commit_changeset", "target": "publish_changeset"}, {"source": "commit_changeset", "target": "update_changeset"}, {"source": "publish_changeset", "target": "add_file_to_changeset"}, {"source": "publish_changeset", "target": "commit_changeset"}, {"source": "publish_changeset", "target": "publish_changeset"}, {"source": "publish_changeset", "target": "update_changeset"}, {"source": "update_changeset", "target": "add_file_to_changeset"}, {"source": "update_changeset", "target": "commit_changeset"}, {"source": "update_changeset", "target": "publish_changeset"}, {"source": "update_changeset", "target": "update_changeset"}, {"source": "add_comment", "target": "add_comment"}, {"source": "add_comment", "target": "resolve_incident"}, {"source": "add_comment", "target": "update_incident"}, {"source": "create_incident", "target": "add_comment"}, {"source": "create_incident", "target": "resolve_incident"}, {"source": "create_incident", "target": "update_incident"}, {"source": "resolve_incident", "target": "add_comment"}, {"source": "resolve_incident", "target": "resolve_incident"}, {"source": "resolve_incident", "target": "update_incident"}, {"source": "update_incident", "target": "add_comment"}, {"source": "update_incident", "target": "resolve_incident"}, {"source": "update_incident", "target": "update_incident"}, {"source": "create_article", "target": "publish_article"}, {"source": "create_article", "target": "update_article"}, {"source": "create_category", "target": "create_article"}, {"source": "create_category", "target": "update_article"}, {"source": "create_knowledge_base", "target": "create_article"}, {"source": "publish_article", "target": "publish_article"}, {"source": "publish_article", "target": "update_article"}, {"source": "update_article", "target": "publish_article"}, {"source": "update_article", "target": "update_article"}, {"source": "create_script_include", "target": "delete_script_include"}, {"source": "create_script_include", "target": "update_script_include"}, {"source": "update_script_include", "target": "delete_script_include"}, {"source": "update_script_include", "target": "update_script_include"}, {"source": "create_user", "target": "create_asset"}, {"source": "create_user", "target": "update_asset"}, {"source": "create_user", "target": "update_hardware_asset"}, {"source": "create_user", "target": "order_catalog_item"}, {"source": "create_user", "target": "add_change_task"}, {"source": "create_user", "target": "create_change_request"}, {"source": "create_user", "target": "update_change_request"}, {"source": "create_user", "target": "create_incident"}, {"source": "create_user", "target": "update_incident"}, {"source": "create_user", "target": "create_article"}, {"source": "create_user", "target": "create_knowledge_base"}, {"source": "create_user", "target": "update_article"}, {"source": "create_user", "target": "create_user"}, {"source": "create_user", "target": "update_user"}, {"source": "create_user", "target": "create_group"}, {"source": "create_user", "target": "update_group"}, {"source": "create_user", "target": "update_user_clearance"}, {"source": "create_user", "target": "create_problem"}, {"source": "update_user", "target": "create_asset"}, {"source": "update_user", "target": "update_asset"}, {"source": "update_user", "target": "update_hardware_asset"}, {"source": "update_user", "target": "order_catalog_item"}, {"source": "update_user", "target": "add_change_task"}, {"source": "update_user", "target": "create_change_request"}, {"source": "update_user", "target": "update_change_request"}, {"source": "update_user", "target": "create_incident"}, {"source": "update_user", "target": "update_incident"}, {"source": "update_user", "target": "create_article"}, {"source": "update_user", "target": "create_knowledge_base"}, {"source": "update_user", "target": "update_article"}, {"source": "update_user", "target": "create_user"}, {"source": "update_user", "target": "update_user"}, {"source": "update_user", "target": "create_group"}, {"source": "update_user", "target": "update_group"}, {"source": "update_user", "target": "update_user_clearance"}, {"source": "update_user", "target": "create_problem"}, {"source": "create_group", "target": "create_change_request"}, {"source": "create_group", "target": "update_change_request"}, {"source": "create_group", "target": "create_incident"}, {"source": "create_group", "target": "update_incident"}, {"source": "create_group", "target": "create_group"}, {"source": "create_group", "target": "update_group"}, {"source": "create_group", "target": "add_group_members"}, {"source": "create_group", "target": "update_group_clearance"}, {"source": "update_group", "target": "create_change_request"}, {"source": "update_group", "target": "update_change_request"}, {"source": "update_group", "target": "create_incident"}, {"source": "update_group", "target": "update_incident"}, {"source": "update_group", "target": "create_group"}, {"source": "update_group", "target": "update_group"}, {"source": "update_group", "target": "add_group_members"}, {"source": "update_group", "target": "update_group_clearance"}];
+const scale=80;
+const headers=[
+{x:0,y:-550.0,text:"CREATE (POST)",color:"#4CAF50"},
+{x:1120,y:-550.0,text:"UPDATE (PUT)",color:"#2196F3"},
+{x:2240,y:-550.0,text:"MODIFY (PATCH)",color:"#FF9800"},
+{x:3360,y:-550.0,text:"DELETE",color:"#F44336"}
+];
+const nodeMap=new Map(nodes.map(n=>[n.id,n]));
+let selected=null;
+
+const edgesG=document.getElementById('edges');
+const nodeRadius=45;
+const arrowOffset=12;
+edges.forEach(e=>{
+    const s=nodeMap.get(e.source),t=nodeMap.get(e.target);
+    const line=document.createElementNS('http://www.w3.org/2000/svg','path');
+
+    if(e.source===e.target){
+        // Self-loop: large circular arc above the node
+        const loopSize=nodeRadius*3;
+        const sx=s.x-nodeRadius*0.5,sy=s.y-nodeRadius*0.866;
+        const tx=s.x+nodeRadius*0.5,ty=s.y-nodeRadius*0.866;
+        const cx1=s.x-loopSize*0.8,cy1=s.y-loopSize;
+        const cx2=s.x+loopSize*0.8,cy2=s.y-loopSize;
+        line.setAttribute('d',`M${sx},${sy} C${cx1},${cy1} ${cx2},${cy2} ${tx},${ty}`);
+    }else{
+        // Regular edge
+        const dx=t.x-s.x,dy=t.y-s.y;
+        const dist=Math.sqrt(dx*dx+dy*dy);
+        const ux=dx/dist,uy=dy/dist;
+        const sx=s.x+ux*nodeRadius,sy=s.y+uy*nodeRadius;
+        const tx=t.x-ux*(nodeRadius+arrowOffset),ty=t.y-uy*(nodeRadius+arrowOffset);
+        const cx=(sx+tx)/2+dy*0.15,cy=(sy+ty)/2-dx*0.15;
+        line.setAttribute('d',`M${sx},${sy} Q${cx},${cy} ${tx},${ty}`);
+    }
+
+    line.setAttribute('class','edge');
+    line.setAttribute('marker-end','url(#arrow)');
+    line.dataset.source=e.source;
+    line.dataset.target=e.target;
+    edgesG.appendChild(line);
+});
+
+const nodesG=document.getElementById('nodes');
+nodes.forEach(n=>{
+    const g=document.createElementNS('http://www.w3.org/2000/svg','g');
+    g.setAttribute('class','node');
+    g.setAttribute('transform',`translate(${n.x},${n.y})`);
+    const circle=document.createElementNS('http://www.w3.org/2000/svg','circle');
+    circle.setAttribute('r','45');
+    circle.setAttribute('fill',n.color);
+    g.appendChild(circle);
+    const text=document.createElementNS('http://www.w3.org/2000/svg','text');
+    const words=n.id.split('_');
+    const startY=-(words.length-1)*0.6;
+    words.forEach((word,i)=>{
+        const tspan=document.createElementNS('http://www.w3.org/2000/svg','tspan');
+        tspan.textContent=word;
+        tspan.setAttribute('x','0');
+        tspan.setAttribute('dy',i===0?`${startY}em`:'1.2em');
+        text.appendChild(tspan);
+    });
+    g.appendChild(text);
+    g.onclick=()=>{
+        if(selected===n.id){selected=null;document.querySelectorAll('.dimmed').forEach(el=>el.classList.remove('dimmed'));return}
+        selected=n.id;
+        const connected=new Set([n.id]);
+        edges.forEach(e=>{if(e.source===n.id)connected.add(e.target);if(e.target===n.id)connected.add(e.source)});
+        document.querySelectorAll('.node').forEach(node=>{if(!connected.has(node.__data__))node.classList.add('dimmed')});
+        document.querySelectorAll('.edge').forEach(edge=>{
+            if(edge.dataset.source!==n.id&&edge.dataset.target!==n.id)edge.classList.add('dimmed');
+        });
+    };
+    g.__data__=n.id;
+    nodesG.appendChild(g);
+});
+
+const headersG=document.getElementById('headers');
+headers.forEach(h=>{
+    const rect=document.createElementNS('http://www.w3.org/2000/svg','rect');
+    rect.setAttribute('x',h.x-80);
+    rect.setAttribute('y',h.y-15);
+    rect.setAttribute('width','160');
+    rect.setAttribute('height','30');
+    rect.setAttribute('rx','10');
+    rect.setAttribute('fill',h.color);
+    rect.setAttribute('class','header-bg');
+    headersG.appendChild(rect);
+    const text=document.createElementNS('http://www.w3.org/2000/svg','text');
+    text.setAttribute('x',h.x);
+    text.setAttribute('y',h.y+5);
+    text.setAttribute('class','header');
+    text.textContent=h.text;
+    headersG.appendChild(text);
+});
+</script>
+</body>
+</html>

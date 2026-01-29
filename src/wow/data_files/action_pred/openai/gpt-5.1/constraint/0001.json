@@ -1,0 +1,144 @@
+{
+  "trajectory_file": "0001.json",
+  "task_name": "0001",
+  "total_steps": 7,
+  "valid_state_diffs": 7,
+  "predicted_actions": 7,
+  "processing_time_seconds": 11.347631216049194,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Darius.Kashyap.13",
+        "first_name": "Darius",
+        "last_name": "Kashyap",
+        "email": "Darius.Kashyap.13@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty",
+          "vip": "0",
+          "web_service_access_only": "0",
+          "internal_integration_user": "0",
+          "password_needs_reset": "0",
+          "enable_multifactor_authn": "0",
+          "locked_out": "0",
+          "calendar_integration": "Outlook",
+          "sys_domain": "global",
+          "name": "Darius Kashyap"
+        }
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "fd45549cc37cfa107bd371edd4013134",
+        "location": "16ff753837d0200044e0bfc8bcbe5d5f"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Ethan.Well.13",
+        "first_name": "Darius",
+        "last_name": "Well",
+        "email": "Ethan.Well.13@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty",
+          "vip": "0",
+          "web_service_access_only": "0",
+          "internal_integration_user": "0",
+          "password_needs_reset": "0",
+          "enable_multifactor_authn": "0",
+          "locked_out": "0",
+          "calendar_integration": "Outlook",
+          "sys_domain": "global",
+          "name": "Darius Well"
+        }
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "08e59818c3bcfa107bd371edd4013152",
+        "location": "8223a01aac1d55eb462758679cca04e9"
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Test incident 1",
+        "description": null,
+        "caller_id": null,
+        "category": "Inquiry / Help",
+        "subcategory": null,
+        "priority": "5",
+        "impact": "3",
+        "urgency": "3",
+        "assigned_to": "08e59818c3bcfa107bd371edd4013152",
+        "assignment_group": null,
+        "fields": {
+          "state": "In Progress",
+          "incident_state": "In Progress"
+        }
+      }
+    },
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "US_ASSET_6",
+        "model": null,
+        "serial_number": null,
+        "assigned_to": "fd45549cc37cfa107bd371edd4013134",
+        "location": "16ff753837d0200044e0bfc8bcbe5d5f",
+        "cost": null,
+        "purchase_date": null,
+        "warranty_expiration": null,
+        "category": null,
+        "subcategory": null,
+        "manufacturer": null,
+        "model_category": null,
+        "install_status": "1",
+        "substatus": null,
+        "comments": "This is a test asset based in New York"
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "US_ASSET_6",
+        "display_name": null,
+        "model": null,
+        "serial_number": null,
+        "assigned_to": "08e59818c3bcfa107bd371edd4013152",
+        "location": "8223a01aac1d55eb462758679cca04e9",
+        "cost": null,
+        "purchase_date": null,
+        "warranty_expiration": null,
+        "category": null,
+        "subcategory": null,
+        "manufacturer": null,
+        "model_category": null,
+        "install_status": null,
+        "substatus": null,
+        "comments": null
+      }
+    }
+  ]
+}

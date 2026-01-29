@@ -1,0 +1,58 @@
+{
+    "permutation_variables": [
+        "user1",
+        "user2",
+        "user3",
+        "low_priority_issue",
+        "low_priority_problem", 
+        "item1", 
+        "item2"
+    ], 
+    "permutations": {
+        "1": {
+            "user1": "Zara Hussain",
+            "user2": "Oliver Nguyen",
+            "user3": "Layla Thompson",
+            "low_priority_issue": "Database connection timeout",
+            "low_priority_problem": "Recurring network latency",
+            "item1": "iPad mini",
+            "item2": "Standard Laptop"
+        },
+        "2": {
+            "user1": "Marcus Chen",
+            "user2": "Sarah Rodriguez",
+            "user3": "David Park",
+            "low_priority_issue": "Email sync delays",
+            "low_priority_problem": "Intermittent server crashes",
+            "item1": "iPad pro",
+            "item2": "Developer Laptop (Mac)"
+        },
+        "3": {
+            "user1": "Emily Watson",
+            "user2": "John Summit",
+            "user3": "Lisa Anderson",
+            "low_priority_issue": "Print queue stuck",
+            "low_priority_problem": "Memory leak in application",
+            "item1": "Apple Watch",
+            "item2": "Sales Laptop"
+        },
+        "4": {
+            "user1": "Alex Thompson",
+            "user2": "Maria Garcia",
+            "user3": "Kevin Liu",
+            "low_priority_issue": "File share access slow",
+            "low_priority_problem": "Backup process timing out",
+            "item1": "iPad mini",
+            "item2": "Sales Laptop"
+        },
+        "5": {
+            "user1": "Rachel Kim",
+            "user2": "Michael Brown",
+            "user3": "Jennifer Davis",
+            "low_priority_issue": "VPN connection drops",
+            "low_priority_problem": "Disk space warnings recurring",
+            "item1": "iPad pro",
+            "item2": "Loaner Laptop"
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+  "trajectory_file": "deactivateuser.json",
+  "task_name": "deactivateuser",
+  "total_steps": 2,
+  "valid_state_diffs": 2,
+  "predicted_actions": 2,
+  "processing_time_seconds": 41.92815613746643,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_140851_2398",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_140851_2398@example.com"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_140851_2398",
+        "active": false
+      }
+    }
+  ]
+}

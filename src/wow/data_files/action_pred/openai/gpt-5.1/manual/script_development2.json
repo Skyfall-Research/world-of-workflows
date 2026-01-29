@@ -1,0 +1,86 @@
+{
+  "trajectory_file": "script_development2.json",
+  "task_name": "script_development2",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 11.755681037902832,
+  "predictions": [
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "data_sync",
+        "script": "function DataSync() { /* Sample script code */ }",
+        "description": "Sample code for data sync",
+        "api_name": "global.data_sync",
+        "client_callable": true,
+        "active": false,
+        "access": "package_private"
+      }
+    },
+    {
+      "tool_name": "create_changeset",
+      "parameters": {
+        "name": "data_sync",
+        "application": "global",
+        "description": "update set for data sync",
+        "developer": null
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "developer.bob.283",
+        "first_name": "Bob",
+        "last_name": "Developer",
+        "email": "bob.developer@example.com",
+        "title": "Developer",
+        "department": "221f79b7c6112284005d646b76ab978c",
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "name": "Bob Developer",
+          "notification": "2",
+          "vip": "0",
+          "locked_out": "0",
+          "web_service_access_only": "0",
+          "internal_integration_user": "0",
+          "password_needs_reset": "0",
+          "sys_domain": "global",
+          "sys_class_name": "sys_user",
+          "edu_status": "faculty",
+          "calendar_integration": "1",
+          "enable_multifactor_authn": "0",
+          "hashed_user_id": "7d1ada15296352214c454f8a83faab7060a1d3cbb00e19e6c20f53d2988ff6bc",
+          "pwd_enrollment_verification": "12c34f0deb6001006a668c505206fefd",
+          "pwd_enrollment_status": "2",
+          "notif_device_type": "Email",
+          "notif_device_name": "Primary email",
+          "notif_device_email_address": "bob.developer@example.com",
+          "notif_device_primary_email": "1",
+          "notif_device_active": "1",
+          "notif_device_order": "1"
+        }
+      }
+    },
+    {
+      "tool_name": "update_script_include",
+      "parameters": {
+        "script_include_id": "data_sync",
+        "client_callable": false
+      }
+    },
+    {
+      "tool_name": "commit_changeset",
+      "parameters": {
+        "changeset_id": "data_sync",
+        "commit_message": "Complete update set for data_sync"
+      }
+    }
+  ]
+}

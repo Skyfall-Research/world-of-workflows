@@ -1,0 +1,100 @@
+{
+  "trajectory_file": "0002.json",
+  "task_name": "0002",
+  "total_steps": 7,
+  "valid_state_diffs": 7,
+  "predicted_actions": 7,
+  "processing_time_seconds": 9.823718786239624,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Fred.Jones.11",
+        "first_name": "Fred",
+        "last_name": "Jones",
+        "email": "Fred.Jones.11@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "bd3928dcc3fcfa107bd371edd401314e",
+        "department": "Knowledge Base"
+      }
+    },
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Example KB 1",
+        "description": "This is a test knowledge base",
+        "owner": null,
+        "managers": null,
+        "publish_workflow": "Knowledge - Instant Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Example Category 1",
+        "description": null,
+        "knowledge_base": "e86c601cc3fcfa107bd371edd401310c",
+        "parent_category": null,
+        "parent_table": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Example Article 1",
+        "text": "This is a test article",
+        "short_description": "Example Article 1",
+        "knowledge_base": "e86c601cc3fcfa107bd371edd401310c",
+        "category": "778de0d0c3303e107bd371edd4013128",
+        "keywords": null,
+        "article_type": "text"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "ff2e20d0c3303e107bd371edd40131a4",
+        "title": null,
+        "text": null,
+        "short_description": null,
+        "category": null,
+        "keywords": null
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "6816f79cc0a8016401c5a33be04be441",
+        "department": "221f79b7c6112284005d646b76ab978c",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": null
+      }
+    }
+  ]
+}

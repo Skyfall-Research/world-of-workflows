@@ -1,0 +1,64 @@
+{
+  "trajectory_file": "composite5.json",
+  "task_name": "composite5",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 67.35557293891907,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "July.August.022",
+        "first_name": "July",
+        "last_name": "August",
+        "email": "july.august@example.com",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Awesome Group",
+        "description": "A group of awesome people"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "July.March.032",
+        "first_name": "July",
+        "last_name": "March",
+        "email": "july.march@example.com",
+        "title": "Software Engineer",
+        "location": "16ff753837d0200044e0bfc8bcbe5d5f",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Office chair broken",
+        "description": "The office chairs are broken and people have to sit on the floor",
+        "urgency": "1",
+        "impact": "1",
+        "category": "inquiry",
+        "assigned_to": "July.March.032",
+        "fields": {
+          "state": "2"
+        }
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026904",
+        "assigned_to": "July.August.022"
+      }
+    }
+  ]
+}

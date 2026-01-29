@@ -1,0 +1,33 @@
+{
+  "trajectory_file": "0010.json",
+  "task_name": "0010",
+  "total_steps": 6,
+  "valid_state_diffs": 3,
+  "predicted_actions": 3,
+  "processing_time_seconds": 97.28318309783936,
+  "predictions": [
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Hardware Fulfillment Team",
+        "description": "Team responsible for processing and fulfilling hardware requests including laptop deployments, configuration, and delivery",
+        "type": "Service Desk"
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "sys_id": "3176d12ac321321024163942b401318e",
+        "description": "Specialized team responsible for processing, fulfilling, and deploying hardware requests including laptops, desktops, peripherals, and accessories. Handles configuration, imaging, delivery coordination, and warranty registration.",
+        "type": "Fulfillment"
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "sys_id": "3176d12ac321321024163942b401318e",
+        "manager": "6816f79cc0a8016401c5a33be04be441"
+      }
+    }
+  ]
+}

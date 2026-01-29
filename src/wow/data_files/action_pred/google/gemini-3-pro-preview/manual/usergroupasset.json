@@ -1,0 +1,73 @@
+{
+  "trajectory_file": "usergroupasset.json",
+  "task_name": "usergroupasset",
+  "total_steps": 8,
+  "valid_state_diffs": 8,
+  "predicted_actions": 8,
+  "processing_time_seconds": 98.76879405975342,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_135537_3352",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_135537_3352@example.com"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "test_group_20251007_135537_1683",
+        "description": "Test group for test_user_20251007_135537_3352"
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "test_group_20251007_135537_1683",
+        "members": [
+          "test_user_20251007_135537_3352"
+        ]
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "test_asset_20251007_135537_3352",
+        "model": "Apple MacBook Pro 15",
+        "assigned_to": "test_user_20251007_135537_3352",
+        "state": "1"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_135537_3352",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "test_asset_20251007_135537_3352"
+      }
+    },
+    {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "test_group_20251007_135537_1683",
+        "members": [
+          "test_user_20251007_135537_3352"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_135537_3352",
+        "active": false
+      }
+    }
+  ]
+}

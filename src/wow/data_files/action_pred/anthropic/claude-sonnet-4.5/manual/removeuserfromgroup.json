@@ -1,0 +1,53 @@
+{
+  "trajectory_file": "removeuserfromgroup.json",
+  "task_name": "removeuserfromgroup",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 5.030120134353638,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_140251_7745",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_140251_7745@example.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "test_group_20251007_140251_5006",
+        "description": "Test group for test_user_20251007_140251_7745",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "1aedf008c3a83e1024163942b40131fb",
+        "members": [
+          "f7ddb008c3a83e1024163942b4013168"
+        ]
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_140251_7745",
+        "active": false,
+        "fields": {
+          "locked_out": "1"
+        }
+      }
+    }
+  ]
+}

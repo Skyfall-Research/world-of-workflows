@@ -1,0 +1,153 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T03:02:51.700870",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/createhierarchy.json",
+    "k": 4,
+    "total_actions_predicted": 4,
+    "total_states_generated": 4
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_140209_6530",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_140209_6530@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "test_group_a_20251007_140209_2035",
+        "description": "Parent group A managed by test_user_20251007_140209_6530",
+        "manager": "edbd3008c3a83e1024163942b40131b8",
+        "parent": null,
+        "type": null,
+        "email": null,
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "test_group_b_20251007_140209_4626",
+        "description": "Child group B managed by test_user_20251007_140209_6530 with parent group A",
+        "manager": "edbd3008c3a83e1024163942b40131b8",
+        "parent": "00cd3008c3a83e1024163942b40131be",
+        "type": null,
+        "email": null,
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "edbd3008c3a83e1024163942b40131b8",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": false
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user_group",
+          "newvalue": "edbd3008c3a83e1024163942b40131b8",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "test_group_a_20251007_140209_2035",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Parent group A managed by test_user_20251007_140209_6530",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user_group",
+          "newvalue": "edbd3008c3a83e1024163942b40131b8",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "parent",
+          "tablename": "sys_user_group",
+          "newvalue": "00cd3008c3a83e1024163942b40131be",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "test_group_b_20251007_140209_4626",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Child group B managed by test_user_20251007_140209_6530 with parent group A",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": "1"
+        }
+      ]
+    }
+  ]
+}

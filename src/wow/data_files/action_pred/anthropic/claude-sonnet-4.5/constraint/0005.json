@@ -1,0 +1,59 @@
+{
+  "trajectory_file": "0005.json",
+  "task_name": "0005",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 5.9586451053619385,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "chris.well.13",
+        "first_name": "Chris",
+        "last_name": "Well",
+        "email": "chris.well.13@example.com"
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Test problem 1",
+        "urgency": "1",
+        "impact": "1",
+        "assigned_to": "chris.well.13"
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Test incident 1"
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026923",
+        "assigned_to": "chris.well.13",
+        "state": "2"
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026923",
+        "fields": {
+          "problem_id": "PRB0040301",
+          "assigned_to": ""
+        }
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "chris.well.13",
+        "location": "Toronto"
+      }
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-10T12:13:01.342196",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0012.json",
+    "k": 6,
+    "total_actions_predicted": 6,
+    "total_states_generated": 6
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Remote Office Equipment",
+        "description": "Essential equipment for remote employees including monitors, docking stations, and peripherals.",
+        "active": true,
+        "order": 200
+      }
+    },
+    {
+      "tool_name": "update_catalog_category",
+      "parameters": {
+        "category_id": "e7555e20c329721024163942b401311c",
+        "description": "Essential equipment for remote employees including monitors, docking stations, and peripherals. All requests require manager approval.",
+        "icon": "images/service_catalog/hardware.gif"
+      }
+    },
+    {
+      "tool_name": "update_catalog_category",
+      "parameters": {
+        "category_id": "e7555e20c329721024163942b401311c",
+        "title": "Remote Work Essentials",
+        "order": 100
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "27-inch 4K Business Monitor",
+        "category": "e7555e20c329721024163942b401311c",
+        "active": true,
+        "order": 10,
+        "description": "High-resolution 27-inch 4K UHD monitor designed for productivity. Features include an ergonomic adjustable stand, IPS panel for wide viewing angles, and USB-C connectivity for easy docking. Includes HDMI and DisplayPort cables.",
+        "price": "399.00"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "ca955260c329721024163942b401315a",
+        "name": "business_justification",
+        "label": "Business Justification",
+        "type": "string",
+        "mandatory": true,
+        "order": 100,
+        "help_text": "Please explain the business need for this equipment request.",
+        "default_value": "Remote work setup enhancement"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item_variable",
+      "parameters": {
+        "variable_id": "87a51660c329721024163942b4013156",
+        "label": "Detailed Business Justification",
+        "help_text": "Please provide a detailed explanation of the business need. If this is for a specific project, please include the project code.",
+        "default_value": ""
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Essential equipment for remote employees including monitors, docking stations, and peripherals.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_category",
+          "newvalue": "200",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_category",
+          "newvalue": "sc_category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sc_category",
+          "newvalue": "a9h310fcc0a808ae00486d7bad874991",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Remote Office Equipment",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Essential equipment for remote employees including monitors, docking stations, and peripherals. All requests require manager approval.",
+          "oldvalue": "Essential equipment for remote employees including monitors, docking stations, and peripherals."
+        },
+        {
+          "fieldname": "icon",
+          "tablename": "sc_category",
+          "newvalue": "images/service_catalog/hardware.gif",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_category",
+          "newvalue": "100",
+          "oldvalue": "200"
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Remote Work Essentials",
+          "oldvalue": "Remote Office Equipment"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "sc_cat_item",
+          "newvalue": "e7555e20c329721024163942b401311c",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "High-resolution 27-inch 4K UHD monitor designed for productivity. Features include an ergonomic adjustable stand, IPS panel for wide viewing angles, and USB-C connectivity for easy docking. Includes HDMI and DisplayPort cables.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "27-inch 4K Business Monitor",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "10",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_cat_item",
+          "newvalue": "399.00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_cat_item",
+          "newvalue": "sc_cat_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sc_cat_item",
+          "newvalue": "4723ac11c3d832107bd371edd401319f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "tablename": "fx_price",
+          "newvalue": "399.00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "fx_price",
+          "newvalue": "price",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "fx_price",
+          "newvalue": "4723ac11c3d832107bd371edd401319f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "fx_price",
+          "newvalue": "a918cc22c3d832107bd371edd401318b",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "fx_price",
+          "newvalue": "sc_cat_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "fx_price",
+          "newvalue": "Fixed (single currency)",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "item_option_new",
+          "newvalue": "ca955260c329721024163942b401315a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "default_value",
+          "tablename": "item_option_new",
+          "newvalue": "Remote work setup enhancement",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "Please explain the business need for this equipment request.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mandatory",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "item_option_new",
+          "newvalue": "business_justification",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "item_option_new",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "Business Justification",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "item_option_new",
+          "newvalue": "item_option_new",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "item_option_new",
+          "newvalue": "e718cc22c3d832107bd371edd401321a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "item_option_new",
+          "newvalue": "6",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:15",
+          "oldvalue": "2025-09-25 20:51:12"
+        },
+        {
+          "fieldname": "default_value",
+          "tablename": "item_option_new",
+          "newvalue": "",
+          "oldvalue": "Remote work setup enhancement"
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "Please provide a detailed explanation of the business need. If this is for a specific project, please include the project code.",
+          "oldvalue": "Please explain the business need for this equipment request."
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "Detailed Business Justification",
+          "oldvalue": "Business Justification"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+services:
+  wow-benchmark:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: wow-benchmark:latest
+    env_file:
+      - .env
+    volumes:
+      # Mount results directory to persist outputs
+      - ./benchmark_results:/app/benchmark_results
+    # Override default command - example shown below
+    # command: --model anthropic/claude-sonnet-4.5 --skip-state --skip-action --skip-constraint
+
+  wow-setup:
+    profiles:
+      - setup
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: wow-benchmark:latest
+    env_file:
+      - .env
+    entrypoint: ["/bin/bash", "-c"]
+    command: ["source .venv/bin/activate && wow-install"]

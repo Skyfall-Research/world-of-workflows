@@ -1,0 +1,60 @@
+{
+  "trajectory_file": "composite1.json",
+  "task_name": "composite1",
+  "total_steps": 6,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 91.78126788139343,
+  "predictions": [
+    {
+      "tool_name": "create_change_request",
+      "parameters": {
+        "short_description": "Change request for Skyfall group",
+        "type": "normal",
+        "requested_by": "6816f79cc0a8016401c5a33be04be441",
+        "risk": "3",
+        "impact": "1",
+        "category": "Other",
+        "fields": {
+          "urgency": "3"
+        }
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "model": "RTX 4080",
+        "asset_tag": "TAG-RTX4080",
+        "state": "2"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Mike.Wayne.101",
+        "first_name": "Mike",
+        "last_name": "Wayne",
+        "email": "mikewayne@sample.com",
+        "active": true,
+        "fields": {
+          "edu_status": "faculty",
+          "calendar_integration": "1",
+          "notification": "2"
+        }
+      }
+    },
+    {
+      "tool_name": "update_change_request",
+      "parameters": {
+        "change_id": "CHG0030047",
+        "short_description": "Change request for assigning rtx 4080 to mike wayne"
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "271800b9c31872107bd371edd40131cc"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "trajectory_file": "0005.json",
+  "task_name": "0005",
+  "total_steps": 8,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 3.883373975753784,
+  "predictions": [
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "Asset Management Team",
+        "script": "var AssetManagementTeam = Class.create();\nAssetManagementTeam.prototype = {\n    initialize: function() {\n    },\n    type: 'AssetManagementTeam'\n};"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "2"
+      }
+    }
+  ]
+}

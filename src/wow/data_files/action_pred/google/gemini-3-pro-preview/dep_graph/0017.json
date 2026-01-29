@@ -1,0 +1,56 @@
+{
+  "trajectory_file": "0017.json",
+  "task_name": "0017",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 86.76828479766846,
+  "predictions": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Unable to connect to VPN",
+        "description": "User is receiving a timeout error when attempting to connect to the VPN from a remote location. Error code: 404 Gateway Timeout.",
+        "caller_id": "6816f79cc0a8016401c5a33be04be441",
+        "assignment_group": "287ee6fea9fe198100ada7950d0b1b73",
+        "category": "network",
+        "subcategory": "vpn",
+        "priority": "3",
+        "impact": "2",
+        "urgency": "2"
+      }
+    },
+    {
+      "tool_name": "add_comment",
+      "parameters": {
+        "incident_id": "INC0010107",
+        "comment": "Initial investigation initiated. The 404 Gateway Timeout error suggests a potential issue with the VPN concentrator handshake or a stale session. Checking firewall logs for the user's connection attempts.",
+        "is_work_note": true
+      }
+    },
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "VPNUserDiagnostics",
+        "script": "var VPNUserDiagnostics = Class.create();\nVPNUserDiagnostics.prototype = Object.extendsObject(AbstractAjaxProcessor, {\n\n    /**\n     * Analyzes recent VPN connection attempts for a specific user.\n     * Call via GlideAjax: sysparm_name=checkVPNSession, sysparm_user_id=<sys_id>\n     */\n    checkVPNSession: function() {\n        var userId = this.getParameter('sysparm_user_id');\n        var result = {\n            connected: false,\n            status: 'unknown',\n            logs: []\n        };\n\n        if (!userId) {\n            result.error = 'No user provided';\n            return JSON.stringify(result);\n        }\n\n        // Logic to simulate checking external firewall/VPN logs\n        // In a real scenario, this might call an external REST API\n        result.status = 'timeout';\n        result.logs.push({\n            timestamp: new GlideDateTime().getDisplayValue(),\n            message: 'Handshake failure: 404 Gateway Timeout',\n            source: 'Concentrator-A'\n        });\n\n        return JSON.stringify(result);\n    },\n\n    type: 'VPNUserDiagnostics'\n});",
+        "description": "Helper utility to diagnose VPN connectivity issues. Intended to be called from Client Scripts on the Incident form.",
+        "api_name": "global.VPNUserDiagnostics",
+        "client_callable": true,
+        "active": true,
+        "access": "package_private"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    }
+  ]
+}

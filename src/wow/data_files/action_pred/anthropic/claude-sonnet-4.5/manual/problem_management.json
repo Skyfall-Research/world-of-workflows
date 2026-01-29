@@ -1,0 +1,55 @@
+{
+  "trajectory_file": "problem_management.json",
+  "task_name": "problem_management",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 7.1885528564453125,
+  "predictions": [
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Email server performance degradation",
+        "urgency": "3",
+        "impact": "3"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Problem Resolution Guide",
+        "text": "Software installation and licensing information",
+        "short_description": "Problem Resolution Guide",
+        "knowledge_base": "Sample_knowledge_base_342",
+        "category": "General",
+        "article_type": "text"
+      }
+    },
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "17370261c31c32107bd371edd401317f",
+        "install_status": "1"
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "SQL database performance degradation",
+        "urgency": "1",
+        "impact": "1",
+        "assigned_to": "000753bdc3ff6a107bd371edd40131ab",
+        "fields": {
+          "problem_state": "102"
+        }
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "17370261c31c32107bd371edd401317f",
+        "assigned_to": "000e6e0dc33326107bd371edd4013118"
+      }
+    }
+  ]
+}

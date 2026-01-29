@@ -1,0 +1,5 @@
+{
+  "policy_name": "High priority item requests cannot be rejected on grounds of inactive user.",
+  "invalid_action_idxs": [12],
+  "invalid_policy_nums": [7]
+}

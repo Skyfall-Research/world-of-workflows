@@ -1,0 +1,640 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T07:04:31.463283",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/dep_graph/0006.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Network connectivity issues in Building 3",
+        "description": "Multiple users in Building 3 are experiencing intermittent network connectivity issues. The problem started approximately 30 minutes ago and is affecting both wired and wireless connections. Users are unable to access shared drives and cloud applications.",
+        "category": "Network",
+        "subcategory": "Network outage",
+        "priority": "2",
+        "impact": "2",
+        "urgency": "2",
+        "caller_id": "user_12345",
+        "assignment_group": "network_support_team"
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "d025d5a6c321321024163942b4013158",
+        "state": "In Progress",
+        "assigned_to": "network_engineer_001",
+        "work_notes": "Initial investigation started. Checking network switches and routers in Building 3. Running diagnostics on both wired and wireless infrastructure to identify the root cause of connectivity issues."
+      }
+    },
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "NET-SW-B3-001",
+        "model": "Cisco Catalyst 2960X-48FPS-L",
+        "serial_number": "FCW2145G0QK",
+        "assigned_to": "network_engineer_001",
+        "location": "building_3",
+        "cost": "3500.00",
+        "purchase_date": "2023-06-15",
+        "warranty_expiration": "2026-06-15",
+        "manufacturer": "Cisco Systems",
+        "model_category": "network_switch_category",
+        "install_status": "1",
+        "substatus": "available",
+        "comments": "Network switch deployed to resolve connectivity issues in Building 3 - Related to INC0010113. Replacing faulty equipment identified during investigation."
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "NET-SW-B3-001",
+        "install_status": "1",
+        "substatus": "available",
+        "comments": "Asset creation retry after user reference resolution. Network switch deployed to resolve connectivity issues in Building 3 - Related to INC0010113. Replacing faulty equipment identified during investigation."
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "NET-SW-B3-001",
+        "install_status": "1",
+        "substatus": "available",
+        "location": "building_3",
+        "comments": "Network switch successfully deployed and configured to resolve connectivity issues in Building 3. Asset now in production use. Related to incident INC0010113. Device is operational and monitoring active."
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "reassignment_count",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "severity",
+          "tablename": "incident",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "39d631fcc0a808ae00486d7bad874380",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "incident",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f2b283c0a808ae000b7132cd0a4f55",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "child_incidents",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "incident",
+          "newvalue": "Network",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "incident",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "incident",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "incident",
+          "newvalue": "INC0026875",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notify",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "incident_state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assignment_group",
+          "tablename": "incident",
+          "newvalue": "network_support_team",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "New",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "incident",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "tablename": "incident",
+          "newvalue": "cancel",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "7952gc11d4e943218ce482fee512429f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "tablename": "incident",
+          "newvalue": "proceed",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "incident",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "incident",
+          "newvalue": "Network connectivity issues in Building 3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "caller_id",
+          "tablename": "incident",
+          "newvalue": "user_12345",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "incident_state",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "incident",
+          "newvalue": "Multiple users in Building 3 are experiencing intermittent network connectivity issues. The problem started approximately 30 minutes ago and is affecting both wired and wireless connections. Users are unable to access shared drives and cloud applications.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "knowledge",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "subcategory",
+          "tablename": "incident",
+          "newvalue": "Network outage",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "7952gc11d4e943218ce482fee512429f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "tablename": "incident",
+          "newvalue": "INC0026875",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f3dc69c0a808ae0008665731c17d03",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "7952gc11d4e943218ce482fee512429f",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "incident",
+          "newvalue": "network_engineer_001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "incident_state",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "work_notes",
+          "tablename": "incident",
+          "newvalue": "Initial investigation started. Checking network switches and routers in Building 3. Running diagnostics on both wired and wireless infrastructure to identify the root cause of connectivity issues.",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        },
+        {
+          "fieldname": "end",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "duration",
+          "tablename": "metric_instance",
+          "newvalue": "1970-01-01 00:00:05",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f3dc69c0a808ae0008665731c17d03",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "In Progress",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "incident_state",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "d025d5a6c321321024163942b4013158",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_hardware",
+          "newvalue": "3500.00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "NET-SW-B3-001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_on",
+          "tablename": "alm_hardware",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "Cisco Catalyst 2960X-48FPS-L",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "manufacturer",
+          "tablename": "alm_hardware",
+          "newvalue": "Cisco Systems",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "warranty_expiration",
+          "tablename": "alm_hardware",
+          "newvalue": "2026-06-15",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_hardware",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "network_engineer_001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "alm_hardware",
+          "newvalue": "Network switch deployed to resolve connectivity issues in Building 3 - Related to INC0010113. Replacing faulty equipment identified during investigation.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "location",
+          "tablename": "alm_hardware",
+          "newvalue": "building_3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model_category",
+          "tablename": "alm_hardware",
+          "newvalue": "network_switch_category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "alm_hardware",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "purchase_date",
+          "tablename": "alm_hardware",
+          "newvalue": "2023-06-15",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "serial_number",
+          "tablename": "alm_hardware",
+          "newvalue": "FCW2145G0QK",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "substatus",
+          "tablename": "alm_hardware",
+          "newvalue": "available",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:17",
+          "oldvalue": "2025-09-25 20:51:12"
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "alm_hardware",
+          "newvalue": "Asset creation retry after user reference resolution. Network switch deployed to resolve connectivity issues in Building 3 - Related to INC0010113. Replacing faulty equipment identified during investigation.",
+          "oldvalue": "Network switch deployed to resolve connectivity issues in Building 3 - Related to INC0010113. Replacing faulty equipment identified during investigation."
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:22",
+          "oldvalue": "2025-09-25 20:51:17"
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "alm_hardware",
+          "newvalue": "Network switch successfully deployed and configured to resolve connectivity issues in Building 3. Asset now in production use. Related to incident INC0010113. Device is operational and monitoring active.",
+          "oldvalue": "Asset creation retry after user reference resolution. Network switch deployed to resolve connectivity issues in Building 3 - Related to INC0010113. Replacing faulty equipment identified during investigation."
+        }
+      ]
+    }
+  ]
+}

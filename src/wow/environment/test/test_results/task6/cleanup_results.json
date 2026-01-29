@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "deleted_records": {
+    "2b14631983a53e108f2298c6feaad3d1": "asset ASSET_139",
+    "80542b1983a53e108f2298c6feaad3a5": "asset ASSET_139_IPAD3",
+    "5754ab1983a53e108f2298c6feaad363": "asset ASSET_139_IPHONE4",
+    "e6642f1983a53e108f2298c6feaad391": "asset ASSET_139_S20",
+    "3574af1983a53e108f2298c6feaad328": "asset ASSET_139_L4240N",
+    "d504efd583a53e108f2298c6feaad31c": "clearance record for user Larry Bird",
+    "0904efd583a53e108f2298c6feaad311": "user Larry Bird",
+    "9814231983a53e108f2298c6feaad3be": "clearance record for user Magic Johnson",
+    "d814efd583a53e108f2298c6feaad325": "user Magic Johnson"
+  }
+}

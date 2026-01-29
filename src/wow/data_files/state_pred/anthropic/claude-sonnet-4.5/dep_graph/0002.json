@@ -1,0 +1,521 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:18:21.170416",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0002.json",
+    "k": 6,
+    "total_actions_predicted": 6,
+    "total_states_generated": 6
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "jsmith",
+        "first_name": "John",
+        "last_name": "Smith",
+        "email": "john.smith@company.com",
+        "title": "IT Support Specialist",
+        "department": "IT",
+        "phone": "+1-555-0123",
+        "mobile_phone": "+1-555-0124",
+        "location": "San Diego",
+        "roles": [
+          "itil",
+          "service_desk"
+        ],
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "b4241166c321321024163942b4013178",
+        "manager": "a8f98bb0eb32010045e1a5115206fe3a",
+        "department": "IT Support",
+        "title": "Senior IT Support Specialist"
+      }
+    },
+    {
+      "tool_name": "update_user_clearance",
+      "parameters": {
+        "user_id": "b4241166c321321024163942b4013178",
+        "clearance_level": "confidential",
+        "group_access": [
+          "IT Support",
+          "Service Desk"
+        ],
+        "access_start_date": "2024-01-15",
+        "access_end_date": "2025-01-15",
+        "justification": "Senior IT Support Specialist requires confidential access for incident and change management tasks",
+        "approved_by": "a8f98bb0eb32010045e1a5115206fe3a"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "IT Support Team",
+        "description": "IT Support team responsible for incident management, service desk operations, and end-user technical support",
+        "manager": "a8f98bb0eb32010045e1a5115206fe3a",
+        "type": "service_desk",
+        "email": "itsupport@company.com",
+        "members": [
+          "b4241166c321321024163942b4013178"
+        ],
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "e8449166c321321024163942b4013124",
+        "description": "IT Support team responsible for incident management, service desk operations, end-user technical support, and change management",
+        "type": "support"
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "e8449166c321321024163942b4013124",
+        "manager": "b4241166c321321024163942b4013178",
+        "parent": null,
+        "type": "service_desk",
+        "email": "itsupport-team@company.com"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "jsmith",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "John",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Smith",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "John Smith",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "john.smith@company.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sys_user",
+          "newvalue": "IT Support Specialist",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "department",
+          "tablename": "sys_user",
+          "newvalue": "IT",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phone",
+          "tablename": "sys_user",
+          "newvalue": "+1-555-0123",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_phone",
+          "tablename": "sys_user",
+          "newvalue": "+1-555-0124",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "location",
+          "tablename": "sys_user",
+          "newvalue": "San Diego",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_has_role",
+          "newvalue": "jsmith",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "tablename": "sys_user_has_role",
+          "newvalue": "itil",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_user_has_role",
+          "newvalue": "Active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "tablename": "sys_user_has_role",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "tablename": "sys_user_has_role",
+          "newvalue": "not-applicable",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_has_role",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_has_role",
+          "newvalue": "jsmith",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "tablename": "sys_user_has_role",
+          "newvalue": "service_desk",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_user_has_role",
+          "newvalue": "Active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "tablename": "sys_user_has_role",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "tablename": "sys_user_has_role",
+          "newvalue": "not-applicable",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_has_role",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user",
+          "newvalue": "a8f98bb0eb32010045e1a5115206fe3a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "department",
+          "tablename": "sys_user",
+          "newvalue": "IT Support",
+          "oldvalue": "IT"
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sys_user",
+          "newvalue": "Senior IT Support Specialist",
+          "oldvalue": "IT Support Specialist"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "tablename": "sys_user",
+          "newvalue": "confidential",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_access_start_date",
+          "tablename": "sys_user",
+          "newvalue": "2024-01-15",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_access_end_date",
+          "tablename": "sys_user",
+          "newvalue": "2025-01-15",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_access_justification",
+          "tablename": "sys_user",
+          "newvalue": "Senior IT Support Specialist requires confidential access for incident and change management tasks",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_access_approved_by",
+          "tablename": "sys_user",
+          "newvalue": "a8f98bb0eb32010045e1a5115206fe3a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "b4241166c321321024163942b4013178",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "IT Support",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "b4241166c321321024163942b4013178",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "Service Desk",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "IT Support Team",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "IT Support team responsible for incident management, service desk operations, and end-user technical support",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user_group",
+          "newvalue": "a8f98bb0eb32010045e1a5115206fe3a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "sys_user_group",
+          "newvalue": "service_desk",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user_group",
+          "newvalue": "itsupport@company.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "b4241166c321321024163942b4013178",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "IT Support Team",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_grmember",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "IT Support team responsible for incident management, service desk operations, end-user technical support, and change management",
+          "oldvalue": "IT Support team responsible for incident management, service desk operations, and end-user technical support"
+        },
+        {
+          "fieldname": "type",
+          "tablename": "sys_user_group",
+          "newvalue": "support",
+          "oldvalue": "service_desk"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:11",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user_group",
+          "newvalue": "b4241166c321321024163942b4013178",
+          "oldvalue": "a8f98bb0eb32010045e1a5115206fe3a"
+        },
+        {
+          "fieldname": "type",
+          "tablename": "sys_user_group",
+          "newvalue": "service_desk",
+          "oldvalue": "support"
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user_group",
+          "newvalue": "itsupport-team@company.com",
+          "oldvalue": "itsupport@company.com"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "2",
+          "oldvalue": "1"
+        }
+      ]
+    }
+  ]
+}

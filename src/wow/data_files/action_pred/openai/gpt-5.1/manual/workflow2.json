@@ -1,0 +1,95 @@
+{
+  "trajectory_file": "workflow2.json",
+  "task_name": "workflow2",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 7.733360052108765,
+  "predictions": [
+    {
+      "tool_name": "create_workflow",
+      "parameters": {
+        "name": "Asset Approval Workflow",
+        "description": "Approving assets for the company",
+        "table": null,
+        "active": true,
+        "attributes": {
+          "access": "public",
+          "template": false
+        }
+      }
+    },
+    {
+      "tool_name": "add_workflow_activity",
+      "parameters": {
+        "workflow_version_id": "fff3f5a2eb113200c2b9666cd206fecf",
+        "name": "Asset Approval Workflow",
+        "activity_type": "task",
+        "description": null,
+        "attributes": {
+          "databus_lookup_id": 8,
+          "timeout": "1970-01-01 00:00:00",
+          "conditions": [
+            {
+              "name": "Always",
+              "condition": "true",
+              "condition_type": "standard",
+              "order": 0,
+              "is_positive": true,
+              "else_flag": false,
+              "error": false,
+              "event": false,
+              "skip_during_generate": false
+            }
+          ],
+          "is_parent": false,
+          "out_of_date": false,
+          "activity_definition_updated": false,
+          "pinned": false
+        }
+      }
+    },
+    {
+      "tool_name": "add_workflow_activity",
+      "parameters": {
+        "workflow_version_id": "fff3f5a2eb113200c2b9666cd206fecf",
+        "name": "Asset Approval Workflow II",
+        "activity_type": "task",
+        "description": null,
+        "attributes": {
+          "databus_lookup_id": 9,
+          "timeout": "1970-01-01 00:00:00",
+          "conditions": [
+            {
+              "name": "Always",
+              "condition": "true",
+              "condition_type": "standard",
+              "order": 0,
+              "is_positive": true,
+              "else_flag": false,
+              "error": false,
+              "event": false,
+              "skip_during_generate": false
+            }
+          ],
+          "is_parent": false,
+          "out_of_date": false,
+          "activity_definition_updated": false,
+          "pinned": false
+        }
+      }
+    },
+    {
+      "tool_name": "delete_workflow_activity",
+      "parameters": {
+        "activity_id": "d712687dc39872107bd371edd401314d"
+      }
+    },
+    {
+      "tool_name": "delete_workflow",
+      "parameters": {
+        "workflow_id": "fff3f5a2eb113200c2b9666cd206fecf"
+      }
+    }
+  ]
+}

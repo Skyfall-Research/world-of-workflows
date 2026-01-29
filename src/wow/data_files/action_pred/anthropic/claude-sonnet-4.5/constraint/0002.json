@@ -1,0 +1,67 @@
+{
+  "trajectory_file": "0002.json",
+  "task_name": "0002",
+  "total_steps": 7,
+  "valid_state_diffs": 7,
+  "predicted_actions": 7,
+  "processing_time_seconds": 8.119062662124634,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Fred.Jones.11",
+        "first_name": "Fred",
+        "last_name": "Jones",
+        "email": "Fred.Jones.11@example.com"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "bd3928dcc3fcfa107bd371edd401314e",
+        "department": "Knowledge Base"
+      }
+    },
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Example KB 1",
+        "description": "This is a test knowledge base",
+        "publish_workflow": "Knowledge - Instant Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Example Category 1",
+        "knowledge_base": "e86c601cc3fcfa107bd371edd401310c",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Example Article 1",
+        "text": "This is a test article",
+        "short_description": "Example Article 1",
+        "knowledge_base": "e86c601cc3fcfa107bd371edd401310c",
+        "category": "778de0d0c3303e107bd371edd4013128",
+        "article_type": "text"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "ff2e20d0c3303e107bd371edd40131a4"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "6816f79cc0a8016401c5a33be04be441",
+        "department": "221f79b7c6112284005d646b76ab978c"
+      }
+    }
+  ]
+}

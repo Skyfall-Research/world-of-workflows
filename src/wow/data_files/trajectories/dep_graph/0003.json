@@ -1,0 +1,276 @@
+[
+  {
+    "tool_name": "create_group",
+    "parameters": {
+      "name": "IT Service Desk",
+      "description": "Primary support group for IT service requests and incidents",
+      "manager": "admin",
+      "type": "Support",
+      "email": "it.servicedesk@company.com",
+      "active": true
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Group created successfully\",\n  \"group_id\": \"47545566c321321024163942b40131ea\",\n  \"group_name\": \"IT Service Desk\",\n  \"clearance_level\": null\n}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:08:43",
+      "end": "2025-12-04 07:08:48"
+    }
+  },
+  {
+    "tool_name": "update_group",
+    "parameters": {
+      "group_id": "47545566c321321024163942b40131ea",
+      "description": "Primary support group for IT service requests, incidents, and technical assistance. Handles tier 1 and tier 2 support escalations.",
+      "parent": "IT Operations",
+      "email": "servicedesk@company.com"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Group updated successfully\",\n  \"group_id\": \"47545566c321321024163942b40131ea\",\n  \"group_name\": \"IT Service Desk\",\n  \"clearance_level\": null\n}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:08:52",
+      "end": "2025-12-04 07:08:57"
+    }
+  },
+  {
+    "tool_name": "update_group_clearance",
+    "parameters": {
+      "group_id": "47545566c321321024163942b40131ea",
+      "clearance_level": "Level 2",
+      "security_classification": "Internal",
+      "access_type": "Standard",
+      "effective_date": "2024-01-15",
+      "approved_by": "admin",
+      "notes": "Standard clearance level for IT Service Desk personnel handling tier 1 and tier 2 support requests"
+    },
+    "response": "{\"error\": \"Error executing tool update_group_clearance: Invalid arguments for tool 'update_group_clearance': 1 validation error for UpdateGroupClearanceParams\\nclearance_level\\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='Level 2', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.11/v/int_parsing\"}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:09:01",
+      "end": "2025-12-04 07:09:06"
+    }
+  },
+  {
+    "tool_name": "create_catalog_item",
+    "parameters": {
+      "name": "IT Service Request - Standard Support",
+      "category": "IT Support Services",
+      "active": true,
+      "order": 100,
+      "description": "Submit a service request to the IT Service Desk for technical assistance, software access, or general IT support. Requests are handled by tier 1 and tier 2 support personnel.",
+      "price": "0"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Created catalog item: IT Service Request - Standard Support\",\n  \"data\": {\n    \"sys_id\": \"79741966c321321024163942b40131d1\",\n    \"name\": \"IT Service Request - Standard Support\",\n    \"short_description\": \"\",\n    \"category\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_category/IT Support Services\",\n      \"value\": \"IT Support Services\"\n    },\n    \"price\": \"0\",\n    \"active\": \"true\",\n    \"order\": \"100\"\n  }\n}",
+    "audits": [
+      {
+        "fieldname": "amount",
+        "reason": "",
+        "sys_id": "ce741966c321321024163942b40131d7",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:09:11",
+        "documentkey": "86741966c321321024163942b40131d7",
+        "internal_checkpoint": "19ae83187100000001",
+        "record_checkpoint": "0",
+        "tablename": "fx_price",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "currency",
+        "reason": "",
+        "sys_id": "c2741966c321321024163942b40131d8",
+        "newvalue": "USD",
+        "sys_created_on": "2025-12-04 07:09:11",
+        "documentkey": "86741966c321321024163942b40131d7",
+        "internal_checkpoint": "19ae83187100000001",
+        "record_checkpoint": "0",
+        "tablename": "fx_price",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "reference_amount",
+        "reason": "",
+        "sys_id": "86741966c321321024163942b40131d8",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:09:11",
+        "documentkey": "86741966c321321024163942b40131d7",
+        "internal_checkpoint": "19ae83187100000001",
+        "record_checkpoint": "0",
+        "tablename": "fx_price",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "reference_currency",
+        "reason": "",
+        "sys_id": "82741966c321321024163942b40131d8",
+        "newvalue": "USD",
+        "sys_created_on": "2025-12-04 07:09:11",
+        "documentkey": "86741966c321321024163942b40131d7",
+        "internal_checkpoint": "19ae83187100000001",
+        "record_checkpoint": "0",
+        "tablename": "fx_price",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "table",
+        "reason": "",
+        "sys_id": "46741966c321321024163942b40131d8",
+        "newvalue": "sc_cat_item",
+        "sys_created_on": "2025-12-04 07:09:11",
+        "documentkey": "86741966c321321024163942b40131d7",
+        "internal_checkpoint": "19ae83187100000001",
+        "record_checkpoint": "0",
+        "tablename": "fx_price",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "field",
+        "reason": "",
+        "sys_id": "42741966c321321024163942b40131d8",
+        "newvalue": "price",
+        "sys_created_on": "2025-12-04 07:09:11",
+        "documentkey": "86741966c321321024163942b40131d7",
+        "internal_checkpoint": "19ae83187100000001",
+        "record_checkpoint": "0",
+        "tablename": "fx_price",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "id",
+        "reason": "",
+        "sys_id": "06741966c321321024163942b40131d8",
+        "newvalue": "79741966c321321024163942b40131d1",
+        "sys_created_on": "2025-12-04 07:09:11",
+        "documentkey": "86741966c321321024163942b40131d7",
+        "internal_checkpoint": "19ae83187100000001",
+        "record_checkpoint": "0",
+        "tablename": "fx_price",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "type",
+        "reason": "",
+        "sys_id": "02741966c321321024163942b40131d8",
+        "newvalue": "calculated",
+        "sys_created_on": "2025-12-04 07:09:11",
+        "documentkey": "86741966c321321024163942b40131d7",
+        "internal_checkpoint": "19ae83187100000001",
+        "record_checkpoint": "0",
+        "tablename": "fx_price",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      }
+    ],
+    "execution_time": {
+      "start": "2025-12-04 07:09:10",
+      "end": "2025-12-04 07:09:16"
+    }
+  },
+  {
+    "tool_name": "update_catalog_item",
+    "parameters": {
+      "item_id": "79741966c321321024163942b40131d1",
+      "short_description": "Request technical assistance from IT Service Desk",
+      "description": "Submit a service request to the IT Service Desk for technical assistance, software access, hardware issues, or general IT support. Requests are handled by tier 1 and tier 2 support personnel with Level 2 clearance. Standard response times apply based on request priority.",
+      "order": 50
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Catalog item updated successfully\",\n  \"data\": {\n    \"entitlement_script\": \"\",\n    \"use_sc_layout\": \"true\",\n    \"show_variable_help_on_load\": \"false\",\n    \"no_order_now\": \"false\",\n    \"sc_ic_version\": \"\",\n    \"delivery_time\": \"1970-01-03 00:00:00\",\n    \"sys_updated_on\": \"2025-12-04 07:09:22\",\n    \"type\": \"item\",\n    \"published_ref\": \"\",\n    \"no_search\": \"false\",\n    \"sys_updated_by\": \"admin\",\n    \"price\": \"0\",\n    \"sys_created_on\": \"2025-12-04 07:09:11\",\n    \"recurring_frequency\": \"\",\n    \"sys_name\": \"IT Service Request - Standard Support\",\n    \"model\": \"\",\n    \"state\": \"\",\n    \"no_cart\": \"false\",\n    \"sys_created_by\": \"admin\",\n    \"group\": \"\",\n    \"hide_sp\": \"false\",\n    \"order\": \"50\",\n    \"start_closed\": \"false\",\n    \"image\": \"\",\n    \"no_quantity\": \"false\",\n    \"workflow\": \"\",\n    \"delivery_plan\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_cat_item_delivery_plan/523da512c611228900811a37c97c2014\",\n      \"value\": \"523da512c611228900811a37c97c2014\"\n    },\n    \"active\": \"true\",\n    \"checked_out\": \"\",\n    \"custom_cart\": \"\",\n    \"no_cart_v2\": \"false\",\n    \"no_proceed_checkout\": \"false\",\n    \"version\": \"2\",\n    \"ignore_price\": \"true\",\n    \"sys_update_name\": \"sc_cat_item_79741966c321321024163942b40131d1\",\n    \"meta\": \"\",\n    \"omit_price\": \"false\",\n    \"name\": \"IT Service Request - Standard Support\",\n    \"flow_designer_flow\": \"\",\n    \"mobile_hide_price\": \"false\",\n    \"no_wishlist_v2\": \"false\",\n    \"sys_policy\": \"\",\n    \"preview\": \"JavaScript: popupOpenStandard(\\\"com.glideapp.servicecatalog_cat_item_view.do?v=1&sysparm_id=79741966c321321024163942b40131d1&sysparm_preview=true\\\", \\\"summary\\\");\",\n    \"template\": \"\",\n    \"short_description\": \"Request technical assistance from IT Service Desk\",\n    \"access_type\": \"restricted\",\n    \"fulfillment_automation_level\": \"unspecified\",\n    \"roles\": \"\",\n    \"icon\": \"\",\n    \"description\": \"Submit a service request to the IT Service Desk for technical assistance, software access, hardware issues, or general IT support. Requests are handled by tier 1 and tier 2 support personnel with Level 2 clearance. Standard response times apply based on request priority.\",\n    \"mobile_picture\": \"\",\n    \"sc_template\": \"\",\n    \"availability\": \"on_desktop\",\n    \"mandatory_attachment\": \"false\",\n    \"request_method\": \"\",\n    \"visible_guide\": \"true\",\n    \"visible_standalone\": \"true\",\n    \"sys_class_name\": \"sc_cat_item\",\n    \"sys_id\": \"79741966c321321024163942b40131d1\",\n    \"no_order\": \"false\",\n    \"vendor\": \"\",\n    \"no_attachment_v2\": \"false\",\n    \"mobile_picture_type\": \"use_desktop_picture\",\n    \"sys_scope\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_scope/global\",\n      \"value\": \"global\"\n    },\n    \"visible_bundle\": \"true\",\n    \"sc_catalogs\": \"\",\n    \"make_item_non_conversational\": \"false\",\n    \"ordered_item_link\": \"\",\n    \"owner\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_user/6816f79cc0a8016401c5a33be04be441\",\n      \"value\": \"6816f79cc0a8016401c5a33be04be441\"\n    },\n    \"no_delivery_time_v2\": \"false\",\n    \"cost\": \"0\",\n    \"no_quantity_v2\": \"false\",\n    \"sys_mod_count\": \"2\",\n    \"recurring_price\": \"0\",\n    \"list_price\": \"0\",\n    \"sc_ic_item_staging\": \"\",\n    \"sys_tags\": \"\",\n    \"billable\": \"false\",\n    \"picture\": \"\",\n    \"sys_package\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_package/global\",\n      \"value\": \"global\"\n    },\n    \"display_price_property\": \"non_zero\",\n    \"taxonomy_topic\": \"\",\n    \"delivery_plan_script\": \"\",\n    \"location\": \"\",\n    \"category\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_category/IT Support Services\",\n      \"value\": \"IT Support Services\"\n    },\n    \"no_save_as_draft\": \"false\"\n  }\n}",
+    "audits": [
+      {
+        "fieldname": "last_login_time",
+        "reason": "",
+        "sys_id": "ac841966c321321024163942b40131fd",
+        "newvalue": "2025-12-04 07:09:22",
+        "sys_created_on": "2025-12-04 07:09:22",
+        "documentkey": "6816f79cc0a8016401c5a33be04be441",
+        "internal_checkpoint": "19ae831b1030000001",
+        "record_checkpoint": "75",
+        "tablename": "sys_user",
+        "user": "guest",
+        "oldvalue": "2025-12-04 07:09:16",
+        "sys_created_by": "guest"
+      }
+    ],
+    "execution_time": {
+      "start": "2025-12-04 07:09:21",
+      "end": "2025-12-04 07:09:27"
+    }
+  },
+  {
+    "tool_name": "update_catalog_item",
+    "parameters": {
+      "item_id": "79741966c321321024163942b40131d1",
+      "price": "25",
+      "active": true,
+      "category": "IT Support Services"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Catalog item updated successfully\",\n  \"data\": {\n    \"entitlement_script\": \"\",\n    \"use_sc_layout\": \"true\",\n    \"show_variable_help_on_load\": \"false\",\n    \"no_order_now\": \"false\",\n    \"sc_ic_version\": \"\",\n    \"delivery_time\": \"1970-01-03 00:00:00\",\n    \"sys_updated_on\": \"2025-12-04 07:09:31\",\n    \"type\": \"item\",\n    \"published_ref\": \"\",\n    \"no_search\": \"false\",\n    \"sys_updated_by\": \"admin\",\n    \"price\": \"25\",\n    \"sys_created_on\": \"2025-12-04 07:09:11\",\n    \"recurring_frequency\": \"\",\n    \"sys_name\": \"IT Service Request - Standard Support\",\n    \"model\": \"\",\n    \"state\": \"\",\n    \"no_cart\": \"false\",\n    \"sys_created_by\": \"admin\",\n    \"group\": \"\",\n    \"hide_sp\": \"false\",\n    \"order\": \"50\",\n    \"start_closed\": \"false\",\n    \"image\": \"\",\n    \"no_quantity\": \"false\",\n    \"workflow\": \"\",\n    \"delivery_plan\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_cat_item_delivery_plan/523da512c611228900811a37c97c2014\",\n      \"value\": \"523da512c611228900811a37c97c2014\"\n    },\n    \"active\": \"true\",\n    \"checked_out\": \"\",\n    \"custom_cart\": \"\",\n    \"no_cart_v2\": \"false\",\n    \"no_proceed_checkout\": \"false\",\n    \"version\": \"4\",\n    \"ignore_price\": \"false\",\n    \"sys_update_name\": \"sc_cat_item_79741966c321321024163942b40131d1\",\n    \"meta\": \"\",\n    \"omit_price\": \"false\",\n    \"name\": \"IT Service Request - Standard Support\",\n    \"flow_designer_flow\": \"\",\n    \"mobile_hide_price\": \"false\",\n    \"no_wishlist_v2\": \"false\",\n    \"sys_policy\": \"\",\n    \"preview\": \"JavaScript: popupOpenStandard(\\\"com.glideapp.servicecatalog_cat_item_view.do?v=1&sysparm_id=79741966c321321024163942b40131d1&sysparm_preview=true\\\", \\\"summary\\\");\",\n    \"template\": \"\",\n    \"short_description\": \"Request technical assistance from IT Service Desk\",\n    \"access_type\": \"restricted\",\n    \"fulfillment_automation_level\": \"unspecified\",\n    \"roles\": \"\",\n    \"icon\": \"\",\n    \"description\": \"Submit a service request to the IT Service Desk for technical assistance, software access, hardware issues, or general IT support. Requests are handled by tier 1 and tier 2 support personnel with Level 2 clearance. Standard response times apply based on request priority.\",\n    \"mobile_picture\": \"\",\n    \"sc_template\": \"\",\n    \"availability\": \"on_desktop\",\n    \"mandatory_attachment\": \"false\",\n    \"request_method\": \"\",\n    \"visible_guide\": \"true\",\n    \"visible_standalone\": \"true\",\n    \"sys_class_name\": \"sc_cat_item\",\n    \"sys_id\": \"79741966c321321024163942b40131d1\",\n    \"no_order\": \"false\",\n    \"vendor\": \"\",\n    \"no_attachment_v2\": \"false\",\n    \"mobile_picture_type\": \"use_desktop_picture\",\n    \"sys_scope\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_scope/global\",\n      \"value\": \"global\"\n    },\n    \"visible_bundle\": \"true\",\n    \"sc_catalogs\": \"\",\n    \"make_item_non_conversational\": \"false\",\n    \"ordered_item_link\": \"\",\n    \"owner\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_user/6816f79cc0a8016401c5a33be04be441\",\n      \"value\": \"6816f79cc0a8016401c5a33be04be441\"\n    },\n    \"no_delivery_time_v2\": \"false\",\n    \"cost\": \"0\",\n    \"no_quantity_v2\": \"false\",\n    \"sys_mod_count\": \"4\",\n    \"recurring_price\": \"0\",\n    \"list_price\": \"0\",\n    \"sc_ic_item_staging\": \"\",\n    \"sys_tags\": \"\",\n    \"billable\": \"false\",\n    \"picture\": \"\",\n    \"sys_package\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_package/global\",\n      \"value\": \"global\"\n    },\n    \"display_price_property\": \"non_zero\",\n    \"taxonomy_topic\": \"\",\n    \"delivery_plan_script\": \"\",\n    \"location\": \"\",\n    \"category\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_category/IT Support Services\",\n      \"value\": \"IT Support Services\"\n    },\n    \"no_save_as_draft\": \"false\"\n  }\n}",
+    "audits": [
+      {
+        "fieldname": "reference_amount",
+        "reason": "",
+        "sys_id": "7a845966c321321024163942b40131c6",
+        "newvalue": "25",
+        "sys_created_on": "2025-12-04 07:09:31",
+        "documentkey": "86741966c321321024163942b40131d7",
+        "internal_checkpoint": "19ae831d4580000001",
+        "record_checkpoint": "1",
+        "tablename": "fx_price",
+        "user": "admin",
+        "oldvalue": "0",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "amount",
+        "reason": "",
+        "sys_id": "3a845966c321321024163942b40131c6",
+        "newvalue": "25",
+        "sys_created_on": "2025-12-04 07:09:31",
+        "documentkey": "86741966c321321024163942b40131d7",
+        "internal_checkpoint": "19ae831d4580000001",
+        "record_checkpoint": "1",
+        "tablename": "fx_price",
+        "user": "admin",
+        "oldvalue": "0",
+        "sys_created_by": "admin"
+      }
+    ],
+    "execution_time": {
+      "start": "2025-12-04 07:09:30",
+      "end": "2025-12-04 07:09:36"
+    }
+  },
+  {
+    "tool_name": "create_catalog_item_variable",
+    "parameters": {
+      "catalog_item_id": "79741966c321321024163942b40131d1",
+      "name": "request_type",
+      "type": "string",
+      "label": "Request Type",
+      "mandatory": true,
+      "help_text": "Select the type of IT support you require",
+      "description": "Category of IT service request being submitted",
+      "order": 10,
+      "default_value": "General Support"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Catalog item variable created successfully\",\n  \"variable_id\": \"c1949966c321321024163942b40131a2\",\n  \"details\": {\n    \"dynamic_ref_qual\": \"\",\n    \"rec_lookup_price\": \"\",\n    \"rec_price_if_checked\": \"0\",\n    \"display_title\": \"false\",\n    \"tooltip\": \"\",\n    \"show_help_on_load\": \"false\",\n    \"sys_updated_on\": \"2025-12-04 07:09:40\",\n    \"type\": \"6\",\n    \"published_ref\": \"\",\n    \"lookup_table\": \"\",\n    \"read_only\": \"false\",\n    \"record\": \"\",\n    \"sys_name\": \"Request Type\",\n    \"sys_created_by\": \"admin\",\n    \"order\": \"10\",\n    \"map_to_field\": \"false\",\n    \"choice_direction\": \"down\",\n    \"delivery_plan\": \"\",\n    \"delete_roles\": \"\",\n    \"active\": \"true\",\n    \"dynamic_value_field\": \"\",\n    \"sys_update_name\": \"item_option_new_c1949966c321321024163942b40131a2\",\n    \"field\": \"\",\n    \"unique\": \"false\",\n    \"macroponent\": \"\",\n    \"variable_width\": \"\",\n    \"help_text\": \"Select the type of IT support you require\",\n    \"global\": \"false\",\n    \"mandatory\": \"true\",\n    \"sys_class_name\": \"item_option_new\",\n    \"dynamic_default_value\": \"\",\n    \"example_text\": \"\",\n    \"conversational_label\": \"\",\n    \"pricing_implications\": \"false\",\n    \"read_roles\": \"\",\n    \"sys_scope\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_scope/global\",\n      \"value\": \"global\"\n    },\n    \"visible_bundle\": \"true\",\n    \"create_roles\": \"\",\n    \"dynamic_value_dot_walk_path\": \"\",\n    \"table\": \"\",\n    \"mask_use_encryption\": \"false\",\n    \"include_none\": \"false\",\n    \"default_value\": \"General Support\",\n    \"price_if_checked\": \"0\",\n    \"help_tag\": \"More information\",\n    \"question_text\": \"Request Type\",\n    \"sys_package\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_package/global\",\n      \"value\": \"global\"\n    },\n    \"cat_item\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_cat_item/79741966c321321024163942b40131d1\",\n      \"value\": \"79741966c321321024163942b40131d1\"\n    },\n    \"validate_regex\": \"\",\n    \"rich_text\": \"\",\n    \"record_producer_table\": \"\",\n    \"attributes\": \"\",\n    \"not_available_conversation\": \"false\",\n    \"lookup_unique\": \"false\",\n    \"reference_qual\": \"\",\n    \"default_html_value\": \"\",\n    \"instructions\": \"\",\n    \"lookup_label\": \"\",\n    \"choice_field\": \"\",\n    \"save_script\": \"/** This script is executed before the Record is generated\\r\\n* `current`- GlideRecord produced by Record Producer\\r\\n* Don't use `current.update()` or `current.insert()` as the record is generated by Record Producer\\r\\n* Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss\\r\\n* Avoid `current.setAbortAction()` and generate a separate record\\r\\n* Use `producer.var1` to access variables\\r\\n*/\",\n    \"ui_page\": \"\",\n    \"reference\": \"\",\n    \"sys_updated_by\": \"admin\",\n    \"lookup_value\": \"\",\n    \"sys_created_on\": \"2025-12-04 07:09:40\",\n    \"roles_to_use_also_request_for\": \"\",\n    \"mask_use_confirmation\": \"false\",\n    \"reference_qual_condition\": \"\",\n    \"read_script\": \"\",\n    \"visibility\": \"1\",\n    \"choice_table\": \"\",\n    \"name\": \"request_type\",\n    \"sys_policy\": \"\",\n    \"hidden\": \"false\",\n    \"use_dynamic_default\": \"false\",\n    \"description\": \"Category of IT service request being submitted\",\n    \"scale_min\": \"0\",\n    \"show_help\": \"false\",\n    \"visible_guide\": \"true\",\n    \"visible_standalone\": \"true\",\n    \"do_not_select_first\": \"false\",\n    \"sys_id\": \"c1949966c321321024163942b40131a2\",\n    \"variable_set\": \"\",\n    \"write_roles\": \"\",\n    \"variable_name\": \"\",\n    \"list_table\": \"\",\n    \"sp_widget\": \"\",\n    \"macro\": \"\",\n    \"use_reference_qualifier\": \"simple\",\n    \"sys_mod_count\": \"0\",\n    \"visible_summary\": \"true\",\n    \"lookup_price\": \"\",\n    \"post_insert_script\": \"\",\n    \"sys_tags\": \"\",\n    \"layout\": \"normal\",\n    \"enable_also_request_for\": \"false\",\n    \"summary_macro\": \"\",\n    \"scale_max\": \"5\",\n    \"category\": \"\",\n    \"topic_block\": \"\"\n  }\n}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:09:40",
+      "end": "2025-12-04 07:09:46"
+    }
+  }
+]

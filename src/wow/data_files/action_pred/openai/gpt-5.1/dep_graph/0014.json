@@ -1,0 +1,71 @@
+{
+  "trajectory_file": "0014.json",
+  "task_name": "0014",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 5.341032981872559,
+  "predictions": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "IT Operations Knowledge Base",
+        "description": "Knowledge base for IT server and infrastructure operations procedures and standards.",
+        "owner": null,
+        "managers": null,
+        "publish_workflow": "Knowledge - Instant Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Quarterly Server Maintenance Guide",
+        "text": "<p><strong>Purpose:</strong> To define steps for quarterly server maintenance.</p><p><strong>Steps:</strong></p><ol><li>Check disk usage</li><li>Review system logs</li><li>Verify backup integrity</li><li>Apply OS updates</li></ol>",
+        "short_description": "Quarterly Server Maintenance Guide",
+        "knowledge_base": "24d49eecc3e5721024163942b401315d",
+        "category": "b3d4d220c329721024163942b401317f",
+        "keywords": null,
+        "article_type": "text"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "IT Server Operations",
+        "description": "Group responsible for server maintenance execution, log reviews, and infrastructure updates described in the Quarterly Server Maintenance Guide.",
+        "manager": "6816f79cc0a8016401c5a33be04be441",
+        "parent": null,
+        "type": null,
+        "email": "it.server.ops@example.com",
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "d79656a0c329721024163942b4013192",
+        "name": null,
+        "description": "Group responsible for server maintenance execution. Governance Document: Quarterly Server Maintenance Guide (ID: b08616a0c329721024163942b40131ec).",
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": null,
+        "active": null
+      }
+    }
+  ]
+}

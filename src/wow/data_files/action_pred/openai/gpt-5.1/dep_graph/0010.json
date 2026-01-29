@@ -1,0 +1,49 @@
+{
+  "trajectory_file": "0010.json",
+  "task_name": "0010",
+  "total_steps": 6,
+  "valid_state_diffs": 3,
+  "predicted_actions": 3,
+  "processing_time_seconds": 4.505069017410278,
+  "predictions": [
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Hardware Fulfillment Team",
+        "description": null,
+        "manager": null,
+        "parent": null,
+        "type": "Service Desk",
+        "email": null,
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Hardware Fulfillment Team",
+        "description": "Specialized team responsible for processing, fulfilling, and deploying hardware requests including laptops, desktops, peripherals, and accessories. Handles configuration, imaging, delivery coordination, and warranty registration.",
+        "manager": null,
+        "parent": null,
+        "type": "Fulfillment",
+        "email": null,
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Hardware Fulfillment Team",
+        "description": "Specialized team responsible for processing, fulfilling, and deploying hardware requests including laptops, desktops, peripherals, and accessories. Handles configuration, imaging, delivery coordination, and warranty registration.",
+        "manager": "6816f79cc0a8016401c5a33be04be441",
+        "parent": null,
+        "type": "Fulfillment",
+        "email": null,
+        "members": null,
+        "active": true
+      }
+    }
+  ]
+}

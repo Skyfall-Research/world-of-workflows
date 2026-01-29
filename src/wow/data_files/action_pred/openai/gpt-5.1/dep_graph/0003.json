@@ -1,0 +1,42 @@
+{
+  "trajectory_file": "0003.json",
+  "task_name": "0003",
+  "total_steps": 7,
+  "valid_state_diffs": 3,
+  "predicted_actions": 3,
+  "processing_time_seconds": 3.4048750400543213,
+  "predictions": [
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "pricing-automation-internal",
+        "name": null,
+        "description": null,
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": null,
+        "active": null
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "pricing-automation-internal",
+        "name": null,
+        "description": null,
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": null,
+        "active": null
+      }
+    }
+  ]
+}

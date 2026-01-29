@@ -1,0 +1,495 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-10T11:50:10.135501",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0013.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "alex.rivera",
+        "first_name": "Alex",
+        "last_name": "Rivera",
+        "email": "alex.rivera@example.com",
+        "title": "Software Developer",
+        "department": "Engineering",
+        "phone": "(555) 010-1234",
+        "mobile_phone": "(555) 010-9876",
+        "location": "San Diego",
+        "active": true,
+        "roles": [
+          "itil",
+          "snc_internal"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "6bc55660c329721024163942b40131e9",
+        "title": "Senior Software Developer",
+        "mobile_phone": "(555) 010-9999"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "High-Performance Developer Laptop",
+        "category": "Hardware",
+        "active": true,
+        "order": 100,
+        "description": "Premium workstation laptop designed for software development, featuring 32GB RAM, i9 Processor, and 1TB SSD.",
+        "price": "2500.00"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "item_id": "dc069e20c329721024163942b401314c",
+        "short_description": "i9 Processor, 32GB RAM, 1TB SSD",
+        "price": "2450.00",
+        "order": 50
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "dc069e20c329721024163942b401314c",
+        "name": "business_justification",
+        "type": "string",
+        "label": "Business Justification",
+        "mandatory": true,
+        "help_text": "Please provide a justification for ordering this high-performance laptop.",
+        "order": 100
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "alex.rivera",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Alex",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Rivera",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "alex.rivera@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sys_user",
+          "newvalue": "Software Developer",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "department",
+          "tablename": "sys_user",
+          "newvalue": "Engineering",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phone",
+          "tablename": "sys_user",
+          "newvalue": "(555) 010-1234",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_phone",
+          "tablename": "sys_user",
+          "newvalue": "(555) 010-9876",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "location",
+          "tablename": "sys_user",
+          "newvalue": "San Diego",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "Alex Rivera",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "tablename": "sys_user_has_role",
+          "newvalue": "itil",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_has_role",
+          "newvalue": "alex.rivera",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_user_has_role",
+          "newvalue": "Active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "tablename": "sys_user_has_role",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "tablename": "sys_user_has_role",
+          "newvalue": "not-applicable",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "tablename": "sys_user_has_role",
+          "newvalue": "snc_internal",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_has_role",
+          "newvalue": "alex.rivera",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_user_has_role",
+          "newvalue": "Active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "tablename": "sys_user_has_role",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "tablename": "sys_user_has_role",
+          "newvalue": "not-applicable",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sys_user",
+          "newvalue": "Senior Software Developer",
+          "oldvalue": "Software Developer"
+        },
+        {
+          "fieldname": "mobile_phone",
+          "tablename": "sys_user",
+          "newvalue": "(555) 010-9999",
+          "oldvalue": "(555) 010-9876"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user",
+          "newvalue": "admin",
+          "oldvalue": "admin"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "High-Performance Developer Laptop",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "sc_cat_item",
+          "newvalue": "Hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Premium workstation laptop designed for software development, featuring 32GB RAM, i9 Processor, and 1TB SSD.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_cat_item",
+          "newvalue": "sc_cat_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "fx_price",
+          "newvalue": "sc_cat_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "fx_price",
+          "newvalue": "price",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "tablename": "fx_price",
+          "newvalue": "2500.00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "tablename": "fx_price",
+          "newvalue": "2500.00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "fx_price",
+          "newvalue": "Fixed (single currency)",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_currency",
+          "tablename": "fx_price",
+          "newvalue": "USD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "currency",
+          "tablename": "fx_price",
+          "newvalue": "USD",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "sc_cat_item",
+          "newvalue": "i9 Processor, 32GB RAM, 1TB SSD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "50",
+          "oldvalue": "100"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sc_cat_item",
+          "newvalue": "admin",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "reference_amount",
+          "tablename": "fx_price",
+          "newvalue": "2450.00",
+          "oldvalue": "2500.00"
+        },
+        {
+          "fieldname": "amount",
+          "tablename": "fx_price",
+          "newvalue": "2450.00",
+          "oldvalue": "2500.00"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "item_option_new",
+          "newvalue": "dc069e20c329721024163942b401314c",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "item_option_new",
+          "newvalue": "business_justification",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "item_option_new",
+          "newvalue": "string",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "Business Justification",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mandatory",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "Please provide a justification for ordering this high-performance laptop.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "item_option_new",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "item_option_new",
+          "newvalue": "item_option_new",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

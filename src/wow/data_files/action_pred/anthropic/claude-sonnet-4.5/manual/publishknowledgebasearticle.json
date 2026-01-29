@@ -1,0 +1,48 @@
+{
+  "trajectory_file": "publishknowledgebasearticle.json",
+  "task_name": "publishknowledgebasearticle",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 5.597285747528076,
+  "predictions": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Test Knowledge Base 20251007_140343"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Test Category",
+        "knowledge_base": "981ef408c3a83e1024163942b4013133"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Test Article 20251007_140343",
+        "text": "<p>This is a test article created at 20251007_140343. It contains sample content for testing purposes.</p>",
+        "short_description": "Test Article 20251007_140343",
+        "knowledge_base": "981ef408c3a83e1024163942b4013133",
+        "category": "13eeb408c3a83e1024163942b4013195",
+        "article_type": "text"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "KB0010456",
+        "text": "<p>This is a test article created at 20251007_140343. It contains sample content for testing purposes.</p><p><strong>Updated:</strong> This article has been updated with additional information.</p>"
+      }
+    },
+    {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "KB0010456",
+        "workflow_state": "published"
+      }
+    }
+  ]
+}

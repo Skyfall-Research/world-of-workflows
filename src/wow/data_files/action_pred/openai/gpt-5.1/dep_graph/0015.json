@@ -1,0 +1,78 @@
+{
+  "trajectory_file": "0015.json",
+  "task_name": "0015",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 7.931272268295288,
+  "predictions": [
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Hardware Asset Management",
+        "description": "Responsible for tracking and maintaining hardware assets throughout their lifecycle.",
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": "asset.management@example.com",
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "Hardware Asset Management",
+        "name": null,
+        "description": "Responsible for tracking and maintaining hardware assets throughout their lifecycle. Includes procurement, deployment, and disposal.",
+        "manager": "6816f79cc0a8016401c5a33be04be441",
+        "parent": null,
+        "type": null,
+        "email": null,
+        "active": null
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Hardware Asset",
+        "category": null,
+        "active": true,
+        "order": null,
+        "description": "Catalog item with base price 1200 USD",
+        "price": "1200"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "c0175a60c329721024163942b40131d2",
+        "name": "rec_price_if_checked",
+        "type": "boolean",
+        "label": "Recommended option (no extra cost)",
+        "mandatory": false,
+        "help_text": null,
+        "default_value": "false",
+        "description": "Optional add-on with no additional price",
+        "order": null,
+        "reference_table": null,
+        "reference_qualifier": null,
+        "max_length": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    }
+  ]
+}

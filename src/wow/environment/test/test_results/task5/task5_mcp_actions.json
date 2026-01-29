@@ -1,0 +1,1760 @@
+[
+  {
+    "action": {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "chris_well",
+        "first_name": "Chris",
+        "last_name": "Well",
+        "email": "chris.well@example.com"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User created successfully. The sys_id of the user is: 6d85461a832df2508f2298c6feaad3ac",
+      "user_id": "6d85461a832df2508f2298c6feaad3ac",
+      "user_name": "chris_well",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "reference_count",
+          "newvalue": "28",
+          "tablename": "label_history",
+          "oldvalue": "27"
+        },
+        {
+          "fieldname": "reference_count",
+          "newvalue": "28",
+          "tablename": "label_history",
+          "oldvalue": "27"
+        },
+        {
+          "fieldname": "email",
+          "newvalue": "chris.well@example.com",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "verification",
+          "newvalue": "12c34f0deb6001006a668c505206fefd",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Primary email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "6d85461a832df2508f2298c6feaad3ac",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Chris Well",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email_address",
+          "newvalue": "chris.well@example.com",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "hashed_user_id",
+          "newvalue": "ff26573e19ddce4673bc48274dcbaa104b236e9ebf46d3440c4a4deee1ccaa21",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "sys_user",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_user",
+          "newvalue": "6d85461a832df2508f2298c6feaad3ac",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "6d85461a832df2508f2298c6feaad3ac",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "Email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "newvalue": "Well",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "newvalue": "faculty",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "identity_type",
+          "newvalue": "unclassified",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "0",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "primary_email",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "newvalue": "2",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "newvalue": "Chris",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "status",
+          "newvalue": "2",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "newvalue": "chris_well",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 34,
+        "num_modified_entries": 2,
+        "num_deleted_entries": 0,
+        "num_created_entries": 32,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "pwd_enrollment_snapshot",
+          "u_user_group_clearance",
+          "sys_user",
+          "cmn_notif_device",
+          "label_history"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Recurring authentication failures across multiple systems",
+        "assigned_to": "6d85461a832df2508f2298c6feaad3ac",
+        "urgency": "1",
+        "impact": "1"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Problem created successfully. The sys_id of the problem is: e095c61a832df2508f2298c6feaad3df",
+      "problem_id": "e095c61a832df2508f2298c6feaad3df",
+      "problem_number": "PRB0040071"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "user",
+          "newvalue": "6d85461a832df2508f2298c6feaad3ac",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "advanced",
+          "newvalue": "0",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Problem assigned to me",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "newvalue": "6969cd0b4a36231200ca9e4bbf405a0b",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "device",
+          "newvalue": "e185461a832df2508f2298c6feaad3fb",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "collection",
+          "newvalue": "problem",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-03 16:05:14",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "4133566e0a258102000f867dec7cb6e2",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "problem",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "102",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "Assess",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "problem_state",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "e095c61a832df2508f2298c6feaad3df",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "0",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "newvalue": "PRB0040071",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "102",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "prb_model",
+          "newvalue": "b58c327fb70c021041c2feb0be11a90e",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workaround_applied",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "problem",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "newvalue": "1",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "newvalue": "1",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "newvalue": "PRB0040071",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "newvalue": "6d85461a832df2508f2298c6feaad3ac",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "known_error",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "newvalue": "2025-12-03 16:05:14",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "newvalue": "1",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "newvalue": "proceed",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "newvalue": "cancel",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "related_incidents",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "problem_state",
+          "newvalue": "102",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "newvalue": "Recurring authentication failures across multiple systems",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "major_problem",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reassignment_count",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "newvalue": "not requested",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "newvalue": "1",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "knowledge",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 41,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 41,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "metric_instance",
+          "cmn_notif_message",
+          "problem"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Application server unresponsive",
+        "assigned_to": "6d85461a832df2508f2298c6feaad3ac"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Incident created successfully",
+      "incident_id": "bb954a1a832df2508f2298c6feaad332",
+      "incident_number": "INC0010099"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "notification",
+          "newvalue": "5d078413c0a801640144dc7bc70871ce",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "collection",
+          "newvalue": "incident",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "device",
+          "newvalue": "e185461a832df2508f2298c6feaad3fb",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "advanced",
+          "newvalue": "0",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "6d85461a832df2508f2298c6feaad3ac",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Incident assigned to me",
+          "tablename": "cmn_notif_message",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "bb954a1a832df2508f2298c6feaad332",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "39d631fcc0a808ae00486d7bad874380",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "35f2b283c0a808ae000b7132cd0a4f55",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "0",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-03 16:05:27",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "bb954a1a832df2508f2298c6feaad332",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-03 16:05:27",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "incident",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "incident",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "35f0791ac0a808ae008f0a2b1dc1030c",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "true",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "2",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-03 16:05:27",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "35f3dc69c0a808ae0008665731c17d03",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "incident",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "true",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "In Progress",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "6d85461a832df2508f2298c6feaad3ac",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "active",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "incident",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "incident_state",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "false",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "Chris Well",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "bb954a1a832df2508f2298c6feaad332",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "bb954a1a832df2508f2298c6feaad332",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "assigned_to",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "0",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "false",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "0",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "1",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "incident_state",
+          "newvalue": "2",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "newvalue": "3",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "newvalue": "INC0010099",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "newvalue": "cancel",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "newvalue": "0",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "newvalue": "0",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notify",
+          "newvalue": "1",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "newvalue": "2025-12-03 16:05:27",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "knowledge",
+          "newvalue": "0",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "child_incidents",
+          "newvalue": "0",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "newvalue": "6d85461a832df2508f2298c6feaad3ac",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "newvalue": "not requested",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "newvalue": "Application server unresponsive",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "2",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "newvalue": "1",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reassignment_count",
+          "newvalue": "0",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "severity",
+          "newvalue": "3",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "newvalue": "5",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "newvalue": "INC0010099",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "newvalue": "proceed",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "newvalue": "inquiry",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "incident",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "newvalue": "3",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "incident",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 62,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 62,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "metric_instance",
+          "cmn_notif_message",
+          "incident"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "bb954a1a832df2508f2298c6feaad332",
+        "urgency": "1",
+        "impact": "1"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Incident updated successfully",
+      "incident_id": "bb954a1a832df2508f2298c6feaad332",
+      "incident_number": "INC0010099"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "position",
+          "newvalue": "12",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "snc_mi",
+          "newvalue": "5fe15a93831132108f2298c6feaad3b1",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "9ffb3a75c7331010b0e8e46788c260ba",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "shard",
+          "newvalue": "0",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pattern",
+          "newvalue": "64b50e1a832df2508f2298c6feaad35f",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "fragment",
+          "newvalue": "0",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "occupants",
+          "newvalue": "13",
+          "tablename": "jrobin_shard",
+          "oldvalue": "12"
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "1ddef6f5c7331010b0e8e46788c260a3",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "occupants",
+          "newvalue": "13",
+          "tablename": "jrobin_shard",
+          "oldvalue": "12"
+        },
+        {
+          "fieldname": "position",
+          "newvalue": "12",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "snc_mi",
+          "newvalue": "5fe15a93831132108f2298c6feaad3b1",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "fragment",
+          "newvalue": "0",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "shard",
+          "newvalue": "0",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pattern",
+          "newvalue": "64b50e1a832df2508f2298c6feaad35f",
+          "tablename": "jrobin_shard_location",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "c3a5ca1a832df2508f2298c6feaad385",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "0",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "4133566e0a258102000f867dec7cb6e2",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-03 16:05:41",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "101",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "problem",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "problem_state",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "New",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_due",
+          "newvalue": "2025-12-03 18:05:41",
+          "tablename": "incident",
+          "oldvalue": "2025-12-03 18:05:39"
+        },
+        {
+          "fieldname": "escalation",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "problem",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "newvalue": "not requested",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "newvalue": "1",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "newvalue": "PRB0040072",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "related_incidents",
+          "newvalue": "1",
+          "tablename": "problem",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "prb_model",
+          "newvalue": "b58c327fb70c021041c2feb0be11a90e",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workaround_applied",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "known_error",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "newvalue": "1",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "major_problem",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "newvalue": "PRB0040072",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "newvalue": "cancel",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "related_incidents",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "newvalue": "1",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "newvalue": "2025-12-03 16:05:41",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "knowledge",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "newvalue": "1",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "problem_id",
+          "newvalue": "c3a5ca1a832df2508f2298c6feaad385",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reassignment_count",
+          "newvalue": "0",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "problem_state",
+          "newvalue": "101",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "101",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "newvalue": "proceed",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_sla",
+          "newvalue": "b2a5ca1a832df2508f2298c6feaad331",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sla_duration_percentage",
+          "newvalue": "0.33",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "duration",
+          "newvalue": "1970-01-01 00:00:12",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sla_breakdown_definition",
+          "newvalue": "0b2a6b0c57a01300ff01ac11ac94f91b",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "newvalue": "in_progress",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sla_duration_percentage",
+          "newvalue": "0",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-03 16:05:27",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task",
+          "newvalue": "bb954a1a832df2508f2298c6feaad332",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_due",
+          "newvalue": "2025-12-03 18:05:39",
+          "tablename": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "newvalue": "6d85461a832df2508f2298c6feaad3ac",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "business_percentage",
+          "newvalue": "0.33",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-03 16:05:39",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "retroactive",
+          "newvalue": "1",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pause_duration",
+          "newvalue": "1970-01-01 00:00:00",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "business_time_left",
+          "newvalue": "1970-01-01 00:59:48",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "newvalue": "6d85461a832df2508f2298c6feaad3ac",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task",
+          "newvalue": "bb954a1a832df2508f2298c6feaad332",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "business_duration",
+          "newvalue": "1970-01-01 00:00:12",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_sla",
+          "newvalue": "b2a5ca1a832df2508f2298c6feaad331",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pause_duration",
+          "newvalue": "1970-01-01 00:00:00",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "breached",
+          "newvalue": "0",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start_time",
+          "newvalue": "2025-12-03 16:05:27",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "newvalue": "1",
+          "tablename": "incident",
+          "oldvalue": "3"
+        },
+        {
+          "fieldname": "post_breach",
+          "newvalue": "0",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "original_breach_time",
+          "newvalue": "2025-12-03 17:05:27",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "breached",
+          "newvalue": "0",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "business_duration",
+          "newvalue": "1970-01-01 00:00:12",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "has_breached",
+          "newvalue": "0",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "timezone",
+          "newvalue": "America/Los_Angeles",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "post_breach",
+          "newvalue": "0",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "business_pause_duration",
+          "newvalue": "1970-01-01 00:00:00",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "retroactive",
+          "newvalue": "0",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_updated",
+          "newvalue": "2025-12-03 16:05:39",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sla",
+          "newvalue": "35420982d732220035ae23c7ce610393",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "newvalue": "1",
+          "tablename": "incident",
+          "oldvalue": "5"
+        },
+        {
+          "fieldname": "task",
+          "newvalue": "bb954a1a832df2508f2298c6feaad332",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "end",
+          "newvalue": "2025-12-03 16:05:39",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "percentage",
+          "newvalue": "0.33",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_updated",
+          "newvalue": "2025-12-03 16:05:39",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "planned_end_time",
+          "newvalue": "2025-12-03 17:05:27",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "duration",
+          "newvalue": "1970-01-01 00:00:00",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "0",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "business_duration",
+          "newvalue": "1970-01-01 00:00:00",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sla_breakdown_definition",
+          "newvalue": "0b2a6b0c57a01300ff01ac11ac94f91b",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "newvalue": "1",
+          "tablename": "incident",
+          "oldvalue": "3"
+        },
+        {
+          "fieldname": "business_pause_duration",
+          "newvalue": "1970-01-01 00:00:00",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "duration",
+          "newvalue": "1970-01-01 00:00:12",
+          "tablename": "sla_breakdown_by_assignment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "time_left",
+          "newvalue": "1970-01-01 00:59:48",
+          "tablename": "task_sla",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 100,
+        "num_modified_entries": 7,
+        "num_deleted_entries": 0,
+        "num_created_entries": 93,
+        "operation_type": [
+          "get",
+          "put"
+        ],
+        "tables_modified": [
+          "sla_breakdown_by_assignment",
+          "incident",
+          "metric_instance",
+          "jrobin_shard",
+          "task_sla",
+          "jrobin_shard_location",
+          "problem"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "6d85461a832df2508f2298c6feaad3ac",
+        "location": "Paris"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User updated successfully",
+      "user_id": "6d85461a832df2508f2298c6feaad3ac",
+      "user_name": "chris_well",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "location",
+          "newvalue": "dc83fa500a0a0a65018ac8fb978a72b9",
+          "tablename": "sys_user",
+          "oldvalue": ""
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 1,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "sys_user"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "get_incident_by_number",
+      "parameters": {
+        "incident_number": "INC0010099"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Incident INC0010099 found",
+      "incident": {
+        "sys_id": "bb954a1a832df2508f2298c6feaad332",
+        "number": "INC0010099",
+        "short_description": "Application server unresponsive",
+        "description": "",
+        "state": "2",
+        "priority": "1",
+        "assigned_to": "6d85461a832df2508f2298c6feaad3ac",
+        "category": "inquiry",
+        "subcategory": "",
+        "created_on": "2025-12-03 16:05:27",
+        "updated_on": "2025-12-03 16:05:41",
+        "comments": "",
+        "work_notes": "",
+        "problem_id": "c3a5ca1a832df2508f2298c6feaad385"
+      }
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [],
+      "additional_information": {
+        "num_audits": 0,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 0,
+        "operation_type": [],
+        "tables_modified": []
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_problem",
+      "parameters": {
+        "problem_id": "c3a5ca1a832df2508f2298c6feaad385",
+        "assigned_to": "6d85461a832df2508f2298c6feaad3ac"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Problem updated successfully",
+      "problem_id": "c3a5ca1a832df2508f2298c6feaad385",
+      "problem_number": "PRB0040072"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "id",
+          "newvalue": "c3a5ca1a832df2508f2298c6feaad385",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "0",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "end",
+          "newvalue": "2025-12-03 16:06:17",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "newvalue": "4133566e0a258102000f867dec7cb6e2",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "newvalue": "2025-12-03 16:06:17",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "duration",
+          "newvalue": "1970-01-01 00:00:36",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "problem",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "newvalue": "102",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "newvalue": "1",
+          "tablename": "metric_instance",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "value",
+          "newvalue": "Assess",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "problem_state",
+          "tablename": "metric_instance",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "problem_state",
+          "newvalue": "102",
+          "tablename": "problem",
+          "oldvalue": "101"
+        },
+        {
+          "fieldname": "assigned_to",
+          "newvalue": "6d85461a832df2508f2298c6feaad3ac",
+          "tablename": "problem",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "102",
+          "tablename": "problem",
+          "oldvalue": "101"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 14,
+        "num_modified_entries": 3,
+        "num_deleted_entries": 0,
+        "num_created_entries": 11,
+        "operation_type": [],
+        "tables_modified": [
+          "metric_instance",
+          "problem"
+        ]
+      }
+    }
+  }
+]

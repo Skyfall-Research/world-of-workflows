@@ -1,0 +1,575 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:41:58.864322",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/workflow2.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_workflow",
+      "parameters": {
+        "name": "Asset Approval Workflow",
+        "description": "Approving assets for the company"
+      }
+    },
+    {
+      "tool_name": "add_workflow_activity",
+      "parameters": {
+        "workflow_version_id": "fff3f5a2eb113200c2b9666cd206fecf",
+        "name": "Asset Approval Workflow",
+        "description": "Approving assets for the company",
+        "activity_type": "approval"
+      }
+    },
+    {
+      "tool_name": "add_workflow_activity",
+      "parameters": {
+        "workflow_version_id": "fff3f5a2eb113200c2b9666cd206fecf",
+        "name": "Asset Approval Workflow II",
+        "description": "Approving assets for HR in the company",
+        "activity_type": "approval"
+      }
+    },
+    {
+      "tool_name": "delete_workflow_activity",
+      "parameters": {
+        "activity_id": "479264b1c3d872107bd371edd401315e"
+      }
+    },
+    {
+      "tool_name": "delete_workflow",
+      "parameters": {
+        "workflow_id": "a6fed479c39872107bd371edd401314a"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "access",
+          "tablename": "wf_workflow",
+          "newvalue": "All application scopes",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_workflow",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_workflow",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "wf_workflow",
+          "newvalue": "Approving assets for the company",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "wf_workflow",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "wf_workflow",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_workflow",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "template",
+          "tablename": "wf_workflow",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "wf_workflow",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_workflow",
+          "newvalue": "Asset Approval Workflow",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_workflow",
+          "newvalue": "5f3876e0c0a8016401c5a33be04be441",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "wf_activity",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_version",
+          "tablename": "wf_activity",
+          "newvalue": "fff3f5a2eb113200c2b9666cd206fecf",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "wf_activity",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_definition",
+          "tablename": "wf_activity",
+          "newvalue": "35aa573fd7802200bd4a4ebfae6103b4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notes",
+          "tablename": "wf_activity",
+          "newvalue": "Approving assets for the company",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "y",
+          "tablename": "wf_activity",
+          "newvalue": "50",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "Asset Approval Workflow",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "x",
+          "tablename": "wf_activity",
+          "newvalue": "50",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_activity",
+          "newvalue": "cf443270c0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity",
+          "tablename": "wf_condition",
+          "newvalue": "cf443270c0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "condition",
+          "tablename": "wf_condition",
+          "newvalue": "activity.result == 'approved'",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_condition",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "wf_condition",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "wf_condition",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_positive",
+          "tablename": "wf_condition",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_condition",
+          "newvalue": "Approved",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "wf_condition",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_condition",
+          "newvalue": "d0554380c0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity",
+          "tablename": "wf_condition",
+          "newvalue": "cf443270c0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "condition",
+          "tablename": "wf_condition",
+          "newvalue": "activity.result == 'rejected'",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_condition",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "wf_condition",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "wf_condition",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_positive",
+          "tablename": "wf_condition",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_condition",
+          "newvalue": "Rejected",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "wf_condition",
+          "newvalue": "200",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_condition",
+          "newvalue": "d0554380c0a8016401c5a33be04be442",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "wf_activity",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_version",
+          "tablename": "wf_activity",
+          "newvalue": "fff3f5a2eb113200c2b9666cd206fecf",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "wf_activity",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_definition",
+          "tablename": "wf_activity",
+          "newvalue": "35aa573fd7802200bd4a4ebfae6103b4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notes",
+          "tablename": "wf_activity",
+          "newvalue": "Approving assets for HR in the company",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "y",
+          "tablename": "wf_activity",
+          "newvalue": "50",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "Asset Approval Workflow II",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "x",
+          "tablename": "wf_activity",
+          "newvalue": "50",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_activity",
+          "newvalue": "cf443270c0a8016401c5a33be04be442",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity",
+          "tablename": "wf_condition",
+          "newvalue": "cf443270c0a8016401c5a33be04be442",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "condition",
+          "tablename": "wf_condition",
+          "newvalue": "activity.result == 'approved'",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_condition",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "wf_condition",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "wf_condition",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_positive",
+          "tablename": "wf_condition",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_condition",
+          "newvalue": "Approved",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "wf_condition",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_condition",
+          "newvalue": "d0554380c0a8016401c5a33be04be443",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity",
+          "tablename": "wf_condition",
+          "newvalue": "cf443270c0a8016401c5a33be04be442",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "condition",
+          "tablename": "wf_condition",
+          "newvalue": "activity.result == 'rejected'",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_condition",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "wf_condition",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "wf_condition",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_positive",
+          "tablename": "wf_condition",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_condition",
+          "newvalue": "Rejected",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "wf_condition",
+          "newvalue": "200",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_condition",
+          "newvalue": "d0554380c0a8016401c5a33be04be444",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "479264b1c3d872107bd371edd401315e"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "x",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "400"
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "workflow_version",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "fff3f5a2eb113200c2b9666cd206fecf"
+        },
+        {
+          "fieldname": "y",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "100"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "End"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "access",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "All application scopes"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "/"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "global"
+        },
+        {
+          "fieldname": "template",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "table",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "global"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "New Workflow"
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "a6fed479c39872107bd371edd401314a"
+        }
+      ]
+    }
+  ]
+}

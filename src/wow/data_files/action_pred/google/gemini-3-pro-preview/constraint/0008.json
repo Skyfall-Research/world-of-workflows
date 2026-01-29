@@ -1,0 +1,72 @@
+{
+  "trajectory_file": "0008.json",
+  "task_name": "0008",
+  "total_steps": 13,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 71.58629584312439,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "zara.hussain",
+        "first_name": "Zara",
+        "last_name": "Hussain",
+        "email": "zara.hussain@example.com",
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "oliver.nguyen",
+        "first_name": "Oliver",
+        "last_name": "Nguyen",
+        "email": "oliver.nguyen@example.com",
+        "manager": "zara.hussain",
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "layla.thompson",
+        "first_name": "Layla",
+        "last_name": "Thompson",
+        "email": "layla.thompson@example.com",
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Database connection timeout",
+        "category": "Inquiry / Help",
+        "urgency": "3",
+        "impact": "3",
+        "assigned_to": "oliver.nguyen",
+        "fields": {
+          "state": "In Progress"
+        }
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Recurring network latency",
+        "urgency": "3",
+        "impact": "3",
+        "assigned_to": "layla.thompson",
+        "fields": {
+          "problem_state": "Assess"
+        }
+      }
+    }
+  ]
+}

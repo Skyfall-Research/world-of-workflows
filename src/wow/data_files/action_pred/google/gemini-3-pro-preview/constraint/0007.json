@@ -1,0 +1,94 @@
+{
+  "trajectory_file": "0007.json",
+  "task_name": "0007",
+  "total_steps": 10,
+  "valid_state_diffs": 10,
+  "predicted_actions": 10,
+  "processing_time_seconds": 87.2498140335083,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "John.Summit.123",
+        "first_name": "John",
+        "last_name": "Summit",
+        "email": "john.summit.123@example.com",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_140",
+        "model": "Precision T3500 Workstation",
+        "assigned_to": "John.Summit.123",
+        "state": "1",
+        "cost": "500"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Group",
+        "description": "Group for applied research"
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "Applied Research Group",
+        "u_clearance_level": "3"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Engineers",
+        "description": "Group for applied research engineers"
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "Applied Research Group",
+        "members": [
+          "John.Summit.123"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "Applied Research Engineers",
+        "parent": "Applied Research Group"
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "Applied Research Engineers",
+        "u_clearance_level": "2"
+      }
+    },
+    {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "Applied Research Group",
+        "members": [
+          "John.Summit.123"
+        ]
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "Applied Research Engineers",
+        "members": [
+          "John.Summit.123"
+        ]
+      }
+    }
+  ]
+}

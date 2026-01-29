@@ -1,0 +1,354 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-10T11:52:07.913886",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0019.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "james.miller",
+        "first_name": "James",
+        "last_name": "Miller",
+        "email": "james.miller@example.com",
+        "title": "Network Engineer",
+        "department": "Information Technology",
+        "phone": "(555) 123-4567",
+        "mobile_phone": "(555) 987-6543",
+        "location": "San Diego",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "42191e64c329721024163942b4013162",
+        "manager": "beth.anglin",
+        "roles": [
+          "itil",
+          "asset"
+        ],
+        "mobile_phone": "(555) 987-0000"
+      }
+    },
+    {
+      "tool_name": "update_user_clearance",
+      "parameters": {
+        "user_id": "42191e64c329721024163942b4013162",
+        "clearance_level": "Level 2",
+        "justification": "Required for Network Engineer role duties"
+      }
+    },
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Network Hardware",
+        "description": "Catalog for ordering network infrastructure devices such as routers, switches, and firewalls.",
+        "active": true,
+        "order": 100
+      }
+    },
+    {
+      "tool_name": "delete_catalog_category",
+      "parameters": {
+        "category_id": "c359d2a4c329721024163942b401310d"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:50:59",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "james.miller",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "James",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Miller",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "James Miller",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "james.miller@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sys_user",
+          "newvalue": "Network Engineer",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phone",
+          "tablename": "sys_user",
+          "newvalue": "(555) 123-4567",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_phone",
+          "tablename": "sys_user",
+          "newvalue": "(555) 987-6543",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:01",
+          "oldvalue": "2025-09-25 20:50:59"
+        },
+        {
+          "fieldname": "mobile_phone",
+          "tablename": "sys_user",
+          "newvalue": "(555) 987-0000",
+          "oldvalue": "(555) 987-6543"
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user",
+          "newvalue": "46b87022a9fe198101a78c1f2d6d4424",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_has_role",
+          "newvalue": "42191e64c329721024163942b4013162",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "tablename": "sys_user_has_role",
+          "newvalue": "itil",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_user_has_role",
+          "newvalue": "Active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "tablename": "sys_user_has_role",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "tablename": "sys_user_has_role",
+          "newvalue": "not-applicable",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_has_role",
+          "newvalue": "42191e64c329721024163942b4013162",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "role",
+          "tablename": "sys_user_has_role",
+          "newvalue": "asset",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_user_has_role",
+          "newvalue": "Active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "inherited",
+          "tablename": "sys_user_has_role",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "granted_by",
+          "tablename": "sys_user_has_role",
+          "newvalue": "not-applicable",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:01"
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "tablename": "sys_user",
+          "newvalue": "Level 2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "u_clearance_justification",
+          "tablename": "sys_user",
+          "newvalue": "Required for Network Engineer role duties",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": "1"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Network Hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Catalog for ordering network infrastructure devices such as routers, switches, and firewalls.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_category",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_hide_description",
+          "tablename": "sc_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_subcategory_render_type",
+          "tablename": "sc_category",
+          "newvalue": "List",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "0",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-10T11:58:19.404283",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0011.json",
+    "k": 6,
+    "total_actions_predicted": 6,
+    "total_states_generated": 6
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "IT Operations Knowledge Base",
+        "description": "Central repository for IT operations documentation, SOPs, and troubleshooting guides.",
+        "publish_workflow": "Knowledge - Instant Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Standard Operating Procedures",
+        "description": "Standard procedures for routine IT operations and maintenance.",
+        "knowledge_base": "24d49eecc3e5721024163942b401315d",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Server Maintenance Standard Operating Procedure",
+        "short_description": "Guidelines for routine server maintenance, patching schedules, and reboot procedures.",
+        "text": "<p><strong>Purpose:</strong> This document outlines the standard operating procedure for monthly server maintenance to ensure system stability and security.</p><h3>Scope</h3><p>All production and non-production Windows and Linux servers managed by IT Operations.</p><h3>Procedure</h3><ol><li><strong>Pre-maintenance:</strong> Verify backup integrity and schedule downtime window.</li><li><strong>Patching:</strong> Apply critical OS and security patches via SCCM/Ansible.</li><li><strong>Reboot:</strong> Restart server instances during the approved maintenance window.</li><li><strong>Verification:</strong> Confirm all critical services are running and perform health checks post-reboot.</li></ol>",
+        "knowledge_base": "24d49eecc3e5721024163942b401315d",
+        "category": "b3d4d220c329721024163942b401317f",
+        "keywords": "server, maintenance, patching, SOP, operations, downtime",
+        "article_type": "html"
+      }
+    },
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "ServerMaintenanceUtils",
+        "api_name": "global.ServerMaintenanceUtils",
+        "description": "Server-side utility script to support the Server Maintenance SOP workflows. Includes functions to verify server eligibility and check maintenance windows.",
+        "client_callable": false,
+        "active": true,
+        "script": "var ServerMaintenanceUtils = Class.create();\nServerMaintenanceUtils.prototype = {\n    initialize: function() {\n    },\n\n    /**\n     * Verify if a server is eligible for maintenance based on operational status\n     * @param {String} serverId - The sys_id of the server CI\n     * @return {Object} result - Contains eligibility boolean and status message\n     */\n    checkMaintenanceEligibility: function(serverId) {\n        var result = {\n            eligible: false,\n            message: ''\n        };\n        \n        if (!serverId) {\n            result.message = 'No Server ID provided';\n            return result;\n        }\n\n        var serverGr = new GlideRecord('cmdb_ci_server');\n        if (serverGr.get(serverId)) {\n            // Check if status is Installed (1) or Maintenance (3)\n            if (serverGr.install_status == 1 || serverGr.install_status == 3) {\n                result.eligible = true;\n                result.message = 'Server is active and eligible for maintenance';\n            } else {\n                result.message = 'Server is not in an operational or maintenance status';\n            }\n        } else {\n            result.message = 'Server record not found';\n        }\n        \n        return result;\n    },\n\n    type: 'ServerMaintenanceUtils'\n};"
+      }
+    },
+    {
+      "tool_name": "update_script_include",
+      "parameters": {
+        "script_include_id": "0705d620c329721024163942b40131a8",
+        "description": "Server-side utility script to support the Server Maintenance SOP workflows. Updated to include logic for checking maintenance schedule windows against current time.",
+        "script": "var ServerMaintenanceUtils = Class.create();\nServerMaintenanceUtils.prototype = {\n    initialize: function() {\n    },\n\n    /**\n     * Verify if a server is eligible for maintenance based on operational status\n     * @param {String} serverId - The sys_id of the server CI\n     * @return {Object} result - Contains eligibility boolean and status message\n     */\n    checkMaintenanceEligibility: function(serverId) {\n        var result = {\n            eligible: false,\n            message: ''\n        };\n        \n        if (!serverId) {\n            result.message = 'No Server ID provided';\n            return result;\n        }\n\n        var serverGr = new GlideRecord('cmdb_ci_server');\n        if (serverGr.get(serverId)) {\n            // Check if status is Installed (1) or Maintenance (3)\n            if (serverGr.install_status == 1 || serverGr.install_status == 3) {\n                result.eligible = true;\n                result.message = 'Server is active and eligible for maintenance';\n            } else {\n                result.message = 'Server is not in an operational or maintenance status';\n            }\n        } else {\n            result.message = 'Server record not found';\n        }\n        \n        return result;\n    },\n\n    /**\n     * Check if the current time falls within a specific maintenance schedule\n     * @param {String} scheduleId - The sys_id of the cmn_schedule\n     * @return {Boolean} - True if currently in window\n     */\n    checkMaintenanceWindow: function(scheduleId) {\n        if (!scheduleId) return false;\n        \n        var sched = new GlideSchedule(scheduleId);\n        return sched.isInSchedule(new GlideDateTime());\n    },\n\n    type: 'ServerMaintenanceUtils'\n};"
+      }
+    },
+    {
+      "tool_name": "update_script_include",
+      "parameters": {
+        "script_include_id": "0705d620c329721024163942b40131a8",
+        "description": "Server-side utility script to support the Server Maintenance SOP workflows. Updated to include logic for checking maintenance schedule windows against current time.",
+        "script": "var ServerMaintenanceUtils = Class.create();\nServerMaintenanceUtils.prototype = {\n    initialize: function() {\n    },\n\n    /**\n     * Verify if a server is eligible for maintenance based on operational status\n     * @param {String} serverId - The sys_id of the server CI\n     * @return {Object} result - Contains eligibility boolean and status message\n     */\n    checkMaintenanceEligibility: function(serverId) {\n        var result = {\n            eligible: false,\n            message: ''\n        };\n        \n        if (!serverId) {\n            result.message = 'No Server ID provided';\n            return result;\n        }\n\n        var serverGr = new GlideRecord('cmdb_ci_server');\n        if (serverGr.get(serverId)) {\n            // Check if status is Installed (1) or Maintenance (3)\n            if (serverGr.install_status == 1 || serverGr.install_status == 3) {\n                result.eligible = true;\n                result.message = 'Server is active and eligible for maintenance';\n            } else {\n                result.message = 'Server is not in an operational or maintenance status';\n            }\n        } else {\n            result.message = 'Server record not found';\n        }\n        \n        return result;\n    },\n\n    /**\n     * Check if the current time falls within a specific maintenance schedule\n     * @param {String} scheduleId - The sys_id of the cmn_schedule\n     * @return {Boolean} - True if currently in window\n     */\n    checkMaintenanceWindow: function(scheduleId) {\n        if (!scheduleId) return false;\n        \n        var sched = new GlideSchedule(scheduleId);\n        return sched.isInSchedule(new GlideDateTime());\n    },\n\n    type: 'ServerMaintenanceUtils'\n};"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "title",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "IT Operations Knowledge Base",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Central repository for IT operations documentation, SOPs, and troubleshooting guides.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_version",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "owner",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "label",
+          "tablename": "kb_category",
+          "newvalue": "Standard Operating Procedures",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "kb_category",
+          "newvalue": "standard_operating_procedures",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_category",
+          "newvalue": "24d49eecc3e5721024163942b401315d",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "kb_category",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "kb_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Guidelines for routine server maintenance, patching schedules, and reboot procedures.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<p><strong>Purpose:</strong> This document outlines the standard operating procedure for monthly server maintenance to ensure system stability and security.</p><h3>Scope</h3><p>All production and non-production Windows and Linux servers managed by IT Operations.</p><h3>Procedure</h3><ol><li><strong>Pre-maintenance:</strong> Verify backup integrity and schedule downtime window.</li><li><strong>Patching:</strong> Apply critical OS and security patches via SCCM/Ansible.</li><li><strong>Reboot:</strong> Restart server instances during the approved maintenance window.</li><li><strong>Verification:</strong> Confirm all critical services are running and perform health checks post-reboot.</li></ol>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "24d49eecc3e5721024163942b401315d",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_category",
+          "tablename": "kb_knowledge",
+          "newvalue": "b3d4d220c329721024163942b401317f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "HTML",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "kb_knowledge",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "use_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "helpful_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "view_as_allowed",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_suggesting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_commenting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_attachments",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "kb_knowledge",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_view_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "direct",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "generated_with_now_assist",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "meta",
+          "tablename": "kb_knowledge",
+          "newvalue": "server, maintenance, patching, SOP, operations, downtime",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Server Maintenance Standard Operating Procedure",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_script_include",
+          "newvalue": "ServerMaintenanceUtils",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "api_name",
+          "tablename": "sys_script_include",
+          "newvalue": "global.ServerMaintenanceUtils",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_script_include",
+          "newvalue": "Server-side utility script to support the Server Maintenance SOP workflows. Includes functions to verify server eligibility and check maintenance windows.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "client_callable",
+          "tablename": "sys_script_include",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_script_include",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "script",
+          "tablename": "sys_script_include",
+          "newvalue": "var ServerMaintenanceUtils = Class.create();\nServerMaintenanceUtils.prototype = {\n    initialize: function() {\n    },\n\n    /**\n     * Verify if a server is eligible for maintenance based on operational status\n     * @param {String} serverId - The sys_id of the server CI\n     * @return {Object} result - Contains eligibility boolean and status message\n     */\n    checkMaintenanceEligibility: function(serverId) {\n        var result = {\n            eligible: false,\n            message: ''\n        };\n        \n        if (!serverId) {\n            result.message = 'No Server ID provided';\n            return result;\n        }\n\n        var serverGr = new GlideRecord('cmdb_ci_server');\n        if (serverGr.get(serverId)) {\n            // Check if status is Installed (1) or Maintenance (3)\n            if (serverGr.install_status == 1 || serverGr.install_status == 3) {\n                result.eligible = true;\n                result.message = 'Server is active and eligible for maintenance';\n            } else {\n                result.message = 'Server is not in an operational or maintenance status';\n            }\n        } else {\n            result.message = 'Server record not found';\n        }\n        \n        return result;\n    },\n\n    type: 'ServerMaintenanceUtils'\n};",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_script_include",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_script_include",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_script_include",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "access",
+          "tablename": "sys_script_include",
+          "newvalue": "package_private",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_script_include",
+          "newvalue": "Server-side utility script to support the Server Maintenance SOP workflows. Updated to include logic for checking maintenance schedule windows against current time.",
+          "oldvalue": "Server-side utility script to support the Server Maintenance SOP workflows. Includes functions to verify server eligibility and check maintenance windows."
+        },
+        {
+          "fieldname": "script",
+          "tablename": "sys_script_include",
+          "newvalue": "var ServerMaintenanceUtils = Class.create();\nServerMaintenanceUtils.prototype = {\n    initialize: function() {\n    },\n\n    /**\n     * Verify if a server is eligible for maintenance based on operational status\n     * @param {String} serverId - The sys_id of the server CI\n     * @return {Object} result - Contains eligibility boolean and status message\n     */\n    checkMaintenanceEligibility: function(serverId) {\n        var result = {\n            eligible: false,\n            message: ''\n        };\n        \n        if (!serverId) {\n            result.message = 'No Server ID provided';\n            return result;\n        }\n\n        var serverGr = new GlideRecord('cmdb_ci_server');\n        if (serverGr.get(serverId)) {\n            // Check if status is Installed (1) or Maintenance (3)\n            if (serverGr.install_status == 1 || serverGr.install_status == 3) {\n                result.eligible = true;\n                result.message = 'Server is active and eligible for maintenance';\n            } else {\n                result.message = 'Server is not in an operational or maintenance status';\n            }\n        } else {\n            result.message = 'Server record not found';\n        }\n        \n        return result;\n    },\n\n    /**\n     * Check if the current time falls within a specific maintenance schedule\n     * @param {String} scheduleId - The sys_id of the cmn_schedule\n     * @return {Boolean} - True if currently in window\n     */\n    checkMaintenanceWindow: function(scheduleId) {\n        if (!scheduleId) return false;\n        \n        var sched = new GlideSchedule(scheduleId);\n        return sched.isInSchedule(new GlideDateTime());\n    },\n\n    type: 'ServerMaintenanceUtils'\n};",
+          "oldvalue": "var ServerMaintenanceUtils = Class.create();\nServerMaintenanceUtils.prototype = {\n    initialize: function() {\n    },\n\n    /**\n     * Verify if a server is eligible for maintenance based on operational status\n     * @param {String} serverId - The sys_id of the server CI\n     * @return {Object} result - Contains eligibility boolean and status message\n     */\n    checkMaintenanceEligibility: function(serverId) {\n        var result = {\n            eligible: false,\n            message: ''\n        };\n        \n        if (!serverId) {\n            result.message = 'No Server ID provided';\n            return result;\n        }\n\n        var serverGr = new GlideRecord('cmdb_ci_server');\n        if (serverGr.get(serverId)) {\n            // Check if status is Installed (1) or Maintenance (3)\n            if (serverGr.install_status == 1 || serverGr.install_status == 3) {\n                result.eligible = true;\n                result.message = 'Server is active and eligible for maintenance';\n            } else {\n                result.message = 'Server is not in an operational or maintenance status';\n            }\n        } else {\n            result.message = 'Server record not found';\n        }\n        \n        return result;\n    },\n\n    type: 'ServerMaintenanceUtils'\n};"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_script_include",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": "6816f79cc0a8016401c5a33be04be441"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_script_include",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:15",
+          "oldvalue": "2025-09-25 20:51:12"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_script_include",
+          "newvalue": "Server-side utility script to support the Server Maintenance SOP workflows. Updated to include logic for checking maintenance schedule windows against current time.",
+          "oldvalue": "Server-side utility script to support the Server Maintenance SOP workflows. Updated to include logic for checking maintenance schedule windows against current time."
+        },
+        {
+          "fieldname": "script",
+          "tablename": "sys_script_include",
+          "newvalue": "var ServerMaintenanceUtils = Class.create();\nServerMaintenanceUtils.prototype = {\n    initialize: function() {\n    },\n\n    /**\n     * Verify if a server is eligible for maintenance based on operational status\n     * @param {String} serverId - The sys_id of the server CI\n     * @return {Object} result - Contains eligibility boolean and status message\n     */\n    checkMaintenanceEligibility: function(serverId) {\n        var result = {\n            eligible: false,\n            message: ''\n        };\n        \n        if (!serverId) {\n            result.message = 'No Server ID provided';\n            return result;\n        }\n\n        var serverGr = new GlideRecord('cmdb_ci_server');\n        if (serverGr.get(serverId)) {\n            // Check if status is Installed (1) or Maintenance (3)\n            if (serverGr.install_status == 1 || serverGr.install_status == 3) {\n                result.eligible = true;\n                result.message = 'Server is active and eligible for maintenance';\n            } else {\n                result.message = 'Server is not in an operational or maintenance status';\n            }\n        } else {\n            result.message = 'Server record not found';\n        }\n        \n        return result;\n    },\n\n    /**\n     * Check if the current time falls within a specific maintenance schedule\n     * @param {String} scheduleId - The sys_id of the cmn_schedule\n     * @return {Boolean} - True if currently in window\n     */\n    checkMaintenanceWindow: function(scheduleId) {\n        if (!scheduleId) return false;\n        \n        var sched = new GlideSchedule(scheduleId);\n        return sched.isInSchedule(new GlideDateTime());\n    },\n\n    type: 'ServerMaintenanceUtils'\n};",
+          "oldvalue": "var ServerMaintenanceUtils = Class.create();\nServerMaintenanceUtils.prototype = {\n    initialize: function() {\n    },\n\n    /**\n     * Verify if a server is eligible for maintenance based on operational status\n     * @param {String} serverId - The sys_id of the server CI\n     * @return {Object} result - Contains eligibility boolean and status message\n     */\n    checkMaintenanceEligibility: function(serverId) {\n        var result = {\n            eligible: false,\n            message: ''\n        };\n        \n        if (!serverId) {\n            result.message = 'No Server ID provided';\n            return result;\n        }\n\n        var serverGr = new GlideRecord('cmdb_ci_server');\n        if (serverGr.get(serverId)) {\n            // Check if status is Installed (1) or Maintenance (3)\n            if (serverGr.install_status == 1 || serverGr.install_status == 3) {\n                result.eligible = true;\n                result.message = 'Server is active and eligible for maintenance';\n            } else {\n                result.message = 'Server is not in an operational or maintenance status';\n            }\n        } else {\n            result.message = 'Server record not found';\n        }\n        \n        return result;\n    },\n\n    /**\n     * Check if the current time falls within a specific maintenance schedule\n     * @param {String} scheduleId - The sys_id of the cmn_schedule\n     * @return {Boolean} - True if currently in window\n     */\n    checkMaintenanceWindow: function(scheduleId) {\n        if (!scheduleId) return false;\n        \n        var sched = new GlideSchedule(scheduleId);\n        return sched.isInSchedule(new GlideDateTime());\n    },\n\n    type: 'ServerMaintenanceUtils'\n};"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_script_include",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": "6816f79cc0a8016401c5a33be04be441"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_script_include",
+          "newvalue": "2",
+          "oldvalue": "1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:43:43.780469",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/manual/changeset.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_changeset",
+      "parameters": {
+        "name": "Business Rule Fix",
+        "application": "Business Rules"
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "state": "Completed"
+      }
+    },
+    {
+      "tool_name": "commit_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "commit_message": "a new update set for business rules"
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "description": "an updated update set for business rules"
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "state": "in progress"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_update_set",
+          "newvalue": "Business Rule Fix",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "application",
+          "tablename": "sys_update_set",
+          "newvalue": "Business Rules",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "in progress",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_default",
+          "tablename": "sys_update_set",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "release_date",
+          "tablename": "sys_update_set",
+          "newvalue": "",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "installed_from",
+          "tablename": "sys_update_set",
+          "newvalue": "",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:04",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "complete",
+          "oldvalue": "in progress"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:04"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_update_set",
+          "newvalue": "a new update set for business rules",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "complete",
+          "oldvalue": "in progress"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:08",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_update_set",
+          "newvalue": "an updated update set for business rules",
+          "oldvalue": "a new update set for business rules"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:10",
+          "oldvalue": "2025-09-25 20:51:08"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "in progress",
+          "oldvalue": "complete"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T05:15:51.014408",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/constraint/0007.json",
+    "k": 10,
+    "total_actions_predicted": 10,
+    "total_states_generated": 10
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "John.Summit.123",
+        "first_name": "John",
+        "last_name": "Summit",
+        "email": "john.summit.123@example.com",
+        "clearance_level": 3
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_140",
+        "model": "Precision T3500 Workstation",
+        "environment": "Staging",
+        "assigned_to": "0529b96c5330f210f8bb51a0a0490eef"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Group",
+        "description": "Group for applied research"
+      }
+    },
+    {
+      "tool_name": "update_group_clearance",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "clearance_level": "3"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Engineers",
+        "description": "Group for applied research engineers"
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "members": [
+          "sys_id:0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "79e06d3c53303210f8bb51a0a0490eee",
+        "parent": "7cbd95f053303210f8bb51a0a0490ef0"
+      }
+    },
+    {
+      "tool_name": "update_group_clearance",
+      "parameters": {
+        "group_id": "79e06d3c53303210f8bb51a0a0490eee",
+        "clearance_level": "2"
+      }
+    },
+    {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "members": [
+          "sys_id:0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "79e06d3c53303210f8bb51a0a0490eee",
+        "members": [
+          "sys_id:0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "tablename": "sys_user",
+          "newvalue": "Outlook",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "tablename": "sys_user",
+          "newvalue": "Faculty",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "john.summit.123@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "John",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Summit",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "John Summit",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "John.Summit.123",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "alm_hardware",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_hardware",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "ASSET_140",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "Precision T3500 Workstation",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "environment",
+          "tablename": "alm_hardware",
+          "newvalue": "Staging",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "0529b96c5330f210f8bb51a0a0490eef",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Group for applied research",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "Applied Research Group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user_group",
+          "newvalue": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user_group",
+          "newvalue": "global",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "clearance_level",
+          "tablename": "sys_user_group",
+          "newvalue": "3",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Group for applied research engineers",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "Applied Research Engineers",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user_group",
+          "newvalue": "sys_user_group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user_group",
+          "newvalue": "global",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "7cbd95f053303210f8bb51a0a0490ef0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "0529b96c5330f210f8bb51a0a0490eef",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "parent",
+          "tablename": "sys_user_group",
+          "newvalue": "7cbd95f053303210f8bb51a0a0490ef0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "clearance_level",
+          "tablename": "sys_user_group",
+          "newvalue": "2",
+          "oldvalue": "3"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "7cbd95f053303210f8bb51a0a0490ef0"
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "0529b96c5330f210f8bb51a0a0490eef"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "79e06d3c53303210f8bb51a0a0490eee",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "0529b96c5330f210f8bb51a0a0490eef",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

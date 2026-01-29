@@ -1,0 +1,59 @@
+{
+    "permutation_variables": [ 
+        "user", 
+        "dept1", 
+        "kb_name", 
+        "category_name", 
+        "article_name", 
+        "article_body", 
+        "dept2"
+    ],
+
+    "permutations": {
+        "1": {
+            "user": "Fred Jones",
+            "dept1": "Sales",
+            "kb_name": "Product Documentation Portal",
+            "category_name": "Product Features and Specifications",
+            "article_name": "Advanced Feature Configuration Guide",
+            "article_body": "Enable enterprise features by navigating to Settings and toggling Advanced Mode to activate enhanced security and performance options.",
+            "dept2": "IT"
+        }, 
+        "2": {
+            "user": "Miles Quinton", 
+            "dept1": "HR", 
+            "kb_name": "Employee Onboarding Hub",
+            "category_name": "Compensation and Benefits",
+            "article_name": "Guide to Setting Up Direct Deposit",
+            "article_body": "To set up direct deposit, log in to the HR portal, enter your bank account details under Payroll Information.",
+            "dept2": "Finance"
+        },
+        "3": {
+            "user": "Linda Perez",
+            "dept1": "Customer Support",
+            "kb_name": "Troubleshooting Knowledge Library",
+            "category_name": "Ticket Resolution Guides",
+            "article_name": "Resolving Common Login Issues",
+            "article_body": "If a user cannot log in, first verify network connectivity, then reset the password via the user profile page.",
+            "dept2": "Development"
+        },
+        "4": {
+            "user": "Harvey Greene",
+            "dept1": "Product Management",
+            "kb_name": "Product Release Playbook",
+            "category_name": "Release Checklists",
+            "article_name": "Pre-Launch QA Procedures",
+            "article_body": "Perform integration testing using QA scripts and log issues in the Product QA board prior to release.",
+            "dept2": "Sales"
+        },
+        "5": {
+            "user": "Trisha Nath",
+            "dept1": "Finance",
+            "kb_name": "Financial Procedures Manual",
+            "category_name": "Expense Reporting",
+            "article_name": "How to Submit a Reimbursement Request",
+            "article_body": "Upload your receipts and complete the reimbursement form by the 10th of each month to ensure timely processing.",
+            "dept2": "HR"
+        }
+    }
+}

@@ -1,0 +1,263 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T11:18:45.604798",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/approvechangerequest.json",
+    "k": 4,
+    "total_actions_predicted": 4,
+    "total_states_generated": 4
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_change_request",
+      "parameters": {
+        "short_description": "Test Change Request 20251007_135930",
+        "description": "This is a test change request created at 20251007_135930 for testing purposes.",
+        "type": "normal",
+        "risk": "Low",
+        "impact": "Low",
+        "category": "General",
+        "requested_by": null,
+        "assignment_group": null,
+        "start_date": null,
+        "end_date": null,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "update_change_request",
+      "parameters": {
+        "change_id": "ba1df0c4c3a83e1024163942b4013127",
+        "short_description": null,
+        "description": "This is a test change request created at 20251007_135930 for testing purposes. Updated with additional details.",
+        "state": null,
+        "risk": null,
+        "impact": null,
+        "category": null,
+        "assignment_group": null,
+        "start_date": null,
+        "end_date": null,
+        "work_notes": "Initial assessment completed. Ready for approval."
+      }
+    },
+    {
+      "tool_name": "submit_change_for_approval",
+      "parameters": {
+        "change_id": "ba1df0c4c3a83e1024163942b4013127",
+        "approval_comments": "Change request submitted for approval at 20251007_135930"
+      }
+    },
+    {
+      "tool_name": "approve_change",
+      "parameters": {
+        "change_id": "ba1df0c4c3a83e1024163942b4013127",
+        "approver_id": null,
+        "approval_comments": "Change request approved at 20251007_135930 for testing purposes"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:59:35",
+          "oldvalue": "2025-10-07 13:59:30"
+        },
+        {
+          "fieldname": "phase",
+          "tablename": "change_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "change_request",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "change_request",
+          "newvalue": "This is a test change request created at 20251007_135930 for testing purposes.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cab_required",
+          "tablename": "change_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "change_request",
+          "newvalue": "Test Change Request 20251007_135930",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "change_request",
+          "newvalue": "Low",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "change_request",
+          "newvalue": "-5",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "change_request",
+          "newvalue": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "change_request",
+          "newvalue": "normal",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "change_request",
+          "newvalue": "CHG0030001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "change_request",
+          "newvalue": "2025-10-07 13:59:35",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phase_state",
+          "tablename": "change_request",
+          "newvalue": "Open",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "change_request",
+          "newvalue": "General",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "change_request",
+          "newvalue": "4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "change_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "conflict_status",
+          "tablename": "change_request",
+          "newvalue": "Not Run",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "scope",
+          "tablename": "change_request",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "risk",
+          "tablename": "change_request",
+          "newvalue": "Low",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:59:37",
+          "oldvalue": "2025-10-07 13:59:35"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "change_request",
+          "newvalue": "This is a test change request created at 20251007_135930 for testing purposes. Updated with additional details.",
+          "oldvalue": "This is a test change request created at 20251007_135930 for testing purposes."
+        },
+        {
+          "fieldname": "work_notes",
+          "tablename": "change_request",
+          "newvalue": "Initial assessment completed. Ready for approval.",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:59:39",
+          "oldvalue": "2025-10-07 13:59:37"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "change_request",
+          "newvalue": "-4",
+          "oldvalue": "-5"
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "requested",
+          "oldvalue": "not requested"
+        },
+        {
+          "fieldname": "work_notes",
+          "tablename": "change_request",
+          "newvalue": "Change request submitted for approval at 20251007_135930",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:59:41",
+          "oldvalue": "2025-10-07 13:59:39"
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "approved",
+          "oldvalue": "requested"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "change_request",
+          "newvalue": "-2",
+          "oldvalue": "-4"
+        },
+        {
+          "fieldname": "work_notes",
+          "tablename": "change_request",
+          "newvalue": "Change request approved at 20251007_135930 for testing purposes",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "trajectory_file": "kb_article2.json",
+  "task_name": "kb_article2",
+  "total_steps": 5,
+  "valid_state_diffs": 3,
+  "predicted_actions": 3,
+  "processing_time_seconds": 77.87763786315918,
+  "predictions": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Skyfall code best practices",
+        "description": "How to write good code for Skyfall and become a better developer",
+        "owner": "admin"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "How to write good ML code",
+        "short_description": "How to write good ML code",
+        "text": "Writing good ML code is important for the success of the company, here are some tips to help you write good ML code",
+        "knowledge_base": "Skyfall code best practices",
+        "category": "educational",
+        "article_type": "text"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "KB0010213",
+        "category": "Tutorial",
+        "short_description": "Write good ML code"
+      }
+    }
+  ]
+}

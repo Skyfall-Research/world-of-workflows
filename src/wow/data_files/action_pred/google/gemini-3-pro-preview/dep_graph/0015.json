@@ -1,0 +1,63 @@
+{
+  "trajectory_file": "0015.json",
+  "task_name": "0015",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 103.75149488449097,
+  "predictions": [
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Hardware Asset Management",
+        "email": "asset.management@example.com",
+        "description": "Responsible for tracking and maintaining hardware assets throughout their lifecycle.",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "a4d69aa0c329721024163942b4013107",
+        "manager": "6816f79cc0a8016401c5a33be04be441",
+        "description": "Responsible for tracking and maintaining hardware assets throughout their lifecycle. Includes procurement, deployment, and disposal."
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Developer Laptop",
+        "price": "1200",
+        "category": "Hardware",
+        "description": "High performance developer laptop"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "c0175a60c329721024163942b40131d2",
+        "name": "docking_station",
+        "label": "Docking Station",
+        "type": "boolean"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "c0175a60c329721024163942b40131d2",
+        "name": "color",
+        "label": "Color",
+        "type": "string"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "c0175a60c329721024163942b40131d2",
+        "name": "comments",
+        "label": "Additional Comments",
+        "type": "string"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "trajectory_file": "0004.json",
+  "task_name": "0004",
+  "total_steps": 8,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 69.13742589950562,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "sam.well.11",
+        "first_name": "Sam",
+        "last_name": "Well",
+        "email": "sam.well.11@example.com",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "bob.well.12",
+        "first_name": "Bob",
+        "last_name": "Well",
+        "email": "bob.well.12@example.com",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "bob.well.12",
+        "manager": "sam.well.11"
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Test incident 1",
+        "assigned_to": "sam.well.11",
+        "fields": {
+          "state": "2"
+        }
+      }
+    }
+  ]
+}

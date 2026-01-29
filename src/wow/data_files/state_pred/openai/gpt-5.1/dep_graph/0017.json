@@ -1,0 +1,396 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-10T12:01:40.898150",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0017.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Unable to connect to VPN",
+        "description": "User is receiving a timeout error when attempting to connect to the VPN from a remote location. Error code: 404 Gateway Timeout.",
+        "caller_id": "6816f79cc0a8016401c5a33be04be441",
+        "category": "network",
+        "subcategory": "vpn",
+        "urgency": "2",
+        "impact": "2",
+        "assignment_group": "287ee6fea9fe198100ada7950d0b1b73"
+      }
+    },
+    {
+      "tool_name": "add_comment",
+      "parameters": {
+        "incident_id": "99481a24c329721024163942b40131aa",
+        "comment": "Initial investigation initiated. The 404 Gateway Timeout error suggests a potential issue with the VPN concentrator handshake or a stale session. Checking firewall logs for the user's connection attempts.",
+        "is_work_note": true
+      }
+    },
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "VPNUserDiagnostics",
+        "script": "var VPNUserDiagnostics = Class.create();\nVPNUserDiagnostics.prototype = Object.extendsObject(AbstractAjaxProcessor, {\n\n    /**\n     * Analyzes recent VPN connection attempts for a specific user.\n     * Call via GlideAjax: sysparm_name=checkVPNSession, sysparm_user_id=<sys_id>\n     */\n    checkVPNSession: function() {\n        var userId = this.getParameter('sysparm_user_id');\n        var result = {\n            connected: false,\n            status: 'unknown',\n            logs: []\n        };\n\n        if (!userId) {\n            result.error = 'No user provided';\n            return JSON.stringify(result);\n        }\n\n        // Logic to simulate checking external firewall/VPN logs\n        // In a real scenario, this might call an external REST API\n        result.status = 'timeout';\n        result.logs.push({\n            timestamp: new GlideDateTime().getDisplayValue(),\n            message: 'Handshake failure: 404 Gateway Timeout',\n            source: 'Concentrator-A'\n        });\n\n        return JSON.stringify(result);\n    },\n\n    type: 'VPNUserDiagnostics'\n});",
+        "description": "Helper utility to diagnose VPN connectivity issues. Intended to be called from Client Scripts on the Incident form.",
+        "api_name": "global.VPNUserDiagnostics",
+        "client_callable": true,
+        "active": true,
+        "access": "package_private"
+      }
+    },
+    {
+      "tool_name": "update_script_include",
+      "parameters": {
+        "script_include_id": "6c881e24c329721024163942b40131f3",
+        "description": "Helper utility to diagnose VPN connectivity issues. Updated to include server-side logging.",
+        "script": "var VPNUserDiagnostics = Class.create();\nVPNUserDiagnostics.prototype = Object.extendsObject(AbstractAjaxProcessor, {\n\n    /**\n     * Analyzes recent VPN connection attempts for a specific user.\n     * Call via GlideAjax: sysparm_name=checkVPNSession, sysparm_user_id=<sys_id>\n     */\n    checkVPNSession: function() {\n        var userId = this.getParameter('sysparm_user_id');\n        gs.info('VPNUserDiagnostics: Checking session for user ' + userId);\n        \n        var result = {\n            connected: false,\n            status: 'unknown',\n            logs: []\n        };\n\n        if (!userId) {\n            result.error = 'No user provided';\n            return JSON.stringify(result);\n        }\n\n        // Logic to simulate checking external firewall/VPN logs\n        // Simulation updated with specific gateway error\n        result.status = 'timeout';\n        result.logs.push({\n            timestamp: new GlideDateTime().getDisplayValue(),\n            message: 'Handshake failure: 404 Gateway Timeout',\n            source: 'Concentrator-A',\n            details: 'Packet loss > 15%'\n        });\n\n        return JSON.stringify(result);\n    },\n\n    type: 'VPNUserDiagnostics'\n});"
+      }
+    },
+    {
+      "tool_name": "delete_script_include",
+      "parameters": {
+        "script_include_id": "6c881e24c329721024163942b40131f3"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-12-10 00:00:02",
+          "oldvalue": "2025-12-10 00:00:00"
+        },
+        {
+          "fieldname": "reassignment_count",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "39d631fcc0a808ae00486d7bad874380",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "severity",
+          "tablename": "incident",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "incident",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-12-10 00:00:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "incident",
+          "newvalue": "2025-12-10 00:00:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f2b283c0a808ae000b7132cd0a4f55",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "child_incidents",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "incident",
+          "newvalue": "network",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "incident",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-12-10 00:00:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "incident",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "incident",
+          "newvalue": "INC0027000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notify",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "incident_state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "New",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "incident",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "tablename": "incident",
+          "newvalue": "cancel",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "6841fb00c3d832107bd371edd401318f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "tablename": "incident",
+          "newvalue": "proceed",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "incident",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "incident",
+          "newvalue": "Unable to connect to VPN",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "incident_state",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "incident",
+          "newvalue": "User is receiving a timeout error when attempting to connect to the VPN from a remote location. Error code: 404 Gateway Timeout.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "knowledge",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "6841fb00c3d832107bd371edd401318f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "tablename": "incident",
+          "newvalue": "INC0027000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f3dc69c0a808ae0008665731c17d03",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "caller_id",
+          "tablename": "incident",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "subcategory",
+          "tablename": "incident",
+          "newvalue": "vpn",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assignment_group",
+          "tablename": "incident",
+          "newvalue": "287ee6fea9fe198100ada7950d0b1b73",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "6841fb00c3d832107bd371edd401318f",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "work_notes",
+          "tablename": "incident",
+          "newvalue": "JOURNAL FIELD ADDITION",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        }
+      ]
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": []
+    }
+  ]
+}

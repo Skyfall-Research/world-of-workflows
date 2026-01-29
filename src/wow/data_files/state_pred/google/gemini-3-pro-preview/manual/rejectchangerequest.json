@@ -1,0 +1,351 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T08:45:37.456034",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/rejectchangerequest.json",
+    "k": 3,
+    "total_actions_predicted": 3,
+    "total_states_generated": 3
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_change_request",
+      "parameters": {
+        "short_description": "Test Change Request 20251007_140013",
+        "description": "This is a test change request created at 20251007_140013 for testing purposes.",
+        "type": "normal",
+        "risk": "Low",
+        "impact": "Low",
+        "category": "General",
+        "requested_by": null,
+        "assignment_group": null,
+        "start_date": null,
+        "end_date": null,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "submit_change_for_approval",
+      "parameters": {
+        "change_id": "d94d38c4c3a83e1024163942b401312c",
+        "approval_comments": "Change request submitted for approval at 20251007_140013"
+      }
+    },
+    {
+      "tool_name": "reject_change",
+      "parameters": {
+        "change_id": "d94d38c4c3a83e1024163942b401312c",
+        "approver_id": null,
+        "rejection_reason": "Change request rejected at 20251007_140013 for testing purposes - insufficient documentation"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:00:15",
+          "oldvalue": "2025-10-07 14:00:13"
+        },
+        {
+          "fieldname": "phase",
+          "tablename": "change_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "39d631fcc0a808ae00486d7bad874380",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "risk",
+          "tablename": "change_request",
+          "newvalue": "Low",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "change_request",
+          "newvalue": "Low",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-10-07 14:00:13",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "change_request",
+          "newvalue": "2025-10-07 14:00:13",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phase_state",
+          "tablename": "change_request",
+          "newvalue": "Open",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f2b283c0a808ae000b7132cd0a4f55",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "change_request",
+          "newvalue": "General",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "change_request",
+          "newvalue": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "change_request",
+          "newvalue": "normal",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "change_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-10-07 14:00:13",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "change_request",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "change_request",
+          "newvalue": "CHG0030002",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cab_required",
+          "tablename": "change_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "conflict_status",
+          "tablename": "change_request",
+          "newvalue": "Not Run",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "Open",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "change_request",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "change_request",
+          "newvalue": "Test Change Request 20251007_140013",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "phase_state",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "change_request",
+          "newvalue": "This is a test change request created at 20251007_140013 for testing purposes.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "on_hold",
+          "tablename": "change_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:00:13",
+          "oldvalue": "2025-10-07 14:00:10"
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:00:17",
+          "oldvalue": "2025-10-07 14:00:15"
+        },
+        {
+          "fieldname": "work_notes",
+          "tablename": "change_request",
+          "newvalue": "Change request submitted for approval at 20251007_140013",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "requested",
+          "oldvalue": "not requested"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:00:21",
+          "oldvalue": "2025-10-07 14:00:19"
+        },
+        {
+          "fieldname": "phase_state",
+          "tablename": "change_request",
+          "newvalue": "Rejected",
+          "oldvalue": "Open"
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "rejected",
+          "oldvalue": "requested"
+        },
+        {
+          "fieldname": "work_notes",
+          "tablename": "change_request",
+          "newvalue": "Change request rejected at 20251007_140013 for testing purposes - insufficient documentation",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:00:19",
+          "oldvalue": "2025-10-07 14:00:17"
+        }
+      ]
+    }
+  ]
+}

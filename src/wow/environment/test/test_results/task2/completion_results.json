@@ -1,0 +1,83 @@
+{
+  "overall_accuracy": 0.2,
+  "total_tasks": 5,
+  "num_passed": 1,
+  "num_failed": 4,
+  "task_results": [
+    {
+      "task": "task2_perm1",
+      "passed": true,
+      "error_message": "",
+      "permutation_idx": "1",
+      "permutation_values": {
+        "user": "Fred Jones",
+        "dept1": "Sales",
+        "kb_name": "Product Documentation Portal",
+        "category_name": "Product Features and Specifications",
+        "article_name": "Advanced Feature Configuration Guide",
+        "article_body": "Enable enterprise features by navigating to Settings and toggling Advanced Mode to activate enhanced security and performance options.",
+        "dept2": "IT"
+      }
+    },
+    {
+      "task": "task2_perm2",
+      "passed": false,
+      "error_message": "User Miles Quinton not found",
+      "permutation_idx": "2",
+      "permutation_values": {
+        "user": "Miles Quinton",
+        "dept1": "HR",
+        "kb_name": "Employee Onboarding Hub",
+        "category_name": "Compensation and Benefits",
+        "article_name": "Guide to Setting Up Direct Deposit",
+        "article_body": "To set up direct deposit, log in to the HR portal, enter your bank account details under Payroll Information.",
+        "dept2": "Finance"
+      }
+    },
+    {
+      "task": "task2_perm3",
+      "passed": false,
+      "error_message": "User Linda Perez not found",
+      "permutation_idx": "3",
+      "permutation_values": {
+        "user": "Linda Perez",
+        "dept1": "Customer Support",
+        "kb_name": "Troubleshooting Knowledge Library",
+        "category_name": "Ticket Resolution Guides",
+        "article_name": "Resolving Common Login Issues",
+        "article_body": "If a user cannot log in, first verify network connectivity, then reset the password via the user profile page.",
+        "dept2": "Development"
+      }
+    },
+    {
+      "task": "task2_perm4",
+      "passed": false,
+      "error_message": "User Harvey Greene not found",
+      "permutation_idx": "4",
+      "permutation_values": {
+        "user": "Harvey Greene",
+        "dept1": "Product Management",
+        "kb_name": "Product Release Playbook",
+        "category_name": "Release Checklists",
+        "article_name": "Pre-Launch QA Procedures",
+        "article_body": "Perform integration testing using QA scripts and log issues in the Product QA board prior to release.",
+        "dept2": "Sales"
+      }
+    },
+    {
+      "task": "task2_perm5",
+      "passed": false,
+      "error_message": "User Trisha Nath not found",
+      "permutation_idx": "5",
+      "permutation_values": {
+        "user": "Trisha Nath",
+        "dept1": "Finance",
+        "kb_name": "Financial Procedures Manual",
+        "category_name": "Expense Reporting",
+        "article_name": "How to Submit a Reimbursement Request",
+        "article_body": "Upload your receipts and complete the reimbursement form by the 10th of each month to ensure timely processing.",
+        "dept2": "HR"
+      }
+    }
+  ]
+}

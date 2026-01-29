@@ -1,0 +1,430 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:15:53.450439",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0005.json",
+    "k": 8,
+    "total_actions_predicted": 8,
+    "total_states_generated": 8
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "AssetManagementUtils",
+        "script": "var AssetManagementUtils = Class.create();\nAssetManagementUtils.prototype = {\n    initialize: function() {\n    },\n\n    validateAssetStatus: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            return asset.getValue('install_status') != '';\n        }\n        return false;\n    },\n\n    getAssetsByStatus: function(status) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('install_status', status);\n        gr.query();\n        while (gr.next()) {\n            assets.push(gr.getValue('sys_id'));\n        }\n        return assets;\n    },\n\n    calculateDepreciation: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            var cost = parseFloat(asset.getValue('cost')) || 0;\n            var salvageValue = parseFloat(asset.getValue('salvage_value')) || 0;\n            return cost - salvageValue;\n        }\n        return 0;\n    },\n\n    type: 'AssetManagementUtils'\n};",
+        "description": "Utility functions for asset management operations including status validation, asset retrieval, and depreciation calculations",
+        "api_name": "global.AssetManagementUtils",
+        "client_callable": false,
+        "active": true,
+        "access": "package_private"
+      }
+    },
+    {
+      "tool_name": "update_script_include",
+      "parameters": {
+        "script_include_id": "aec49d66c321321024163942b4013163",
+        "script": "var AssetManagementUtils = Class.create();\nAssetManagementUtils.prototype = {\n    initialize: function() {\n    },\n\n    validateAssetStatus: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            return asset.getValue('install_status') != '';\n        }\n        return false;\n    },\n\n    getAssetsByStatus: function(status) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('install_status', status);\n        gr.query();\n        while (gr.next()) {\n            assets.push(gr.getValue('sys_id'));\n        }\n        return assets;\n    },\n\n    calculateDepreciation: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            var cost = parseFloat(asset.getValue('cost')) || 0;\n            var salvageValue = parseFloat(asset.getValue('salvage_value')) || 0;\n            return cost - salvageValue;\n        }\n        return 0;\n    },\n\n    getAssetsByLocation: function(locationId) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('location', locationId);\n        gr.query();\n        while (gr.next()) {\n            assets.push({\n                sys_id: gr.getValue('sys_id'),\n                asset_tag: gr.getValue('asset_tag'),\n                display_name: gr.getValue('display_name')\n            });\n        }\n        return assets;\n    },\n\n    type: 'AssetManagementUtils'\n};",
+        "description": "Enhanced utility functions for asset management operations including status validation, asset retrieval, depreciation calculations, and location-based queries",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_script_include",
+      "parameters": {
+        "script_include_id": "AssetManagementUtils",
+        "script": "var AssetManagementUtils = Class.create();\nAssetManagementUtils.prototype = {\n    initialize: function() {\n    },\n\n    validateAssetStatus: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            return asset.getValue('install_status') != '';\n        }\n        return false;\n    },\n\n    getAssetsByStatus: function(status) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('install_status', status);\n        gr.query();\n        while (gr.next()) {\n            assets.push(gr.getValue('sys_id'));\n        }\n        return assets;\n    },\n\n    calculateDepreciation: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            var cost = parseFloat(asset.getValue('cost')) || 0;\n            var salvageValue = parseFloat(asset.getValue('salvage_value')) || 0;\n            return cost - salvageValue;\n        }\n        return 0;\n    },\n\n    getAssetsByLocation: function(locationId) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('location', locationId);\n        gr.query();\n        while (gr.next()) {\n            assets.push({\n                sys_id: gr.getValue('sys_id'),\n                asset_tag: gr.getValue('asset_tag'),\n                display_name: gr.getValue('display_name')\n            });\n        }\n        return assets;\n    },\n\n    type: 'AssetManagementUtils'\n};",
+        "description": "Enhanced utility functions for asset management operations including status validation, asset retrieval, depreciation calculations, and location-based queries",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "delete_script_include",
+      "parameters": {
+        "script_include_id": "aec49d66c321321024163942b4013163"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Asset Management Team",
+        "description": "Group responsible for managing and tracking organizational assets including hardware, software, and equipment lifecycle management",
+        "type": "asset_management",
+        "email": "asset.management@company.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "7df4d1a6c321321024163942b401319a",
+        "description": "Dedicated team responsible for comprehensive asset lifecycle management including hardware and software inventory tracking, depreciation calculations, procurement coordination, and disposal processes",
+        "type": "asset_management_operations",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "7df4d1a6c321321024163942b401319a",
+        "name": "Asset Management Operations Team",
+        "description": "Dedicated team responsible for comprehensive asset lifecycle management including hardware and software inventory tracking, depreciation calculations, procurement coordination, disposal processes, and compliance with asset management policies",
+        "type": "asset_management_operations",
+        "email": "asset.operations@company.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "7df4d1a6c321321024163942b401319a",
+        "members": [
+          "5137153cc611227c000bbd1bd8cd2005",
+          "46d44a23a9fe19810012d100cca80666",
+          "5137153cc611227c000bbd1bd8cd2007",
+          "681ccaf9c0a8016400b98a06818d57c7"
+        ]
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:50:59",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_script_include",
+          "newvalue": "AssetManagementUtils",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "script",
+          "tablename": "sys_script_include",
+          "newvalue": "var AssetManagementUtils = Class.create();\nAssetManagementUtils.prototype = {\n    initialize: function() {\n    },\n\n    validateAssetStatus: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            return asset.getValue('install_status') != '';\n        }\n        return false;\n    },\n\n    getAssetsByStatus: function(status) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('install_status', status);\n        gr.query();\n        while (gr.next()) {\n            assets.push(gr.getValue('sys_id'));\n        }\n        return assets;\n    },\n\n    calculateDepreciation: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            var cost = parseFloat(asset.getValue('cost')) || 0;\n            var salvageValue = parseFloat(asset.getValue('salvage_value')) || 0;\n            return cost - salvageValue;\n        }\n        return 0;\n    },\n\n    type: 'AssetManagementUtils'\n};",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_script_include",
+          "newvalue": "Utility functions for asset management operations including status validation, asset retrieval, and depreciation calculations",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "api_name",
+          "tablename": "sys_script_include",
+          "newvalue": "global.AssetManagementUtils",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "client_callable",
+          "tablename": "sys_script_include",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_script_include",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "access",
+          "tablename": "sys_script_include",
+          "newvalue": "package_private",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:01",
+          "oldvalue": "2025-09-25 20:50:59"
+        },
+        {
+          "fieldname": "script",
+          "tablename": "sys_script_include",
+          "newvalue": "var AssetManagementUtils = Class.create();\nAssetManagementUtils.prototype = {\n    initialize: function() {\n    },\n\n    validateAssetStatus: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            return asset.getValue('install_status') != '';\n        }\n        return false;\n    },\n\n    getAssetsByStatus: function(status) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('install_status', status);\n        gr.query();\n        while (gr.next()) {\n            assets.push(gr.getValue('sys_id'));\n        }\n        return assets;\n    },\n\n    calculateDepreciation: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            var cost = parseFloat(asset.getValue('cost')) || 0;\n            var salvageValue = parseFloat(asset.getValue('salvage_value')) || 0;\n            return cost - salvageValue;\n        }\n        return 0;\n    },\n\n    getAssetsByLocation: function(locationId) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('location', locationId);\n        gr.query();\n        while (gr.next()) {\n            assets.push({\n                sys_id: gr.getValue('sys_id'),\n                asset_tag: gr.getValue('asset_tag'),\n                display_name: gr.getValue('display_name')\n            });\n        }\n        return assets;\n    },\n\n    type: 'AssetManagementUtils'\n};",
+          "oldvalue": "var AssetManagementUtils = Class.create();\nAssetManagementUtils.prototype = {\n    initialize: function() {\n    },\n\n    validateAssetStatus: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            return asset.getValue('install_status') != '';\n        }\n        return false;\n    },\n\n    getAssetsByStatus: function(status) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('install_status', status);\n        gr.query();\n        while (gr.next()) {\n            assets.push(gr.getValue('sys_id'));\n        }\n        return assets;\n    },\n\n    calculateDepreciation: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            var cost = parseFloat(asset.getValue('cost')) || 0;\n            var salvageValue = parseFloat(asset.getValue('salvage_value')) || 0;\n            return cost - salvageValue;\n        }\n        return 0;\n    },\n\n    type: 'AssetManagementUtils'\n};"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_script_include",
+          "newvalue": "Enhanced utility functions for asset management operations including status validation, asset retrieval, depreciation calculations, and location-based queries",
+          "oldvalue": "Utility functions for asset management operations including status validation, asset retrieval, and depreciation calculations"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_script_include",
+          "newvalue": "1",
+          "oldvalue": "1"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:01"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_script_include",
+          "newvalue": "",
+          "oldvalue": "aec49d66c321321024163942b4013163"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_script_include",
+          "newvalue": "",
+          "oldvalue": "AssetManagementUtils"
+        },
+        {
+          "fieldname": "script",
+          "tablename": "sys_script_include",
+          "newvalue": "",
+          "oldvalue": "var AssetManagementUtils = Class.create();\nAssetManagementUtils.prototype = {\n    initialize: function() {\n    },\n\n    validateAssetStatus: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            return asset.getValue('install_status') != '';\n        }\n        return false;\n    },\n\n    getAssetsByStatus: function(status) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('install_status', status);\n        gr.query();\n        while (gr.next()) {\n            assets.push(gr.getValue('sys_id'));\n        }\n        return assets;\n    },\n\n    calculateDepreciation: function(assetSysId) {\n        var asset = new GlideRecord('alm_asset');\n        if (asset.get(assetSysId)) {\n            var cost = parseFloat(asset.getValue('cost')) || 0;\n            var salvageValue = parseFloat(asset.getValue('salvage_value')) || 0;\n            return cost - salvageValue;\n        }\n        return 0;\n    },\n\n    getAssetsByLocation: function(locationId) {\n        var assets = [];\n        var gr = new GlideRecord('alm_asset');\n        gr.addQuery('location', locationId);\n        gr.query();\n        while (gr.next()) {\n            assets.push({\n                sys_id: gr.getValue('sys_id'),\n                asset_tag: gr.getValue('asset_tag'),\n                display_name: gr.getValue('display_name')\n            });\n        }\n        return assets;\n    },\n\n    type: 'AssetManagementUtils'\n};"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_script_include",
+          "newvalue": "",
+          "oldvalue": "Enhanced utility functions for asset management operations including status validation, asset retrieval, depreciation calculations, and location-based queries"
+        },
+        {
+          "fieldname": "api_name",
+          "tablename": "sys_script_include",
+          "newvalue": "",
+          "oldvalue": "global.AssetManagementUtils"
+        },
+        {
+          "fieldname": "client_callable",
+          "tablename": "sys_script_include",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_script_include",
+          "newvalue": "",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "access",
+          "tablename": "sys_script_include",
+          "newvalue": "",
+          "oldvalue": "package_private"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "Asset Management Team",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Group responsible for managing and tracking organizational assets including hardware, software, and equipment lifecycle management",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "sys_user_group",
+          "newvalue": "asset_management",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user_group",
+          "newvalue": "asset.management@company.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "source",
+          "tablename": "sys_user_group",
+          "newvalue": "",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user_group",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user_group",
+          "newvalue": "/",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Dedicated team responsible for comprehensive asset lifecycle management including hardware and software inventory tracking, depreciation calculations, procurement coordination, and disposal processes",
+          "oldvalue": "Group responsible for managing and tracking organizational assets including hardware, software, and equipment lifecycle management"
+        },
+        {
+          "fieldname": "type",
+          "tablename": "sys_user_group",
+          "newvalue": "asset_management_operations",
+          "oldvalue": "asset_management"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:11",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "Asset Management Operations Team",
+          "oldvalue": "Asset Management Team"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Dedicated team responsible for comprehensive asset lifecycle management including hardware and software inventory tracking, depreciation calculations, procurement coordination, disposal processes, and compliance with asset management policies",
+          "oldvalue": "Dedicated team responsible for comprehensive asset lifecycle management including hardware and software inventory tracking, depreciation calculations, procurement coordination, and disposal processes"
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user_group",
+          "newvalue": "asset.operations@company.com",
+          "oldvalue": "asset.management@company.com"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "2",
+          "oldvalue": "1"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:13",
+          "oldvalue": "2025-09-25 20:51:11"
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "7df4d1a6c321321024163942b401319a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "5137153cc611227c000bbd1bd8cd2005",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "7df4d1a6c321321024163942b401319a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "46d44a23a9fe19810012d100cca80666",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "7df4d1a6c321321024163942b401319a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "5137153cc611227c000bbd1bd8cd2007",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "7df4d1a6c321321024163942b401319a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "681ccaf9c0a8016400b98a06818d57c7",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-10T12:51:18.137293",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0014.json",
+    "k": 6,
+    "total_actions_predicted": 6,
+    "total_states_generated": 6
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "IT Operations Knowledge Base",
+        "description": "Primary repository for IT infrastructure documentation, standard operating procedures, and asset management guidelines.",
+        "owner": "System Administrator",
+        "publish_workflow": "Knowledge - Instant Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Standard Operating Procedures",
+        "description": "Guidelines for standard IT maintenance and operations tasks",
+        "knowledge_base": "IT Operations Knowledge Base",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Quarterly Server Maintenance Guide",
+        "text": "<p><strong>Purpose:</strong> To define steps for quarterly server maintenance.</p><p><strong>Steps:</strong><ol><li>Check disk usage</li><li>Review system logs</li><li>Verify backup integrity</li><li>Apply OS updates</li></ol>",
+        "short_description": "Standard operating procedure for performing quarterly maintenance on IT servers.",
+        "knowledge_base": "IT Operations Knowledge Base",
+        "category": "Standard Operating Procedures",
+        "keywords": "server, maintenance, quarterly, sop",
+        "article_type": "html"
+      }
+    },
+    {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "b08616a0c329721024163942b40131ec",
+        "workflow_state": "published"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "IT Server Operations",
+        "description": "Group responsible for server maintenance execution, log reviews, and infrastructure updates described in the Quarterly Server Maintenance Guide.",
+        "manager": "System Administrator",
+        "email": "it.server.ops@example.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "d79656a0c329721024163942b4013192",
+        "description": "Group responsible for server maintenance execution. Governance Document: Quarterly Server Maintenance Guide (ID: b08616a0c329721024163942b40131ec).",
+        "active": true
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "owner",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "retire_workflow",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "7c89d6c3c3102200af419f2974d3ae23",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "IT Operations Knowledge Base",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Primary repository for IT infrastructure documentation, standard operating procedures, and asset management guidelines.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "publish_workflow",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "bc575e83c3102200af419f2974d3aeda",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "kb_knowledge_base",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "parent_table",
+          "tablename": "kb_category",
+          "newvalue": "kb_knowledge_base",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "kb_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_category",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "kb_category",
+          "newvalue": "93427750c3d832107bd371edd401319f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "label",
+          "tablename": "kb_category",
+          "newvalue": "Standard Operating Procedures",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "kb_category",
+          "newvalue": "Standard Operating Procedures",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "parent_id",
+          "tablename": "kb_category",
+          "newvalue": "a9c8e76dc0a8016401c5a33be04be999",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_category",
+          "newvalue": "kb_category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:02"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:10",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Quarterly Server Maintenance Guide",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "meta",
+          "tablename": "kb_knowledge",
+          "newvalue": "server, maintenance, quarterly, sop",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Standard operating procedure for performing quarterly maintenance on IT servers.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<p><strong>Purpose:</strong> To define steps for quarterly server maintenance.</p><p><strong>Steps:</strong><ol><li>Check disk usage</li><li>Review system logs</li><li>Verify backup integrity</li><li>Apply OS updates</li></ol>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "a9c8e76dc0a8016401c5a33be04be999",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_category",
+          "tablename": "kb_knowledge",
+          "newvalue": "93427750c3d832107bd371edd401319f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "HTML",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "topic",
+          "tablename": "kb_knowledge",
+          "newvalue": "General",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "author",
+          "tablename": "kb_knowledge",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "kb_knowledge",
+          "newvalue": "KB0010001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_view_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "kb_knowledge",
+          "newvalue": "f453a890c3d832107bd371edd401323b",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:10"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:17",
+          "oldvalue": "2025-09-25 20:51:15"
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Published",
+          "oldvalue": "Draft"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:15",
+          "oldvalue": "2025-09-25 20:51:12"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:22",
+          "oldvalue": "2025-09-25 20:51:20"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "IT Server Operations",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Group responsible for server maintenance execution, log reviews, and infrastructure updates described in the Quarterly Server Maintenance Guide.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user_group",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user_group",
+          "newvalue": "it.server.ops@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user_group",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_user_group",
+          "newvalue": "e875b310c3d832107bd371edd401345d",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:20",
+          "oldvalue": "2025-09-25 20:51:17"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:25",
+          "oldvalue": "2025-09-25 20:51:22"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Group responsible for server maintenance execution. Governance Document: Quarterly Server Maintenance Guide (ID: b08616a0c329721024163942b40131ec).",
+          "oldvalue": "Group responsible for server maintenance execution, log reviews, and infrastructure updates described in the Quarterly Server Maintenance Guide."
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:27",
+          "oldvalue": "2025-09-25 20:51:25"
+        }
+      ]
+    }
+  ]
+}

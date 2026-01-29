@@ -1,0 +1,100 @@
+{
+  "trajectory_file": "composite4.json",
+  "task_name": "composite4",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 8.289850234985352,
+  "predictions": [
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "AUTO-GEN-9a07e1b5c350b2107bd371edd401312b",
+        "model": null,
+        "serial_number": null,
+        "assigned_to": null,
+        "location": null,
+        "cost": "1000",
+        "purchase_date": "2025-09-30",
+        "warranty_expiration": null,
+        "category": null,
+        "subcategory": null,
+        "manufacturer": null,
+        "model_category": null,
+        "install_status": "1",
+        "substatus": null,
+        "comments": "Automatically generated expense line for creation of asset"
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "9a07e1b5c350b2107bd371edd401312b",
+        "display_name": null,
+        "model": null,
+        "serial_number": null,
+        "assigned_to": "6816f79cc0a8016401c5a33be04be441",
+        "location": null,
+        "cost": null,
+        "purchase_date": null,
+        "warranty_expiration": null,
+        "category": null,
+        "subcategory": null,
+        "manufacturer": null,
+        "model_category": null,
+        "install_status": null,
+        "substatus": null,
+        "comments": null
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "May.June.092",
+        "first_name": "May",
+        "last_name": "June",
+        "email": "may.june@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "9a07e1b5c350b2107bd371edd401312b",
+        "display_name": null,
+        "model": null,
+        "serial_number": null,
+        "assigned_to": "be48edfdc350b2107bd371edd4013162",
+        "location": null,
+        "cost": null,
+        "purchase_date": null,
+        "warranty_expiration": null,
+        "category": null,
+        "subcategory": null,
+        "manufacturer": null,
+        "model_category": null,
+        "install_status": null,
+        "substatus": null,
+        "comments": null
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "9a07e1b5c350b2107bd371edd401312b",
+        "reason": "Asset and its associated expense line deleted"
+      }
+    }
+  ]
+}

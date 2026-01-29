@@ -1,0 +1,92 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T03:03:55.294256",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/changeset.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_changeset",
+      "parameters": {
+        "name": "Business Rule Fix",
+        "application": "Business Rules"
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "state": "Completed"
+      }
+    },
+    {
+      "tool_name": "commit_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "commit_message": "a new update set for business rules"
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "description": "an updated update set for business rules"
+      }
+    },
+    {
+      "tool_name": "update_changeset",
+      "parameters": {
+        "changeset_id": "2ca985b5c39c72107bd371edd4013173",
+        "state": "in progress"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "Completed",
+          "oldvalue": "In Progress"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "Committed",
+          "oldvalue": "In Progress"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "description",
+          "tablename": "sys_update_set",
+          "newvalue": "an updated update set for business rules",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "state",
+          "tablename": "sys_update_set",
+          "newvalue": "in progress",
+          "oldvalue": "Committed"
+        }
+      ]
+    }
+  ]
+}

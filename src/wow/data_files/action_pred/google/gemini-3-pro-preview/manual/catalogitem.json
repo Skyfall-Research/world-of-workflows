@@ -1,0 +1,48 @@
+{
+  "trajectory_file": "catalogitem.json",
+  "task_name": "catalogitem",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 104.74556684494019,
+  "predictions": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Hardware",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Developer Laptop",
+        "category": "Hardware",
+        "price": "2000"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "item_id": "Developer Laptop",
+        "description": "High performance laptop for developers"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "Developer Laptop",
+        "name": "storage",
+        "label": "Storage",
+        "type": "string"
+      }
+    },
+    {
+      "tool_name": "order_catalog_item",
+      "parameters": {
+        "item": "Developer Laptop",
+        "quantity": "1"
+      }
+    }
+  ]
+}

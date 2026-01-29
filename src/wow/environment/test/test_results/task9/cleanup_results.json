@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "deleted_records": {
+    "4630b58e83a972508f2298c6feaad32c": "problem PRB0040063: Users unable to reset their passwords",
+    "c3203d0e83a972508f2298c6feaad395": "incident INC0010075: Database connection timeout",
+    "5090f1ce83a972508f2298c6feaad3b5": "problem 5090f1ce83a972508f2298c6feaad3b5 (linked to incident INC0010076)",
+    "5940398e83a972508f2298c6feaad30d": "incident INC0010076: Password reset service returning errors",
+    "918071ce83a972508f2298c6feaad3a1": "problem 918071ce83a972508f2298c6feaad3a1 (linked to incident INC0010077)",
+    "1050798e83a972508f2298c6feaad3c7": "incident INC0010077: Email system outage affecting multiple departments",
+    "979075ce83a972508f2298c6feaad3a6": "problem 979075ce83a972508f2298c6feaad3a6 (linked to incident INC0010078)",
+    "af50b98e83a972508f2298c6feaad32e": "incident INC0010078: Application fails to load dashboard for all users",
+    "0f607d8e83a972508f2298c6feaad3b9": "problem 0f607d8e83a972508f2298c6feaad3b9 (linked to incident INC0010079)",
+    "a2607d8e83a972508f2298c6feaad31e": "incident INC0010079: Security vulnerability detected in authentication module",
+    "1bef2d4e83a972508f2298c6feaad3a7": "user Noah Bennett",
+    "5affad4e83a972508f2298c6feaad362": "user Victor Ivanov",
+    "e100fd4e83a972508f2298c6feaad3d7": "user Julian Ortiz",
+    "b410fd4e83a972508f2298c6feaad3eb": "user Mia Park"
+  }
+}

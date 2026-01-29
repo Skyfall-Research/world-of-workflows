@@ -1,0 +1,58 @@
+{
+    "permutation_variables": [
+        "user1", 
+        "user2", 
+        "location1", 
+        "location2", 
+        "incident_description", 
+        "asset_tag", 
+        "asset_comments"
+    ], 
+    "permutations": {
+        "1": {
+            "user1": "Darius Kashyap",
+            "user2": "Ethan Well",
+            "location1": "New York",
+            "location2": "Shanghai",
+            "incident_description": "Network connectivity problems in Shanghai office",
+            "asset_tag": "US_ASSET_6",
+            "asset_comments": "Software license for New York data center operations"
+        },
+        "2": {
+            "user1": "Marisa Donnelly",
+            "user2": "Rowan Delvecchio",
+            "location1": "San Diego",
+            "location2": "Tokyo",
+            "incident_description": "Email system outage affecting multiple departments",
+            "asset_tag": "EM_ASSET_1",
+            "asset_comments": "Application license for San Diego office operations"
+        },
+        "3": {
+            "user1": "Damon Whitford",
+            "user2": "Victor Patel",
+            "location1": "San Francisco",
+            "location2": "Rome",
+            "incident_description": "Server connection timeout",
+            "asset_tag": "IT_ASSET_1",
+            "asset_comments": "Database license for San Francisco office operations"
+        },
+        "4": {
+            "user1": "Nadia Ferrell",
+            "user2": "Rena Beaumont",
+            "location1": "Texas",
+            "location2": "Rome",
+            "incident_description": "Printer malfunction causing delayed document processing",
+            "asset_tag": "PR_ASSET_1",
+            "asset_comments": "Software subscription for Texas office operations"
+        },
+        "5": {
+            "user1": "Simone Halberg",
+            "user2": "Mira Tolland",
+            "location1": "Seattle",
+            "location2": "Paris",
+            "incident_description": "Wi-Fi outage disrupting office connectivity",
+            "asset_tag": "WL_ASSET_1",
+            "asset_comments": "Cloud service license for Seattle office operations"
+        }
+    }
+}

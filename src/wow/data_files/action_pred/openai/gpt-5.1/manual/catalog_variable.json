@@ -1,0 +1,75 @@
+{
+  "trajectory_file": "catalog_variable.json",
+  "task_name": "catalog_variable",
+  "total_steps": 5,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 5.156382083892822,
+  "predictions": [
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "0cf7477237153000158bbfc8bcbe5dec",
+        "name": "colour",
+        "type": "6",
+        "label": "Pixel Pink",
+        "mandatory": false,
+        "help_text": "More information",
+        "default_value": null,
+        "description": null,
+        "order": null,
+        "reference_table": null,
+        "reference_qualifier": null,
+        "max_length": null,
+        "min": 0,
+        "max": 5
+      }
+    },
+    {
+      "tool_name": "update_catalog_item_variable",
+      "parameters": {
+        "variable_id": "ff845835c35872107bd371edd401314f",
+        "label": "Pixel installed software",
+        "mandatory": null,
+        "help_text": null,
+        "default_value": null,
+        "description": null,
+        "order": null,
+        "reference_qualifier": null,
+        "max_length": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Iphone 17",
+        "category": null,
+        "active": true,
+        "order": 0,
+        "description": null,
+        "price": "0"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "1118583dc35872107bd371edd40131ac",
+        "name": "colour",
+        "type": "6",
+        "label": "colour of the item",
+        "mandatory": true,
+        "help_text": "More information",
+        "default_value": null,
+        "description": null,
+        "order": null,
+        "reference_table": null,
+        "reference_qualifier": null,
+        "max_length": null,
+        "min": 0,
+        "max": 5
+      }
+    }
+  ]
+}

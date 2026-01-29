@@ -1,0 +1,68 @@
+{
+  "trajectory_file": "0013.json",
+  "task_name": "0013",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 7.7133660316467285,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "alex.rivera",
+        "first_name": "Alex",
+        "last_name": "Rivera",
+        "email": "alex.rivera@example.com",
+        "title": "Software Developer",
+        "department": "Engineering",
+        "phone": "(555) 010-1234",
+        "mobile_phone": "(555) 010-9876",
+        "location": "108752c8c611227501d4ab0e392ba97f",
+        "active": true,
+        "roles": [
+          "282bf1fac6112285017366cb5f867469"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "6bc55660c329721024163942b40131e9",
+        "mobile_phone": "(555) 010-9999",
+        "title": "Senior Software Developer"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "MacBook Pro",
+        "category": "Hardware",
+        "active": true,
+        "order": 1,
+        "description": "Standard MacBook Pro bundle",
+        "price": "2500"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "item_id": "dc069e20c329721024163942b401314c",
+        "price": "2450"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "dc069e20c329721024163942b401314c",
+        "name": "extended_warranty",
+        "type": "boolean",
+        "label": "Add 3-year extended warranty",
+        "mandatory": false,
+        "help_text": "Optional extended hardware warranty",
+        "default_value": "false",
+        "description": "Extended warranty upsell option",
+        "order": 1
+      }
+    }
+  ]
+}

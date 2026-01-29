@@ -1,0 +1,607 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T05:46:50.508138",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/dep_graph/0009.json",
+    "k": 11,
+    "total_actions_predicted": 11,
+    "total_states_generated": 11
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "IT Service Management Knowledge Base",
+        "description": "Central repository for IT service management best practices, procedures, and troubleshooting guides",
+        "owner": "admin",
+        "managers": "IT Knowledge Managers",
+        "publish_workflow": "Knowledge - Instant Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Incident Management",
+        "description": "Knowledge articles related to incident management processes, troubleshooting procedures, and resolution guides",
+        "knowledge_base": "IT Service Management Knowledge Base",
+        "parent_category": null,
+        "parent_table": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "How to Troubleshoot Email Connectivity Issues",
+        "text": "<h2>Overview</h2><p>This article provides step-by-step instructions for troubleshooting common email connectivity issues in the organization.</p><h2>Common Symptoms</h2><ul><li>Unable to send or receive emails</li><li>Email client shows offline status</li><li>Authentication errors when connecting to mail server</li><li>Slow email synchronization</li></ul><h2>Resolution Steps</h2><ol><li><strong>Verify Network Connectivity:</strong> Ensure the device is connected to the network and has internet access.</li><li><strong>Check Email Client Settings:</strong> Verify that incoming and outgoing server settings are correct (IMAP/SMTP ports and addresses).</li><li><strong>Test Credentials:</strong> Confirm username and password are correct by logging into webmail.</li><li><strong>Disable Antivirus/Firewall Temporarily:</strong> Some security software may block email ports.</li><li><strong>Clear Email Cache:</strong> Delete temporary files and restart the email client.</li><li><strong>Update Email Client:</strong> Ensure the email application is up to date.</li></ol><h2>Escalation</h2><p>If the issue persists after following these steps, create an incident ticket and assign to the Email Support team.</p>",
+        "short_description": "Troubleshooting guide for resolving email connectivity problems including network checks, credential verification, and client configuration",
+        "knowledge_base": "IT Service Management Knowledge Base",
+        "category": "Incident Management",
+        "keywords": "email, connectivity, troubleshooting, IMAP, SMTP, network, authentication, mail server",
+        "article_type": "html"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "f90659e6c321321024163942b401314e",
+        "text": "<h2>Overview</h2><p>This article provides step-by-step instructions for troubleshooting common email connectivity issues in the organization.</p><h2>Common Symptoms</h2><ul><li>Unable to send or receive emails</li><li>Email client shows offline status</li><li>Authentication errors when connecting to mail server</li><li>Slow email synchronization</li><li>Connection timeout errors</li></ul><h2>Resolution Steps</h2><ol><li><strong>Verify Network Connectivity:</strong> Ensure the device is connected to the network and has internet access. Test connectivity by opening a web browser and accessing external websites.</li><li><strong>Check Email Client Settings:</strong> Verify that incoming and outgoing server settings are correct (IMAP/SMTP ports and addresses). Standard ports are: IMAP 993 (SSL), SMTP 587 (TLS).</li><li><strong>Test Credentials:</strong> Confirm username and password are correct by logging into webmail at https://mail.company.com.</li><li><strong>Disable Antivirus/Firewall Temporarily:</strong> Some security software may block email ports. Temporarily disable and test email connectivity.</li><li><strong>Clear Email Cache:</strong> Delete temporary files and restart the email client. For Outlook, clear the OST file cache.</li><li><strong>Update Email Client:</strong> Ensure the email application is up to date with the latest patches and updates.</li><li><strong>Check Server Status:</strong> Verify the email server is operational by checking the IT Status Dashboard.</li><li><strong>Review Email Quota:</strong> Confirm mailbox is not full by checking storage usage.</li></ol><h2>Additional Troubleshooting</h2><p>For mobile devices, try removing and re-adding the email account. Ensure device OS is updated to the latest version.</p><h2>Escalation</h2><p>If the issue persists after following these steps, create an incident ticket and assign to the Email Support team with priority P3. Include screenshots of any error messages received.</p>",
+        "keywords": "email, connectivity, troubleshooting, IMAP, SMTP, network, authentication, mail server, Outlook, mobile email, connection timeout"
+      }
+    },
+    {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "f90659e6c321321024163942b401314e",
+        "workflow_state": "published",
+        "workflow_version": null
+      }
+    },
+    {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "f90659e6c321321024163942b401314e",
+        "workflow_state": "published",
+        "workflow_version": null
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Email Support Request",
+        "category": "IT Support",
+        "active": true,
+        "order": 100,
+        "description": "Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, and connectivity issues.",
+        "price": "0"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "item_id": "54361de6c321321024163942b401318e",
+        "short_description": "Get help with email connectivity, configuration, and troubleshooting issues",
+        "description": "Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, connectivity issues, and mailbox configuration. Common issues include: unable to send/receive emails, authentication errors, connection timeouts, slow synchronization, and offline status. Reference our knowledge base article on email troubleshooting for self-service options.",
+        "active": true,
+        "order": 50
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "item_id": "54361de6c321321024163942b401318e",
+        "name": "Email Support Request",
+        "short_description": "Get help with email connectivity, configuration, and troubleshooting issues",
+        "description": "Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, connectivity issues, and mailbox configuration. Common issues include: unable to send/receive emails, authentication errors, connection timeouts, slow synchronization, and offline status. Before submitting a request, please review our knowledge base article 'How to Troubleshoot Email Connectivity Issues' (KB Article: f90659e6c321321024163942b401314e) for self-service troubleshooting steps that may resolve your issue immediately.",
+        "active": true,
+        "order": 50,
+        "price": "0"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "54361de6c321321024163942b401318e",
+        "name": "email_issue_type",
+        "type": "string",
+        "label": "Email Issue Type",
+        "mandatory": true,
+        "help_text": "Select the type of email issue you are experiencing",
+        "description": "The specific type of email problem the user is encountering",
+        "order": 100,
+        "default_value": "Cannot Send/Receive Emails"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item_variable",
+      "parameters": {
+        "variable_id": "ec56112ac321321024163942b401313b",
+        "label": "What type of email issue are you experiencing?",
+        "mandatory": true,
+        "help_text": "Select the category that best describes your email problem. If you're unsure, choose the option that most closely matches your symptoms.",
+        "default_value": "Cannot Send/Receive Emails",
+        "description": "Categorizes the specific type of email problem to help route the request to the appropriate support team and provide faster resolution",
+        "order": 100
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Central repository for IT service management best practices, procedures, and troubleshooting guides",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_managers",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "7945ea43c0a8016401c5a33be04be443",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "owner",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "publish_workflow",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "4a1c52b3c0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "retire_workflow",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "4a1c52b3c0a8016401c5a33be04be442",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "kb_knowledge_base",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "IT Service Management Knowledge Base",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "parent_table",
+          "tablename": "kb_category",
+          "newvalue": "kb_knowledge_base",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_category",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "kb_category",
+          "newvalue": "Incident Management",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "label",
+          "tablename": "kb_category",
+          "newvalue": "Incident Management",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_category",
+          "newvalue": "kb_category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "parent_id",
+          "tablename": "kb_category",
+          "newvalue": "4a1c52b3c0a8016401c5a33be04be445",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "HTML",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "author",
+          "tablename": "kb_knowledge",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Troubleshooting guide for resolving email connectivity problems including network checks, credential verification, and client configuration",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_category",
+          "tablename": "kb_knowledge",
+          "newvalue": "4a1c52b3c0a8016401c5a33be04be446",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "4a1c52b3c0a8016401c5a33be04be445",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "meta",
+          "tablename": "kb_knowledge",
+          "newvalue": "email, connectivity, troubleshooting, IMAP, SMTP, network, authentication, mail server",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "kb_knowledge",
+          "newvalue": "KB0010001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "How to Troubleshoot Email Connectivity Issues",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<h2>Overview</h2><p>This article provides step-by-step instructions for troubleshooting common email connectivity issues in the organization.</p><h2>Common Symptoms</h2><ul><li>Unable to send or receive emails</li><li>Email client shows offline status</li><li>Authentication errors when connecting to mail server</li><li>Slow email synchronization</li></ul><h2>Resolution Steps</h2><ol><li><strong>Verify Network Connectivity:</strong> Ensure the device is connected to the network and has internet access.</li><li><strong>Check Email Client Settings:</strong> Verify that incoming and outgoing server settings are correct (IMAP/SMTP ports and addresses).</li><li><strong>Test Credentials:</strong> Confirm username and password are correct by logging into webmail.</li><li><strong>Disable Antivirus/Firewall Temporarily:</strong> Some security software may block email ports.</li><li><strong>Clear Email Cache:</strong> Delete temporary files and restart the email client.</li><li><strong>Update Email Client:</strong> Ensure the email application is up to date.</li></ol><h2>Escalation</h2><p>If the issue persists after following these steps, create an incident ticket and assign to the Email Support team.</p>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "topic",
+          "tablename": "kb_knowledge",
+          "newvalue": "General",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<h2>Overview</h2><p>This article provides step-by-step instructions for troubleshooting common email connectivity issues in the organization.</p><h2>Common Symptoms</h2><ul><li>Unable to send or receive emails</li><li>Email client shows offline status</li><li>Authentication errors when connecting to mail server</li><li>Slow email synchronization</li><li>Connection timeout errors</li></ul><h2>Resolution Steps</h2><ol><li><strong>Verify Network Connectivity:</strong> Ensure the device is connected to the network and has internet access. Test connectivity by opening a web browser and accessing external websites.</li><li><strong>Check Email Client Settings:</strong> Verify that incoming and outgoing server settings are correct (IMAP/SMTP ports and addresses). Standard ports are: IMAP 993 (SSL), SMTP 587 (TLS).</li><li><strong>Test Credentials:</strong> Confirm username and password are correct by logging into webmail at https://mail.company.com.</li><li><strong>Disable Antivirus/Firewall Temporarily:</strong> Some security software may block email ports. Temporarily disable and test email connectivity.</li><li><strong>Clear Email Cache:</strong> Delete temporary files and restart the email client. For Outlook, clear the OST file cache.</li><li><strong>Update Email Client:</strong> Ensure the email application is up to date with the latest patches and updates.</li><li><strong>Check Server Status:</strong> Verify the email server is operational by checking the IT Status Dashboard.</li><li><strong>Review Email Quota:</strong> Confirm mailbox is not full by checking storage usage.</li></ol><h2>Additional Troubleshooting</h2><p>For mobile devices, try removing and re-adding the email account. Ensure device OS is updated to the latest version.</p><h2>Escalation</h2><p>If the issue persists after following these steps, create an incident ticket and assign to the Email Support team with priority P3. Include screenshots of any error messages received.</p>",
+          "oldvalue": "<h2>Overview</h2><p>This article provides step-by-step instructions for troubleshooting common email connectivity issues in the organization.</p><h2>Common Symptoms</h2><ul><li>Unable to send or receive emails</li><li>Email client shows offline status</li><li>Authentication errors when connecting to mail server</li><li>Slow email synchronization</li></ul><h2>Resolution Steps</h2><ol><li><strong>Verify Network Connectivity:</strong> Ensure the device is connected to the network and has internet access.</li><li><strong>Check Email Client Settings:</strong> Verify that incoming and outgoing server settings are correct (IMAP/SMTP ports and addresses).</li><li><strong>Test Credentials:</strong> Confirm username and password are correct by logging into webmail.</li><li><strong>Disable Antivirus/Firewall Temporarily:</strong> Some security software may block email ports.</li><li><strong>Clear Email Cache:</strong> Delete temporary files and restart the email client.</li><li><strong>Update Email Client:</strong> Ensure the email application is up to date.</li></ol><h2>Escalation</h2><p>If the issue persists after following these steps, create an incident ticket and assign to the Email Support team.</p>"
+        },
+        {
+          "fieldname": "meta",
+          "tablename": "kb_knowledge",
+          "newvalue": "email, connectivity, troubleshooting, IMAP, SMTP, network, authentication, mail server, Outlook, mobile email, connection timeout",
+          "oldvalue": "email, connectivity, troubleshooting, IMAP, SMTP, network, authentication, mail server"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Published",
+          "oldvalue": "Draft"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:15",
+          "oldvalue": "2025-09-25 20:51:12"
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Published",
+          "oldvalue": "Draft"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:18",
+          "oldvalue": "2025-09-25 20:51:15"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "Email Support Request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "sc_cat_item",
+          "newvalue": "4a1c52b3c0a8016401c5a33be04be447",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, and connectivity issues.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_cat_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_cat_item",
+          "newvalue": "sc_cat_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_cat_item",
+          "newvalue": "global",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:21",
+          "oldvalue": "2025-09-25 20:51:18"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Get help with email connectivity, configuration, and troubleshooting issues",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, connectivity issues, and mailbox configuration. Common issues include: unable to send/receive emails, authentication errors, connection timeouts, slow synchronization, and offline status. Reference our knowledge base article on email troubleshooting for self-service options.",
+          "oldvalue": "Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, and connectivity issues."
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "50",
+          "oldvalue": "100"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:24",
+          "oldvalue": "2025-09-25 20:51:21"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, connectivity issues, and mailbox configuration. Common issues include: unable to send/receive emails, authentication errors, connection timeouts, slow synchronization, and offline status. Before submitting a request, please review our knowledge base article 'How to Troubleshoot Email Connectivity Issues' (KB Article: f90659e6c321321024163942b401314e) for self-service troubleshooting steps that may resolve your issue immediately.",
+          "oldvalue": "Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, connectivity issues, and mailbox configuration. Common issues include: unable to send/receive emails, authentication errors, connection timeouts, slow synchronization, and offline status. Reference our knowledge base article on email troubleshooting for self-service options."
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:27",
+          "oldvalue": "2025-09-25 20:51:24"
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "item_option_new",
+          "newvalue": "54361de6c321321024163942b401318e",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "Email Issue Type",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "item_option_new",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "item_option_new",
+          "newvalue": "6",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "Select the type of email issue you are experiencing",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "item_option_new",
+          "newvalue": "The specific type of email problem the user is encountering",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mandatory",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "default_value",
+          "tablename": "item_option_new",
+          "newvalue": "Cannot Send/Receive Emails",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "item_option_new",
+          "newvalue": "item_option_new",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "item_option_new",
+          "newvalue": "email_issue_type",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "item_option_new",
+          "newvalue": "100",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:30",
+          "oldvalue": "2025-09-25 20:51:27"
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "What type of email issue are you experiencing?",
+          "oldvalue": "Email Issue Type"
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "Select the category that best describes your email problem. If you're unsure, choose the option that most closely matches your symptoms.",
+          "oldvalue": "Select the type of email issue you are experiencing"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "item_option_new",
+          "newvalue": "Categorizes the specific type of email problem to help route the request to the appropriate support team and provide faster resolution",
+          "oldvalue": "The specific type of email problem the user is encountering"
+        }
+      ]
+    }
+  ]
+}

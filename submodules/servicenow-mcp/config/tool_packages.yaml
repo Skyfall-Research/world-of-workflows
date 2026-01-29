@@ -1,0 +1,375 @@
+# ServiceNow MCP Tool Packages Configuration
+# Define sets of tools to be exposed by the MCP server based on roles/workflows.
+# The MCP server loads tools based on the MCP_TOOL_PACKAGE environment variable.
+# If MCP_TOOL_PACKAGE is not set, 'full' is loaded.
+# If MCP_TOOL_PACKAGE is set to 'none', no tools are loaded (except list_tool_packages).
+
+# --- Package Definitions ---
+
+none: []
+
+service_desk:
+  # Incident Management
+  - create_incident
+  - update_incident
+  - add_comment
+  - resolve_incident
+  - list_incidents
+  - get_incident_by_number
+  # Problem Management
+  - create_problem
+  # User Lookup
+  - get_user
+  - list_users
+  # Knowledge Lookup
+  - get_article
+  - list_articles
+
+catalog_builder:
+  # Core Catalog
+  - list_catalogs
+  - list_catalog_items
+  - get_catalog_item
+  - create_catalog_item
+  - update_catalog_item
+  # Categories
+  - list_catalog_categories
+  - create_catalog_category
+  - update_catalog_category
+  - move_catalog_items
+  # Variables
+  - create_catalog_item_variable
+  - list_catalog_item_variables
+  - update_catalog_item_variable
+  - delete_catalog_item_variable
+  - create_catalog_variable_choice
+  # Basic Scripting (UI Policy & User Criteria)
+  - create_ui_policy
+  - create_ui_policy_action
+  - create_user_criteria
+  - create_user_criteria_condition
+  # Optimization
+  - get_optimization_recommendations
+
+change_coordinator:
+  # Change Lifecycle
+  - create_change_request
+  - update_change_request
+  - list_change_requests
+  - get_change_request_details
+  # Tasks & Approval
+  - add_change_task
+  - submit_change_for_approval
+  - approve_change
+  - reject_change
+
+knowledge_author:
+  # KB Management
+  - create_knowledge_base
+  - list_knowledge_bases
+  # KB Categories
+  - create_category  # KB specific category tool
+  - list_categories  # KB specific category tool
+  # Article Lifecycle
+  - create_article
+  - update_article
+  - publish_article
+  - list_articles
+  - get_article
+
+platform_developer:
+  # Script Includes
+  - list_script_includes
+  - get_script_include
+  - create_script_include
+  - update_script_include
+  - delete_script_include
+  - execute_script_include
+  # Workflows
+  - list_workflows
+  - get_workflow_details
+  - create_workflow
+  - update_workflow
+  - activate_workflow
+  - deactivate_workflow
+  - list_workflow_versions
+  # Workflow Activities
+  - add_workflow_activity
+  - update_workflow_activity
+  - delete_workflow_activity
+  - delete_workflow
+  - reorder_workflow_activities
+  - get_workflow_activities
+  # General UI Policies
+  - create_ui_policy
+  - create_ui_policy_action
+  # Changesets
+  - list_changesets
+  - get_changeset_details
+  - create_changeset
+  - update_changeset
+  - commit_changeset
+  - publish_changeset
+  - add_file_to_changeset
+
+agile_management:
+  # Story Management
+  - create_story
+  - update_story
+  - list_stories
+  - list_story_dependencies
+  - create_story_dependency
+  - delete_story_dependency
+  # Epic Management
+  - create_epic
+  - update_epic
+  - list_epics
+  # Scrum Task Management
+  - create_scrum_task
+  - update_scrum_task
+  - list_scrum_tasks
+  # Project Management
+  - create_project
+  - update_project
+  - list_projects
+  # Asset Management
+  - create_asset
+  - create_currency_instance
+  - update_asset
+  - get_assets
+  - list_assets
+  - delete_asset
+  - transfer_asset
+  - search_assets_by_name
+  - list_hardware_assets
+
+system_administrator:
+  # User Management
+  - create_user
+  - update_user
+  - get_user
+  - list_users
+  # Group Management
+  - create_group
+  - update_group
+  - list_groups
+  - list_group_members
+  - add_group_members
+  - remove_group_members
+  # Asset Management
+  - create_asset
+  - update_asset
+  - get_assets
+  - list_assets
+  - delete_asset
+  - transfer_asset
+  - search_assets_by_name
+  - list_hardware_assets
+  # System Logs
+  - list_syslog_entries
+  - get_syslog_entry
+
+schema_manager:
+  # Schema Management
+  - get_table_schema
+
+
+get_request_tools:
+  - get_article
+  - get_assets
+  - get_canvas
+  - get_catalog_item
+  - get_change_request_details
+  - get_changeset_details
+  - get_dashboard_tab
+  - get_optimization_recommendations
+  - get_portal_widgets
+  - get_report
+  - get_report_ids_from_portal_widgets
+  - get_script_include
+  - get_table_schema
+  - get_user
+  - get_workflow_activities
+  - get_workflow_details
+  - list_articles
+  - list_catalog_categories
+  - list_catalog_item_variables
+  - list_catalog_items
+  - list_categories
+  - list_change_requests
+  - list_changesets
+  - list_expense_lines
+  - list_group_members
+  - list_groups
+  - list_hardware_assets
+  - list_incidents
+  - list_item_requests
+  - list_knowledge_bases
+  - list_script_includes
+  - list_tool_packages
+  - list_users
+  - list_workflow_versions
+  - list_workflows
+  - search_any_table
+
+full:
+  # Incident Management
+  - create_incident
+  - get_priority_lookup_rules
+  - update_incident
+  - add_comment
+  - resolve_incident
+  - list_incidents
+  - get_incident_by_number
+  # Problem Management
+  - create_problem
+  - update_problem
+  # Catalog (Core)
+  - list_catalogs
+  - list_catalog_items
+  - create_catalog_item
+  - get_catalog_item
+  - create_catalog_item
+  - update_catalog_item
+  - order_catalog_item
+  # Catalog (Categories)
+  - list_catalog_categories
+  - create_catalog_category
+  - delete_catalog_category
+  - update_catalog_category
+  - move_catalog_items
+  # Catalog (Optimization)
+  - get_optimization_recommendations
+  # Catalog (Variables)
+  - create_catalog_item_variable
+  - list_catalog_item_variables
+  - update_catalog_item_variable
+  - delete_catalog_item_variable
+  - create_catalog_variable_choice
+  # Change Management
+  - create_change_request
+  - update_sc_request_priority
+  - update_change_request
+  - list_change_requests
+  - get_change_request_details
+  - add_change_task
+  - submit_change_for_approval
+  - approve_change
+  - reject_change
+  # Workflow
+  - list_workflows
+  - get_workflow_details
+  - list_workflow_versions
+  - get_workflow_activities
+  - create_workflow
+  - update_workflow
+  - activate_workflow
+  - deactivate_workflow
+  - add_workflow_activity
+  - update_workflow_activity
+  - delete_workflow_activity
+  - delete_workflow
+  - reorder_workflow_activities
+  # Changeset
+  - list_changesets
+  - get_changeset_details
+  - create_changeset
+  - update_changeset
+  - commit_changeset
+  - publish_changeset
+  - add_file_to_changeset
+  # Script Include
+  - list_script_includes
+  - get_script_include
+  - create_script_include
+  - update_script_include
+  - delete_script_include
+  - execute_script_include
+  # Knowledge Base
+  - create_knowledge_base
+  - list_knowledge_bases
+  - create_category # KB specific
+  - list_categories # KB specific
+  - create_article
+  - update_article
+  - publish_article
+  - list_articles
+  - get_article
+  # User Management
+  - create_user
+  - update_user
+  - list_user_roles
+  - remove_user_roles
+  - get_user
+  - list_users
+  - create_group
+  - update_group
+  - list_group_members
+  - add_group_members
+  - remove_group_members
+  - list_groups
+  - list_groups_clearance
+  - list_users_clearance
+  - update_group_clearance
+  - update_user_clearance
+  # Syslog
+  - list_syslog_entries
+  - get_syslog_entry
+  # Catalog Criteria
+  - create_user_criteria
+  - create_user_criteria_condition
+  # UI Policy
+  - create_ui_policy
+  - create_ui_policy_action
+  # # Story Management
+  # - create_story
+  # - update_story
+  # - list_stories
+  # - list_story_dependencies
+  # - create_story_dependency
+  # - delete_story_dependency
+  # # Epic Management
+  # - create_epic
+  # - update_epic
+  # - list_epics
+  # # Scrum Task Management
+  # - create_scrum_task
+  # - update_scrum_task
+  # - list_scrum_tasks
+  # # Project Management
+  # - create_project
+  # - update_project
+  # - list_projects
+  # Asset Management
+  - create_asset
+  - create_currency_instance
+  - update_asset
+  - get_assets
+  - list_assets
+  - delete_asset
+  - transfer_asset
+  - search_assets_by_name
+  - list_hardware_assets
+  - create_hardware_asset
+  - update_hardware_asset
+  # Request Management 
+  - create_item_request
+  - list_item_requests
+  # Expense Management
+  - list_expense_lines
+  - delete_expense_line
+  # Report Management
+  - get_report
+  - get_report_ids_from_portal_widgets
+  - get_canvas
+  - get_portal_widgets
+  - get_dashboard_tab
+  - search_any_table
+  # Schema Management
+  - get_table_schema
+  # Approval Management
+  - approve_change_request
+  - reject_change_request
+  - get_approval_record
+  - reopen_change_request
+  - create_approval_record

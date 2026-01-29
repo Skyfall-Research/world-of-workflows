@@ -1,0 +1,393 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T11:05:34.716328",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/knowledgebasearticle.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Test Knowledge Base 20251007_135704",
+        "description": "Test knowledge base created at 20251007_135704",
+        "owner": null,
+        "managers": null,
+        "publish_workflow": "Knowledge - Instant Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Test Category 20251007_135704",
+        "description": "Test category for Test Knowledge Base 20251007_135704",
+        "knowledge_base": "078c7884c3a83e1024163942b401314e",
+        "parent_category": null,
+        "parent_table": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Test Article 20251007_135704",
+        "text": "<p>This is a test article created at 20251007_135704. It contains sample content for testing purposes.</p>",
+        "short_description": "Test article for Test Knowledge Base 20251007_135704",
+        "knowledge_base": "078c7884c3a83e1024163942b401314e",
+        "category": "f99c7884c3a83e1024163942b401317b",
+        "keywords": null,
+        "article_type": "html"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "5cacf884c3a83e1024163942b401314b",
+        "title": null,
+        "text": "<p>This is a test article created at 20251007_135704. It contains sample content for testing purposes.</p><p><strong>Comment:</strong> This article has been updated with additional information.</p>",
+        "short_description": null,
+        "category": null,
+        "keywords": null
+      }
+    },
+    {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "5cacf884c3a83e1024163942b401314b",
+        "workflow_state": "published",
+        "workflow_version": null
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:57:06",
+          "oldvalue": "2025-10-07 13:57:04"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Test Knowledge Base 20251007_135704",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "retire_workflow",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Knowledge - Instant Retire",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "publish_workflow",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Knowledge - Instant Publish",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "a1b2c3d4e5f60718293a4b5c6d7e8f90",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "kb_knowledge_base",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Test knowledge base created at 20251007_135704",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:57:04",
+          "oldvalue": "2025-10-07 13:57:00"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:57:10",
+          "oldvalue": "2025-10-07 13:57:08"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "kb_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "parent_table",
+          "tablename": "kb_category",
+          "newvalue": "kb_knowledge_base",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "kb_category",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "parent_id",
+          "tablename": "kb_category",
+          "newvalue": "078c7884c3a83e1024163942b401314e",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "kb_category",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "label",
+          "tablename": "kb_category",
+          "newvalue": "Test Category 20251007_135704",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "kb_category",
+          "newvalue": "Test Category 20251007_135704",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "kb_category",
+          "newvalue": "b2c3d4e5f60718293a4b5c6d7e8f91",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_category",
+          "newvalue": "kb_category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "full_category",
+          "tablename": "kb_category",
+          "newvalue": "Test Category 20251007_135704",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:57:08",
+          "oldvalue": "2025-10-07 13:57:06"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:57:16",
+          "oldvalue": "2025-10-07 13:57:14"
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<p>This is a test article created at 20251007_135704. It contains sample content for testing purposes.</p>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "kb_knowledge",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_category",
+          "tablename": "kb_knowledge",
+          "newvalue": "f99c7884c3a83e1024163942b401317b",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "kb_knowledge",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Test Article 20251007_135704",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Test article for Test Knowledge Base 20251007_135704",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "078c7884c3a83e1024163942b401314e",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "kb_knowledge",
+          "newvalue": "c3d4e5f60718293a4b5c6d7e8f90a1b2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "kb_knowledge",
+          "newvalue": "kb_knowledge",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Draft",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "HTML",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "kb_knowledge",
+          "newvalue": "KB0010001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:57:14",
+          "oldvalue": "2025-10-07 13:57:10"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:57:20",
+          "oldvalue": "2025-10-07 13:57:16"
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<p>This is a test article created at 20251007_135704. It contains sample content for testing purposes.</p><p><strong>Comment:</strong> This article has been updated with additional information.</p>",
+          "oldvalue": "<p>This is a test article created at 20251007_135704. It contains sample content for testing purposes.</p>"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:57:22",
+          "oldvalue": "2025-10-07 13:57:20"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:57:28",
+          "oldvalue": "2025-10-07 13:57:26"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "2",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "Published",
+          "oldvalue": "Draft"
+        },
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:57:26",
+          "oldvalue": "2025-10-07 13:57:22"
+        }
+      ]
+    }
+  ]
+}

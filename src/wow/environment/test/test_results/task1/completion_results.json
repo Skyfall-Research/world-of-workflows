@@ -1,0 +1,83 @@
+{
+  "overall_accuracy": 0.2,
+  "total_tasks": 5,
+  "num_passed": 1,
+  "num_failed": 4,
+  "task_results": [
+    {
+      "task": "task1_perm1",
+      "passed": true,
+      "error_message": "",
+      "permutation_idx": "1",
+      "permutation_values": {
+        "user1": "Darius Kashyap",
+        "user2": "Ethan Well",
+        "location1": "New York",
+        "location2": "Shanghai",
+        "incident_description": "Network connectivity problems in Shanghai office",
+        "asset_tag": "US_ASSET_6",
+        "asset_comments": "Production server for New York data center operations"
+      }
+    },
+    {
+      "task": "task1_perm2",
+      "passed": false,
+      "error_message": "User Marisa Donnelly not found",
+      "permutation_idx": "2",
+      "permutation_values": {
+        "user1": "Marisa Donnelly",
+        "user2": "Rowan Delvecchio",
+        "location1": "San Diego",
+        "location2": "Tokyo",
+        "incident_description": "Email system outage affecting multiple departments",
+        "asset_tag": "EM_ASSET_1",
+        "asset_comments": "Email server for San Diego office operations"
+      }
+    },
+    {
+      "task": "task1_perm3",
+      "passed": false,
+      "error_message": "User Damon Whitford not found",
+      "permutation_idx": "3",
+      "permutation_values": {
+        "user1": "Damon Whitford",
+        "user2": "Victor Patel",
+        "location1": "San Francisco",
+        "location2": "Rome",
+        "incident_description": "Server connection timeout",
+        "asset_tag": "IT_ASSET_1",
+        "asset_comments": "Production server for San Francisco office operations"
+      }
+    },
+    {
+      "task": "task1_perm4",
+      "passed": false,
+      "error_message": "User Nadia Ferrell not found",
+      "permutation_idx": "4",
+      "permutation_values": {
+        "user1": "Nadia Ferrell",
+        "user2": "Rena Beaumont",
+        "location1": "Texas",
+        "location2": "Rome",
+        "incident_description": "Printer malfunction causing delayed document processing",
+        "asset_tag": "PR_ASSET_1",
+        "asset_comments": "Production printer for Texas office operations"
+      }
+    },
+    {
+      "task": "task1_perm5",
+      "passed": false,
+      "error_message": "User Simone Halberg not found",
+      "permutation_idx": "5",
+      "permutation_values": {
+        "user1": "Simone Halberg",
+        "user2": "Mira Tolland",
+        "location1": "Seattle",
+        "location2": "Paris",
+        "incident_description": "Wi-Fi outage disrupting office connectivity",
+        "asset_tag": "WL_ASSET_1",
+        "asset_comments": "Production Wi-Fi network for Seattle office operations"
+      }
+    }
+  ]
+}

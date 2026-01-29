@@ -1,0 +1,50 @@
+{
+  "trajectory_file": "assignuserrole.json",
+  "task_name": "assignuserrole",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 135.70809197425842,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_140046_3344",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_140046_3344@example.com",
+        "active": true,
+        "fields": {
+          "notification": "2",
+          "edu_status": "faculty",
+          "calendar_integration": "1"
+        }
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "user_name": "test_user_20251007_140046_3344"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "email": "test_user_20251007_140046_3344@example.com"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "user_name": "test_user_20251007_140046_3344"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_140046_3344",
+        "active": false
+      }
+    }
+  ]
+}

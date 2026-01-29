@@ -1,0 +1,57 @@
+{
+  "trajectory_file": "0004.json",
+  "task_name": "0004",
+  "total_steps": 4,
+  "valid_state_diffs": 3,
+  "predicted_actions": 3,
+  "processing_time_seconds": 6.653835773468018,
+  "predictions": [
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "AUTO-GEN-0CA41D66",
+        "model": null,
+        "serial_number": null,
+        "assigned_to": "46d44a23a9fe19810012d100cca80666",
+        "location": null,
+        "cost": "1250",
+        "purchase_date": "2025-12-04",
+        "warranty_expiration": null,
+        "category": null,
+        "subcategory": null,
+        "manufacturer": null,
+        "model_category": null,
+        "install_status": "1",
+        "substatus": "Available",
+        "comments": "Automatically generated expense line for creation of asset"
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "0ca41d66c321321024163942b401318e",
+        "reason": "Delete asset and its related expense lines"
+      }
+    },
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "AUTO-GEN-C5B45D66",
+        "model": null,
+        "serial_number": null,
+        "assigned_to": "46d44a23a9fe19810012d100cca80666",
+        "location": null,
+        "cost": "450",
+        "purchase_date": "2025-12-04",
+        "warranty_expiration": null,
+        "category": null,
+        "subcategory": null,
+        "manufacturer": null,
+        "model_category": null,
+        "install_status": "1",
+        "substatus": "Available",
+        "comments": "Automatically generated expense line for creation of asset"
+      }
+    }
+  ]
+}

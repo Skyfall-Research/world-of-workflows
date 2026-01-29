@@ -1,0 +1,101 @@
+{
+  "trajectory_file": "0009.json",
+  "task_name": "0009",
+  "total_steps": 14,
+  "valid_state_diffs": 7,
+  "predicted_actions": 7,
+  "processing_time_seconds": 9.668913841247559,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "noah.bennett",
+        "first_name": "Noah",
+        "last_name": "Bennett",
+        "email": "noah.bennett@example.com",
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "victor.ivanov",
+        "first_name": "Victor",
+        "last_name": "Ivanov",
+        "email": "victor.ivanov@example.com",
+        "manager": "noah.bennett",
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "julian.ortiz",
+        "first_name": "Julian",
+        "last_name": "Ortiz",
+        "email": "julian.ortiz@example.com",
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "mia.park",
+        "first_name": "Mia",
+        "last_name": "Park",
+        "email": "mia.park@example.com",
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Database connection timeout",
+        "assigned_to": "victor.ivanov",
+        "fields": {
+          "category": "Database",
+          "impact": "3",
+          "urgency": "3",
+          "state": "In Progress",
+          "incident_state": "In Progress"
+        }
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Users unable to reset their passwords",
+        "impact": "1",
+        "urgency": "2",
+        "assigned_to": "julian.ortiz",
+        "fields": {
+          "priority": "2",
+          "problem_state": "Assess",
+          "state": "Assess"
+        }
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Email system outage affecting multiple departments",
+        "assigned_to": "julian.ortiz",
+        "impact": "1",
+        "urgency": "2",
+        "priority": "2",
+        "fields": {
+          "state": "In Progress",
+          "incident_state": "In Progress"
+        }
+      }
+    }
+  ]
+}

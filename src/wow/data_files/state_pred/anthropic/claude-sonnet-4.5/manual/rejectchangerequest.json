@@ -1,0 +1,267 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:40:09.173914",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/manual/rejectchangerequest.json",
+    "k": 3,
+    "total_actions_predicted": 3,
+    "total_states_generated": 3
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_change_request",
+      "parameters": {
+        "short_description": "Test Change Request 20251007_140013",
+        "description": "This is a test change request created at 20251007_140013 for testing purposes.",
+        "type": "normal",
+        "risk": "Low",
+        "impact": "Low",
+        "category": "General",
+        "requested_by": null,
+        "assignment_group": null,
+        "start_date": null,
+        "end_date": null,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "submit_change_for_approval",
+      "parameters": {
+        "change_id": "d94d38c4c3a83e1024163942b401312c",
+        "approval_comments": "Change request submitted for approval at 20251007_140013"
+      }
+    },
+    {
+      "tool_name": "reject_change",
+      "parameters": {
+        "change_id": "d94d38c4c3a83e1024163942b401312c",
+        "approver_id": null,
+        "rejection_reason": "Change request rejected at 20251007_140013 for testing purposes - insufficient documentation"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:00:13",
+          "oldvalue": "2025-10-07 14:00:11"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "change_request",
+          "newvalue": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "change_request",
+          "newvalue": "CHG0030001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "change_request",
+          "newvalue": "Test Change Request 20251007_140013",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "change_request",
+          "newvalue": "This is a test change request created at 20251007_140013 for testing purposes.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "risk",
+          "tablename": "change_request",
+          "newvalue": "Moderate",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "change_request",
+          "newvalue": "Other",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phase",
+          "tablename": "change_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phase_state",
+          "tablename": "change_request",
+          "newvalue": "Open",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "change_request",
+          "newvalue": "-5",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "change_request",
+          "newvalue": "4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "change_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cab_required",
+          "tablename": "change_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "on_hold",
+          "tablename": "change_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "conflict_status",
+          "tablename": "change_request",
+          "newvalue": "Not Run",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "scope",
+          "tablename": "change_request",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "tablename": "change_request",
+          "newvalue": "cancel",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "tablename": "change_request",
+          "newvalue": "proceed",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "change_request",
+          "newvalue": "2025-10-07 14:00:13",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reassignment_count",
+          "tablename": "change_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "tablename": "change_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "tablename": "change_request",
+          "newvalue": "CHG0030001",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:00:15",
+          "oldvalue": "2025-10-07 14:00:13"
+        },
+        {
+          "fieldname": "phase_state",
+          "tablename": "change_request",
+          "newvalue": "Approved",
+          "oldvalue": "Open"
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "requested",
+          "oldvalue": "not requested"
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "change_request",
+          "newvalue": "Change request submitted for approval at 20251007_140013",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "change_request",
+          "newvalue": "-4",
+          "oldvalue": "-5"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 14:00:17",
+          "oldvalue": "2025-10-07 14:00:15"
+        },
+        {
+          "fieldname": "phase_state",
+          "tablename": "change_request",
+          "newvalue": "Rejected",
+          "oldvalue": "Approved"
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "rejected",
+          "oldvalue": "requested"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "change_request",
+          "newvalue": "4",
+          "oldvalue": "-4"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "change_request",
+          "newvalue": "0",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "change_request",
+          "newvalue": "Change request rejected at 20251007_140013 for testing purposes - insufficient documentation",
+          "oldvalue": "Change request submitted for approval at 20251007_140013"
+        },
+        {
+          "fieldname": "close_code",
+          "tablename": "change_request",
+          "newvalue": "rejected",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

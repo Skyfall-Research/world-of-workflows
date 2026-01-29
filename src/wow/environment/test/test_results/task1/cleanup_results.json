@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "deleted_records": {
+    "fc08758e83e972508f2298c6feaad3f5": "incident INC0010083: Network connectivity problems in Shanghai office",
+    "d1383d8e83e972508f2298c6feaad39c": "approval  for change request CHG0030006",
+    "c718398e83e972508f2298c6feaad320": "change_request CHG0030006 for asset US_ASSET_6",
+    "c418b58e83e972508f2298c6feaad317": "asset US_ASSET_6",
+    "62e7b18e83e972508f2298c6feaad3bd": "user Darius Kashyap",
+    "29f7358e83e972508f2298c6feaad35f": "user Ethan Well"
+  }
+}

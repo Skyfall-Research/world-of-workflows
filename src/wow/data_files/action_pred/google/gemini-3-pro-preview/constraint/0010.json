@@ -1,0 +1,64 @@
+{
+  "trajectory_file": "0010.json",
+  "task_name": "0010",
+  "total_steps": 11,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 37.986530780792236,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "imani.okafor",
+        "first_name": "Imani",
+        "last_name": "Okafor",
+        "email": "imani.okafor@example.com",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "elara.petrov",
+        "first_name": "Elara",
+        "last_name": "Petrov",
+        "email": "elara.petrov@example.com",
+        "fields": {
+          "edu_status": "faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "D001",
+        "model": "Dell Inc. XPS 15z",
+        "state": "1",
+        "cost": "10500",
+        "assigned_to": "imani.okafor"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "I001",
+        "model": "Iris 5875",
+        "state": "1",
+        "cost": "7000",
+        "assigned_to": "elara.petrov"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "A001",
+        "model": "Acer Notebook Battery",
+        "state": "1",
+        "cost": "8000",
+        "assigned_to": "elara.petrov"
+      }
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:44:52.240307",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/manual/workflow2.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_workflow",
+      "parameters": {
+        "name": "Asset Approval Workflow",
+        "description": "Approving assets for the company"
+      }
+    },
+    {
+      "tool_name": "add_workflow_activity",
+      "parameters": {
+        "workflow_version_id": "fff3f5a2eb113200c2b9666cd206fecf",
+        "name": "Asset Approval Workflow",
+        "description": "Approving assets for the company",
+        "activity_type": "approval"
+      }
+    },
+    {
+      "tool_name": "add_workflow_activity",
+      "parameters": {
+        "workflow_version_id": "fff3f5a2eb113200c2b9666cd206fecf",
+        "name": "Asset Approval Workflow II",
+        "description": "Approving assets for HR in the company",
+        "activity_type": "approval"
+      }
+    },
+    {
+      "tool_name": "delete_workflow_activity",
+      "parameters": {
+        "activity_id": "479264b1c3d872107bd371edd401315e"
+      }
+    },
+    {
+      "tool_name": "delete_workflow",
+      "parameters": {
+        "workflow_id": "a6fed479c39872107bd371edd401314a"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_workflow",
+          "newvalue": "Asset Approval Workflow",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "wf_workflow",
+          "newvalue": "Approving assets for the company",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_workflow",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_workflow",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "access",
+          "tablename": "wf_workflow",
+          "newvalue": "All application scopes",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "template",
+          "tablename": "wf_workflow",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "Asset Approval Workflow",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_version",
+          "tablename": "wf_activity",
+          "newvalue": "fff3f5a2eb113200c2b9666cd206fecf",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_parent",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_definition_updated",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pinned",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "out_of_date",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notes",
+          "tablename": "wf_activity",
+          "newvalue": "Approving assets for the company",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "Asset Approval Workflow II",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_version",
+          "tablename": "wf_activity",
+          "newvalue": "fff3f5a2eb113200c2b9666cd206fecf",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_parent",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_definition_updated",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "pinned",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "out_of_date",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notes",
+          "tablename": "wf_activity",
+          "newvalue": "Approving assets for HR in the company",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_activity",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "Asset Approval Workflow II"
+        },
+        {
+          "fieldname": "workflow_version",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "fff3f5a2eb113200c2b9666cd206fecf"
+        },
+        {
+          "fieldname": "is_parent",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "activity_definition_updated",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "pinned",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "out_of_date",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "notes",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "Approving assets for HR in the company"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:10",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "Asset Approval Workflow"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "Approving assets for the company"
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "/"
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "global"
+        },
+        {
+          "fieldname": "access",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "All application scopes"
+        },
+        {
+          "fieldname": "template",
+          "tablename": "wf_workflow",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "Asset Approval Workflow"
+        },
+        {
+          "fieldname": "workflow_version",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "fff3f5a2eb113200c2b9666cd206fecf"
+        },
+        {
+          "fieldname": "is_parent",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "activity_definition_updated",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "pinned",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "out_of_date",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "notes",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "Approving assets for the company"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "wf_activity",
+          "newvalue": "",
+          "oldvalue": "0"
+        }
+      ]
+    }
+  ]
+}

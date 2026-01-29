@@ -1,0 +1,1085 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T05:25:56.279557",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/constraint/0010.json",
+    "k": 11,
+    "total_actions_predicted": 11,
+    "total_states_generated": 11
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "imani.okafor",
+        "first_name": "Imani",
+        "last_name": "Okafor",
+        "email": "imani.okafor@example.com"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "elara.petrov",
+        "first_name": "Elara",
+        "last_name": "Petrov",
+        "email": "elara.petrov@example.com"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "D001",
+        "cost": "10500",
+        "assigned_to": "9d164f6053f4f210f8bb51a0a0490ec4",
+        "model": "Dell Inc. XPS 15z"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "I001",
+        "cost": "7000",
+        "assigned_to": "98264f6053f4f210f8bb51a0a0490ecd",
+        "model": "Iris 5875"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "A001",
+        "cost": "8000",
+        "assigned_to": "98264f6053f4f210f8bb51a0a0490ecd",
+        "model": "Acer Notebook Battery"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "A002",
+        "cost": "9000",
+        "assigned_to": "9d164f6053f4f210f8bb51a0a0490ec4",
+        "model": "Acer Notebook Battery"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "D002",
+        "cost": "5000",
+        "assigned_to": "9d164f6053f4f210f8bb51a0a0490ec4",
+        "model": "Dell Inc. XPS 15z"
+      }
+    },
+    {
+      "tool_name": "transfer_asset",
+      "parameters": {
+        "asset_id": "b756c3a053f4f210f8bb51a0a0490e86",
+        "new_assigned_to": "98264f6053f4f210f8bb51a0a0490ecd"
+      }
+    },
+    {
+      "tool_name": "transfer_asset",
+      "parameters": {
+        "asset_id": "214603a053f4f210f8bb51a0a0490ece",
+        "new_assigned_to": "9d164f6053f4f210f8bb51a0a0490ec4"
+      }
+    },
+    {
+      "tool_name": "transfer_asset",
+      "parameters": {
+        "asset_id": "fc5683a053f4f210f8bb51a0a0490e81",
+        "new_assigned_to": "98264f6053f4f210f8bb51a0a0490ecd"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "98264f6053f4f210f8bb51a0a0490ecd",
+        "active": false
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Imani",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "tablename": "sys_user",
+          "newvalue": "Outlook",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Okafor",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "imani.okafor",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "Imani Okafor",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "tablename": "sys_user",
+          "newvalue": "Faculty",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "imani.okafor@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Elara",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_integration",
+          "tablename": "sys_user",
+          "newvalue": "Outlook",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Petrov",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "elara.petrov",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "Elara Petrov",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "tablename": "sys_user",
+          "newvalue": "Faculty",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "elara.petrov@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_hardware",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "D001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "alm_hardware",
+          "newvalue": "46c1e13c8f3031107f46e52c40c82285",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_hardware",
+          "newvalue": "10500",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "alm_hardware",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "9d164f6053f4f210f8bb51a0a0490ec4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "04b7e94b4f34030098af0ab18110c73b",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "alm_hardware",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "tablename": "fx_currency_instance",
+          "newvalue": "10500",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "currency",
+          "tablename": "fx_currency_instance",
+          "newvalue": "USD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "fx_currency_instance",
+          "newvalue": "46c1e13c8f3031107f46e52c40c82285",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "fx_currency_instance",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "tablename": "fx_currency_instance",
+          "newvalue": "10500",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "fx_currency_instance",
+          "newvalue": "cost",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_currency",
+          "tablename": "fx_currency_instance",
+          "newvalue": "USD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "fx_currency_instance",
+          "newvalue": "92d1e13c8f3031107f46e52c40c8229a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "alm_hardware",
+          "newvalue": "admin",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_hardware",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "I001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "alm_hardware",
+          "newvalue": "57d2f13c8f3031107f46e52c40c83396",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_hardware",
+          "newvalue": "7000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "alm_hardware",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "98264f6053f4f210f8bb51a0a0490ecd",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "a2c8e94b4f34030098af0ab18110c85d",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "alm_hardware",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "alm_hardware",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "tablename": "fx_currency_instance",
+          "newvalue": "7000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "currency",
+          "tablename": "fx_currency_instance",
+          "newvalue": "USD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "fx_currency_instance",
+          "newvalue": "57d2f13c8f3031107f46e52c40c83396",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "fx_currency_instance",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "tablename": "fx_currency_instance",
+          "newvalue": "7000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "fx_currency_instance",
+          "newvalue": "cost",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_currency",
+          "tablename": "fx_currency_instance",
+          "newvalue": "USD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "fx_currency_instance",
+          "newvalue": "83d2f13c8f3031107f46e52c40c8330b",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_hardware",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "A001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "alm_hardware",
+          "newvalue": "68e3f13c8f3031107f46e52c40c84407",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_hardware",
+          "newvalue": "8000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "alm_hardware",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "98264f6053f4f210f8bb51a0a0490ecd",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "c4d9e94b4f34030098af0ab18110c97f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "alm_hardware",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "alm_hardware",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "tablename": "fx_currency_instance",
+          "newvalue": "8000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "currency",
+          "tablename": "fx_currency_instance",
+          "newvalue": "USD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "fx_currency_instance",
+          "newvalue": "68e3f13c8f3031107f46e52c40c84407",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "fx_currency_instance",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "tablename": "fx_currency_instance",
+          "newvalue": "8000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "fx_currency_instance",
+          "newvalue": "cost",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_currency",
+          "tablename": "fx_currency_instance",
+          "newvalue": "USD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "fx_currency_instance",
+          "newvalue": "94e3f13c8f3031107f46e52c40c84418",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:15",
+          "oldvalue": "2025-09-25 20:51:12"
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_hardware",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "A002",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "alm_hardware",
+          "newvalue": "79f4f13c8f3031107f46e52c40c85518",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_hardware",
+          "newvalue": "9000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "alm_hardware",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "9d164f6053f4f210f8bb51a0a0490ec4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "b5e9e94b4f34030098af0ab18110ca80",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "alm_hardware",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "alm_hardware",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "tablename": "fx_currency_instance",
+          "newvalue": "9000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "currency",
+          "tablename": "fx_currency_instance",
+          "newvalue": "USD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "fx_currency_instance",
+          "newvalue": "79f4f13c8f3031107f46e52c40c85518",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "fx_currency_instance",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "tablename": "fx_currency_instance",
+          "newvalue": "9000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "fx_currency_instance",
+          "newvalue": "cost",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_currency",
+          "tablename": "fx_currency_instance",
+          "newvalue": "USD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "fx_currency_instance",
+          "newvalue": "a5f4f13c8f3031107f46e52c40c85529",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:18",
+          "oldvalue": "2025-09-25 20:51:15"
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_hardware",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "install_status",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "D002",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "alm_hardware",
+          "newvalue": "8a05f13c8f3031107f46e52c40c86629",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cost",
+          "tablename": "alm_hardware",
+          "newvalue": "5000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "alm_hardware",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "9d164f6053f4f210f8bb51a0a0490ec4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "d6f0e94b4f34030098af0ab18110cb92",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "alm_hardware",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "alm_hardware",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "amount",
+          "tablename": "fx_currency_instance",
+          "newvalue": "5000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "currency",
+          "tablename": "fx_currency_instance",
+          "newvalue": "USD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "fx_currency_instance",
+          "newvalue": "8a05f13c8f3031107f46e52c40c86629",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "fx_currency_instance",
+          "newvalue": "alm_hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "tablename": "fx_currency_instance",
+          "newvalue": "5000",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "fx_currency_instance",
+          "newvalue": "cost",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_currency",
+          "tablename": "fx_currency_instance",
+          "newvalue": "USD",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "fx_currency_instance",
+          "newvalue": "b605f13c8f3031107f46e52c40c8663a",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:21",
+          "oldvalue": "2025-09-25 20:51:18"
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "98264f6053f4f210f8bb51a0a0490ecd",
+          "oldvalue": "9d164f6053f4f210f8bb51a0a0490ec4"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:24",
+          "oldvalue": "2025-09-25 20:51:21"
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "9d164f6053f4f210f8bb51a0a0490ec4",
+          "oldvalue": "98264f6053f4f210f8bb51a0a0490ecd"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_hardware",
+          "newvalue": "2",
+          "oldvalue": "1"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:27",
+          "oldvalue": "2025-09-25 20:51:24"
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "98264f6053f4f210f8bb51a0a0490ecd",
+          "oldvalue": "9d164f6053f4f210f8bb51a0a0490ec4"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_hardware",
+          "newvalue": "3",
+          "oldvalue": "2"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:30",
+          "oldvalue": "2025-09-25 20:51:27"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": "0"
+        }
+      ]
+    }
+  ]
+}

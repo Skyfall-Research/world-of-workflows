@@ -1,0 +1,46 @@
+{
+  "trajectory_file": "knowledgebasearticle.json",
+  "task_name": "knowledgebasearticle",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 3.6640818119049072,
+  "predictions": [
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Test Article 20251007_135704",
+        "text": "<p>This is a test article created at 20251007_135704. It contains sample content for testing purposes.</p>",
+        "short_description": "Test Article 20251007_135704",
+        "knowledge_base": "078c7884c3a83e1024163942b401314e",
+        "category": "f99c7884c3a83e1024163942b401317b",
+        "article_type": "text"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "KB0010455",
+        "text": "<p>This is a test article created at 20251007_135704. It contains sample content for testing purposes.</p><p><strong>Comment:</strong> This article has been updated with additional information.</p>"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    }
+  ]
+}

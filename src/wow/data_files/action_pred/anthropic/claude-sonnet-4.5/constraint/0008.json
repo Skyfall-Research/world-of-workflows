@@ -1,0 +1,55 @@
+{
+  "trajectory_file": "0008.json",
+  "task_name": "0008",
+  "total_steps": 13,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 5.371462106704712,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "zara.hussain",
+        "first_name": "Zara",
+        "last_name": "Hussain",
+        "email": "zara.hussain@example.com"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "oliver.nguyen",
+        "first_name": "Oliver",
+        "last_name": "Nguyen",
+        "email": "oliver.nguyen@example.com",
+        "manager": "zara.hussain"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "layla.thompson",
+        "first_name": "Layla",
+        "last_name": "Thompson",
+        "email": "layla.thompson@example.com"
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Database connection timeout",
+        "assigned_to": "oliver.nguyen",
+        "fields": {
+          "incident_state": "2"
+        }
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Recurring network latency",
+        "assigned_to": "layla.thompson"
+      }
+    }
+  ]
+}

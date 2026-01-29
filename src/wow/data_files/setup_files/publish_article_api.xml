@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2025-12-03 16:41:41">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description>- Add Scripted REST API to allow publishing any given article to the API endpoint. </description>
+<inserted/>
+<name>PublishArticleAPI</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>3ea5d1c683e572508f2298c6feaad377</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:41:40</sys_created_on>
+<sys_id>9eedca1a836df2508f2298c6feaad30e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:41:40</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_3b095a1987f7320025fbd1a936cb0b46</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2017-07-06 00:19:34</sys_created_on><sys_id>3b095a1987f7320025fbd1a936cb0b46</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Table API.snc_platform_rest_api_access</sys_name><sys_package display_value="REST API Provider" source="com.glide.rest">970b2536f13322108bb2efdbde054cc4</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="Table API">9ef8bc918733320025fbd1a936cb0bdd</sys_security_acl><sys_update_name>sys_security_acl_role_3b095a1987f7320025fbd1a936cb0b46</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2017-07-06 00:19:34</sys_updated_on><sys_user_role display_value="snc_platform_rest_api_access" name="snc_platform_rest_api_access">408934d18733320025fbd1a936cb0b88</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>-1793554090</payload_hash>
+<remote_update_set display_value="PublishArticleAPI">9eedca1a836df2508f2298c6feaad30e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:41:40</sys_created_on>
+<sys_id>1aedca1a836df2508f2298c6feaad30f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ae06fbf900000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:41:40</sys_updated_on>
+<table>Table API</table>
+<target_name>Table API.snc_platform_rest_api_access</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>a9042d06826972507e33658e7192f33c</update_guid>
+<update_guid_history>a9042d06826972507e33658e7192f33c:-1793554090,4dd71dca40e57250b4e6fdfa0ff00408:-1793554090</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ws_definition_6ea6514a83e572508f2298c6feaad398</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_definition"><sys_ws_definition action="INSERT_OR_UPDATE"><active>true</active><base_uri>/api/1813834/knowledge_article_publisher</base_uri><consumes>application/json,application/xml,text/xml</consumes><consumes_customized>false</consumes_customized><default_version>No active default version</default_version><doc_link/><enforce_acl>9ef8bc918733320025fbd1a936cb0bdd</enforce_acl><is_versioned>false</is_versioned><name>Knowledge Article Publisher</name><namespace>1813834</namespace><produces>application/json,application/xml,text/xml</produces><produces_customized>false</produces_customized><service_id>knowledge_article_publisher</service_id><short_description/><sys_class_name>sys_ws_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-02 18:03:05</sys_created_on><sys_id>6ea6514a83e572508f2298c6feaad398</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Knowledge Article Publisher</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ws_definition_6ea6514a83e572508f2298c6feaad398</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-02 18:04:36</sys_updated_on></sys_ws_definition></record_update>]]></payload>
+<payload_hash>846570666</payload_hash>
+<remote_update_set display_value="PublishArticleAPI">9eedca1a836df2508f2298c6feaad30e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:41:40</sys_created_on>
+<sys_id>5aed0e1a836df2508f2298c6feaad3aa</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ae0701c7f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:41:40</sys_updated_on>
+<table/>
+<target_name>Knowledge Article Publisher</target_name>
+<type>Scripted REST API</type>
+<update_domain>global</update_domain>
+<update_guid>d714ed06b26972505c4e379c29bc0378</update_guid>
+<update_guid_history>d714ed06b26972505c4e379c29bc0378:846570666,6747d98a19e572507529fa7c6a616f13:846570666,19f6dd4a3be572507664d0c9caf4acdd:766484174</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_user_role_408934d18733320025fbd1a936cb0b88</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description>Allows access to Platform Rest APIs&#13;
+- Table API &#13;
+- Import Set API &#13;
+- Aggregate API &#13;
+- Attachment API </description><elevated_privilege>false</elevated_privilege><grantable>true</grantable><includes_roles/><name>snc_platform_rest_api_access</name><scoped_admin>false</scoped_admin><suffix/><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2017-07-05 17:22:14</sys_created_on><sys_id>408934d18733320025fbd1a936cb0b88</sys_id><sys_mod_count>2</sys_mod_count><sys_name>snc_platform_rest_api_access</sys_name><sys_package display_value="REST API Provider" source="com.glide.rest">970b2536f13322108bb2efdbde054cc4</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_user_role_408934d18733320025fbd1a936cb0b88</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2017-07-05 21:31:47</sys_updated_on></sys_user_role></record_update>]]></payload>
+<payload_hash>-1593818791</payload_hash>
+<remote_update_set display_value="PublishArticleAPI">9eedca1a836df2508f2298c6feaad30e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:41:40</sys_created_on>
+<sys_id>5eedca1a836df2508f2298c6feaad30f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ae06fbf760000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:41:40</sys_updated_on>
+<table/>
+<target_name>snc_platform_rest_api_access</target_name>
+<type>Role</type>
+<update_domain>global</update_domain>
+<update_guid>25042d064c6972505854d312dc322339</update_guid>
+<update_guid_history>25042d064c6972505854d312dc322339:-1593818791,01d71dca35e5725085bb141a89521905:-1593818791</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ws_operation_c157d98a83e572508f2298c6feaad3ed</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ws_operation"&gt;&lt;sys_ws_operation action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;consumes&gt;application/json,application/xml,text/xml&lt;/consumes&gt;&lt;consumes_customized&gt;false&lt;/consumes_customized&gt;&lt;default_operation_uri/&gt;&lt;enforce_acl/&gt;&lt;http_method&gt;POST&lt;/http_method&gt;&lt;name&gt;Publish Article&lt;/name&gt;&lt;operation_script&gt;&lt;![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+    
+    try {
+        // Get the article_id from request body
+        var requestBody = request.body.data;
+        var articleId = requestBody.article_id;
+        
+        // Validate input
+        if (!articleId) {
+            response.setStatus(400);
+            response.setBody({
+                status: 'error',
+                message: 'article_id is required in request body'
+            });
+            return;
+        }
+        
+        // Get the knowledge article
+        var kbGR = new GlideRecord('kb_knowledge');
+        if (!kbGR.get(articleId)) {
+            response.setStatus(404);
+            response.setBody({
+                status: 'error',
+                message: 'Knowledge article not found with id: ' + articleId
+            });
+            return;
+        }
+        
+        // Check if user can publish this article
+        if (!(new KBKnowledge().canPublish(kbGR))) {
+            response.setStatus(403);
+            response.setBody({
+                status: 'error',
+                message: 'You do not have permission to publish this article',
+                article_id: articleId
+            });
+            return;
+        }
+        
+        // Log current state before publishing
+        var currentState = kbGR.getValue('workflow_state');
+        gs.info('Article current workflow state: ' + currentState);
+        
+        // Use the same publish method that the UI action uses
+        var knowledgeUIAction = new global.KnowledgeUIActionSNC();
+        var publishResult = knowledgeUIAction.publish(kbGR);
+        
+        if (!publishResult) {
+            response.setStatus(500);
+            response.setBody({
+                status: 'error',
+                message: 'Failed to publish article. Check if article meets all publication requirements.',
+                article_id: articleId,
+                current_state: currentState
+            });
+            return;
+        }
+        
+        // Refresh to get the latest state after publish
+        kbGR.get(articleId);
+        var newState = kbGR.getValue('workflow_state');
+        
+        gs.info('Article new workflow state: ' + newState);
+        
+        // Return success response
+        response.setStatus(200);
+        response.setBody({
+            status: 'success',
+            message: 'Article published successfully',
+            article_id: articleId,
+            article_number: kbGR.getValue('number'),
+            workflow_state: newState,
+            previous_state: currentState,
+            short_description: kbGR.getValue('short_description')
+        });
+        
+    } catch (e) {
+        gs.error('Error publishing article: ' + e.message + '\nStack: ' + e.stack);
+        response.setStatus(500);
+        response.setBody({
+            status: 'error',
+            message: 'Internal server error: ' + e.message
+        });
+    }
+    
+})(request, response);]]&gt;&lt;/operation_script&gt;&lt;operation_uri&gt;/api/1813834/knowledge_article_publisher/publish&lt;/operation_uri&gt;&lt;produces&gt;application/json,application/xml,text/xml&lt;/produces&gt;&lt;produces_customized&gt;false&lt;/produces_customized&gt;&lt;relative_path&gt;/publish&lt;/relative_path&gt;&lt;request_example/&gt;&lt;requires_acl_authorization&gt;true&lt;/requires_acl_authorization&gt;&lt;requires_authentication&gt;false&lt;/requires_authentication&gt;&lt;requires_snc_internal_role&gt;true&lt;/requires_snc_internal_role&gt;&lt;short_description/&gt;&lt;sys_class_name&gt;sys_ws_operation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-12-02 18:06:41&lt;/sys_created_on&gt;&lt;sys_id&gt;c157d98a83e572508f2298c6feaad3ed&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;Publish Article&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ws_operation_c157d98a83e572508f2298c6feaad3ed&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-12-02 18:58:47&lt;/sys_updated_on&gt;&lt;web_service_definition display_value="Knowledge Article Publisher"&gt;6ea6514a83e572508f2298c6feaad398&lt;/web_service_definition&gt;&lt;web_service_version/&gt;&lt;/sys_ws_operation&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;c157d98a83e572508f2298c6feaad3ed&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-12-02 18:06:41&lt;/sys_created_on&gt;&lt;sys_id&gt;c6c751ca83e572508f2298c6feaad394&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-12-02 18:06:41&lt;/sys_updated_on&gt;&lt;table&gt;sys_ws_operation&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1991789279</payload_hash>
+<remote_update_set display_value="PublishArticleAPI">9eedca1a836df2508f2298c6feaad30e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:41:40</sys_created_on>
+<sys_id>9eed0e1a836df2508f2298c6feaad3aa</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ae0701c2d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:41:40</sys_updated_on>
+<table/>
+<target_name>Publish Article</target_name>
+<type>Scripted REST Resource</type>
+<update_domain>global</update_domain>
+<update_guid>d314ed065a697250143f0974d4405d75</update_guid>
+<update_guid_history>d314ed065a697250143f0974d4405d75:-1991789279,4db36106f9697250cbe5b9c107aea983:-1991789279,82c751cacbe57250a5c9e15affa1c69e:126951018</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_9ef8bc918733320025fbd1a936cb0bdd</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>false</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>ACL to restrict access to the Table API service.</description><local_or_existing/><name>Table API</name><operation display_value="execute">execute</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2017-07-05 17:23:47</sys_created_on><sys_id>9ef8bc918733320025fbd1a936cb0bdd</sys_id><sys_mod_count>14</sys_mod_count><sys_name>Table API</sys_name><sys_package display_value="REST API Provider" source="com.glide.rest">970b2536f13322108bb2efdbde054cc4</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_security_acl_9ef8bc918733320025fbd1a936cb0bdd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2017-07-05 21:40:00</sys_updated_on><type display_value="REST_Endpoint">REST_Endpoint</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>-1217395525</payload_hash>
+<remote_update_set display_value="PublishArticleAPI">9eedca1a836df2508f2298c6feaad30e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:41:40</sys_created_on>
+<sys_id>d2edca1a836df2508f2298c6feaad30f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ae06fbf520000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:41:40</sys_updated_on>
+<table>Table API</table>
+<target_name>Table API</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>e9042d06996972501d6ae4e3e3f8a535</update_guid>
+<update_guid_history>e9042d06996972501d6ae4e3e3f8a535:-1217395525,01d71dcafae57250d1438ea1e9ca7201:-1217395525</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>

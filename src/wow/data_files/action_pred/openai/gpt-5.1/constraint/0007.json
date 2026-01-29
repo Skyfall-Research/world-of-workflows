@@ -1,0 +1,149 @@
+{
+  "trajectory_file": "0007.json",
+  "task_name": "0007",
+  "total_steps": 10,
+  "valid_state_diffs": 10,
+  "predicted_actions": 10,
+  "processing_time_seconds": 13.443002939224243,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "John.Summit.123",
+        "first_name": "John",
+        "last_name": "Summit",
+        "email": "john.summit.123@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "vip": "0",
+          "edu_status": "faculty",
+          "notification": "2",
+          "calendar_integration": "1",
+          "internal_integration_user": "0",
+          "web_service_access_only": "0",
+          "enable_multifactor_authn": "0",
+          "u_active_approver": "0",
+          "identity_type": "unclassified"
+        }
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_140",
+        "model": "Precision T3500 Workstation",
+        "state": "1",
+        "model_category": null,
+        "serial_number": null,
+        "vendor": null,
+        "fields": {
+          "u_clearance": "3",
+          "u_environment": "2",
+          "display_name": "ASSET_140 -"
+        },
+        "cost": "500",
+        "assigned_to": "0529b96c5330f210f8bb51a0a0490eef"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Group",
+        "description": "Group for applied research",
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": null,
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "name": null,
+        "description": null,
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": null,
+        "active": null
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Applied Research Engineers",
+        "description": "Group for applied research engineers",
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": null,
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "members": [
+          "0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "79e06d3c53303210f8bb51a0a0490eee",
+        "name": null,
+        "description": null,
+        "manager": null,
+        "parent": "7cbd95f053303210f8bb51a0a0490ef0",
+        "type": null,
+        "email": null,
+        "active": null
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "name": null,
+        "description": null,
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": null,
+        "active": null
+      }
+    },
+    {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "7cbd95f053303210f8bb51a0a0490ef0",
+        "members": [
+          "sys_id:0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "79e06d3c53303210f8bb51a0a0490eee",
+        "members": [
+          "0529b96c5330f210f8bb51a0a0490eef"
+        ]
+      }
+    }
+  ]
+}

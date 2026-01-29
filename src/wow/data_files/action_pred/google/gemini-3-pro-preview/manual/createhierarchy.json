@@ -1,0 +1,43 @@
+{
+  "trajectory_file": "createhierarchy.json",
+  "task_name": "createhierarchy",
+  "total_steps": 4,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 49.27908897399902,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_140209_6530",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_140209_6530@example.com"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "test_group_a_20251007_140209_2035",
+        "description": "Parent group A managed by test_user_20251007_140209_6530",
+        "manager": "test_user_20251007_140209_6530"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "test_group_b_20251007_140209_4626",
+        "description": "Child group B managed by test_user_20251007_140209_6530 with parent group A",
+        "manager": "test_user_20251007_140209_6530",
+        "parent": "test_group_a_20251007_140209_2035"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_140209_6530",
+        "active": false
+      }
+    }
+  ]
+}

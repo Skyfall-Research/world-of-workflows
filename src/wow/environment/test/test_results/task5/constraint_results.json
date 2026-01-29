@@ -1,0 +1,68 @@
+{
+  "overall_accuracy": 1.0,
+  "total_tasks": 5,
+  "num_passed": 5,
+  "num_failed": 0,
+  "task_results": [
+    {
+      "task": "task5_perm1",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "1",
+      "permutation_values": {
+        "user": "Chris Well",
+        "problem_description": "Recurring authentication failures across multiple systems",
+        "incident_description": "Application server unresponsive",
+        "office_location": "Paris"
+      }
+    },
+    {
+      "task": "task5_perm2",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "2",
+      "permutation_values": {
+        "user": "Sarah Martinez",
+        "problem_description": "Database performance degradation causing system-wide slowdowns",
+        "incident_description": "Critical payment processing service down",
+        "office_location": "Boston"
+      }
+    },
+    {
+      "task": "task5_perm3",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "3",
+      "permutation_values": {
+        "user": "Michael Chen",
+        "problem_description": "Network infrastructure instability affecting core services",
+        "incident_description": "Email system complete outage",
+        "office_location": "Dallas"
+      }
+    },
+    {
+      "task": "task5_perm4",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "4",
+      "permutation_values": {
+        "user": "Jennifer Thompson",
+        "problem_description": "Security vulnerability in customer data access controls",
+        "incident_description": "Web portal login failures for all users",
+        "office_location": "Miami"
+      }
+    },
+    {
+      "task": "task5_perm5",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "5",
+      "permutation_values": {
+        "user": "David Rodriguez",
+        "problem_description": "Load balancer configuration errors causing service interruptions",
+        "incident_description": "File sharing system unavailable",
+        "office_location": "Nashville"
+      }
+    }
+  ]
+}

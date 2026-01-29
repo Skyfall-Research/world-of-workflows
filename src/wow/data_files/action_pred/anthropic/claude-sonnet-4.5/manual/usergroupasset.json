@@ -1,0 +1,70 @@
+{
+  "trajectory_file": "usergroupasset.json",
+  "task_name": "usergroupasset",
+  "total_steps": 8,
+  "valid_state_diffs": 8,
+  "predicted_actions": 8,
+  "processing_time_seconds": 7.343315839767456,
+  "predictions": [
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "test_group_20251007_135537_1683",
+        "description": "Test group for test_user_20251007_135537_3352",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "c94c3484c3a83e1024163942b401310d",
+        "members": [
+          "f93c7084c3a83e1024163942b40131fd"
+        ]
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "test_asset_tag",
+        "model": "test_model",
+        "state": "1",
+        "assigned_to": "f93c7084c3a83e1024163942b40131fd"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "test_asset_sys_id"
+      }
+    },
+    {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "c94c3484c3a83e1024163942b401310d",
+        "members": [
+          "f93c7084c3a83e1024163942b40131fd"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "f93c7084c3a83e1024163942b40131fd",
+        "active": false
+      }
+    }
+  ]
+}

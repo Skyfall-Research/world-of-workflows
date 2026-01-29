@@ -1,0 +1,322 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T02:56:38.654255",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/catalog_management.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Graphics Card"
+      }
+    },
+    {
+      "tool_name": "create_item_request",
+      "parameters": {
+        "cat_item": "Ipad Mini",
+        "requested_for": "Aaron Fisher",
+        "quantity": "4",
+        "state": "1",
+        "short_description": "requesting four Ipad Minis for Aaron Fisher"
+      }
+    },
+    {
+      "tool_name": "create_item_request",
+      "parameters": {
+        "cat_item": "Ipad Pro",
+        "requested_for": "Aaron Jenkins",
+        "quantity": "5",
+        "state": "1",
+        "short_description": "requesting four Ipad Minis for Aaron Jenkins"
+      }
+    },
+    {
+      "tool_name": "update_catalog_category",
+      "parameters": {
+        "category_id": "7a1d79e1c3d832107bd371edd401319a",
+        "title": "Nvidia GPU",
+        "description": "Nvidia GPU is a graphics processing unit for gaming and AI"
+      }
+    },
+    {
+      "tool_name": "order_catalog_item",
+      "parameters": {
+        "item": "Apple Watch",
+        "quantity": "2",
+        "requested_for": "Aaron Johnson"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Graphics Card",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "Pending Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_request",
+          "newvalue": "Aaron Fisher",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_req_item",
+          "newvalue": "Ipad Mini",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_req_item",
+          "newvalue": "Aaron Fisher",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "Fulfillment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_req_item",
+          "newvalue": "<new sc_request sys_id>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request_item",
+          "tablename": "sc_task",
+          "newvalue": "<new sc_req_item sys_id>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_task",
+          "newvalue": "<new sc_request sys_id>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_task",
+          "newvalue": "Ipad Mini",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "Pending Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_request",
+          "newvalue": "Aaron Jenkins",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_req_item",
+          "newvalue": "Ipad Pro",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_req_item",
+          "newvalue": "Aaron Jenkins",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "5",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "Fulfillment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_req_item",
+          "newvalue": "<new sc_request sys_id>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request_item",
+          "tablename": "sc_task",
+          "newvalue": "<new sc_req_item sys_id>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_task",
+          "newvalue": "<new sc_request sys_id>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_task",
+          "newvalue": "Ipad Pro",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Nvidia GPU",
+          "oldvalue": "Graphics Card"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Nvidia GPU is a graphics processing unit for gaming and AI",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "Pending Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_request",
+          "newvalue": "Aaron Johnson",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_req_item",
+          "newvalue": "Apple Watch",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_req_item",
+          "newvalue": "Aaron Johnson",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "Fulfillment",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_req_item",
+          "newvalue": "<new sc_request sys_id>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request_item",
+          "tablename": "sc_task",
+          "newvalue": "<new sc_req_item sys_id>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_task",
+          "newvalue": "<new sc_request sys_id>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_task",
+          "newvalue": "Apple Watch",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

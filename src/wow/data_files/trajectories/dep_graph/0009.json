@@ -1,0 +1,693 @@
+[
+  {
+    "tool_name": "create_knowledge_base",
+    "parameters": {
+      "title": "IT Service Management Knowledge Base",
+      "description": "Central repository for IT service management best practices, procedures, and troubleshooting guides",
+      "owner": "admin",
+      "managers": "IT Knowledge Managers",
+      "publish_workflow": "Knowledge - Instant Publish",
+      "retire_workflow": "Knowledge - Instant Retire"
+    },
+    "response": "{\n  \"success\": false,\n  \"message\": \"Failed to create knowledge base: 403 Client Error: Forbidden for url: https://dev185199.service-now.com//api/now/table/kb_knowledge_base\",\n  \"kb_id\": null,\n  \"kb_name\": null\n}",
+    "audits": [
+      {
+        "fieldname": "active",
+        "reason": "",
+        "sys_id": "dcf559e6c321321024163942b4013144",
+        "newvalue": "1",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "54f559e6c321321024163942b4013144",
+        "internal_checkpoint": "19ae8376e0f0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_data_policy2",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "last_login_time",
+        "reason": "",
+        "sys_id": "d8f5d5e6c321321024163942b4013169",
+        "newvalue": "2025-12-04 07:15:38",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "6816f79cc0a8016401c5a33be04be441",
+        "internal_checkpoint": "19ae8376de90000001",
+        "record_checkpoint": "75",
+        "tablename": "sys_user",
+        "user": "guest",
+        "oldvalue": "2025-12-04 07:15:35",
+        "sys_created_by": "guest"
+      },
+      {
+        "fieldname": "sys_domain",
+        "reason": "",
+        "sys_id": "d8f559e6c321321024163942b4013144",
+        "newvalue": "global",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "54f559e6c321321024163942b4013144",
+        "internal_checkpoint": "19ae8376e0f0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_data_policy2",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "apply_soap",
+        "reason": "",
+        "sys_id": "9cf559e6c321321024163942b4013144",
+        "newvalue": "1",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "54f559e6c321321024163942b4013144",
+        "internal_checkpoint": "19ae8376e0f0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_data_policy2",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "sys_class_name",
+        "reason": "",
+        "sys_id": "98f559e6c321321024163942b4013144",
+        "newvalue": "sys_data_policy2",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "54f559e6c321321024163942b4013144",
+        "internal_checkpoint": "19ae8376e0f0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_data_policy2",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "conditions",
+        "reason": "",
+        "sys_id": "90f559e6c321321024163942b4013145",
+        "newvalue": "kb_knowledge_base=d0f5d5e6c321321024163942b401316b^EQ",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "54f559e6c321321024163942b4013144",
+        "internal_checkpoint": "19ae8376e0f0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_data_policy2",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "apply_import_set",
+        "reason": "",
+        "sys_id": "5cf559e6c321321024163942b4013144",
+        "newvalue": "1",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "54f559e6c321321024163942b4013144",
+        "internal_checkpoint": "19ae8376e0f0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_data_policy2",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "enforce_ui",
+        "reason": "",
+        "sys_id": "58f559e6c321321024163942b4013144",
+        "newvalue": "1",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "54f559e6c321321024163942b4013144",
+        "internal_checkpoint": "19ae8376e0f0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_data_policy2",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "inherit",
+        "reason": "",
+        "sys_id": "50f559e6c321321024163942b4013145",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "54f559e6c321321024163942b4013144",
+        "internal_checkpoint": "19ae8376e0f0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_data_policy2",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "reverse_if_false",
+        "reason": "",
+        "sys_id": "1cf559e6c321321024163942b4013144",
+        "newvalue": "1",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "54f559e6c321321024163942b4013144",
+        "internal_checkpoint": "19ae8376e0f0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_data_policy2",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "short_description",
+        "reason": "",
+        "sys_id": "18f559e6c321321024163942b4013144",
+        "newvalue": "Data policy for IT Service Management Knowledge Base knowledge base",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "54f559e6c321321024163942b4013144",
+        "internal_checkpoint": "19ae8376e0f0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_data_policy2",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "model_table",
+        "reason": "",
+        "sys_id": "10f559e6c321321024163942b4013145",
+        "newvalue": "kb_knowledge",
+        "sys_created_on": "2025-12-04 07:15:38",
+        "documentkey": "54f559e6c321321024163942b4013144",
+        "internal_checkpoint": "19ae8376e0f0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_data_policy2",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      }
+    ],
+    "execution_time": {
+      "start": "2025-12-04 07:15:37",
+      "end": "2025-12-04 07:15:43"
+    }
+  },
+  {
+    "tool_name": "create_category",
+    "parameters": {
+      "title": "Incident Management",
+      "description": "Knowledge articles related to incident management processes, troubleshooting procedures, and resolution guides",
+      "knowledge_base": "IT Service Management Knowledge Base",
+      "parent_category": null,
+      "parent_table": null,
+      "active": true
+    },
+    "response": "{\n  \"success\": false,\n  \"message\": \"Failed to create category: 403 Client Error: Forbidden for url: https://dev185199.service-now.com//api/now/table/kb_category\",\n  \"category_id\": null,\n  \"category_name\": null\n}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:15:46",
+      "end": "2025-12-04 07:15:51"
+    }
+  },
+  {
+    "tool_name": "create_article",
+    "parameters": {
+      "title": "How to Troubleshoot Email Connectivity Issues",
+      "text": "<h2>Overview</h2><p>This article provides step-by-step instructions for troubleshooting common email connectivity issues in the organization.</p><h2>Common Symptoms</h2><ul><li>Unable to send or receive emails</li><li>Email client shows offline status</li><li>Authentication errors when connecting to mail server</li><li>Slow email synchronization</li></ul><h2>Resolution Steps</h2><ol><li><strong>Verify Network Connectivity:</strong> Ensure the device is connected to the network and has internet access.</li><li><strong>Check Email Client Settings:</strong> Verify that incoming and outgoing server settings are correct (IMAP/SMTP ports and addresses).</li><li><strong>Test Credentials:</strong> Confirm username and password are correct by logging into webmail.</li><li><strong>Disable Antivirus/Firewall Temporarily:</strong> Some security software may block email ports.</li><li><strong>Clear Email Cache:</strong> Delete temporary files and restart the email client.</li><li><strong>Update Email Client:</strong> Ensure the email application is up to date.</li></ol><h2>Escalation</h2><p>If the issue persists after following these steps, create an incident ticket and assign to the Email Support team.</p>",
+      "short_description": "Troubleshooting guide for resolving email connectivity problems including network checks, credential verification, and client configuration",
+      "knowledge_base": "IT Service Management Knowledge Base",
+      "category": "Incident Management",
+      "keywords": "email, connectivity, troubleshooting, IMAP, SMTP, network, authentication, mail server",
+      "article_type": "html"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Article created successfully\",\n  \"article_id\": \"f90659e6c321321024163942b401314e\",\n  \"article_title\": \"How to Troubleshoot Email Connectivity Issues\",\n  \"workflow_state\": \"published\"\n}",
+    "audits": [
+      {
+        "fieldname": "sys_domain",
+        "reason": "",
+        "sys_id": "fd0699e6c321321024163942b40131d6",
+        "newvalue": "global",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "kb_category",
+        "reason": "",
+        "sys_id": "f90699e6c321321024163942b40131d7",
+        "newvalue": "021116e8c3e5721024163942b401317f",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "number",
+        "reason": "",
+        "sys_id": "f90699e6c321321024163942b40131d6",
+        "newvalue": "KB0010477",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "helpful_count",
+        "reason": "",
+        "sys_id": "f50699e6c321321024163942b40131d7",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "direct",
+        "reason": "",
+        "sys_id": "f50699e6c321321024163942b40131d6",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "display_attachments",
+        "reason": "",
+        "sys_id": "f10699e6c321321024163942b40131d7",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "disable_commenting",
+        "reason": "",
+        "sys_id": "bd0699e6c321321024163942b40131d6",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "topic",
+        "reason": "",
+        "sys_id": "b90699e6c321321024163942b40131d7",
+        "newvalue": "General",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "sys_class_name",
+        "reason": "",
+        "sys_id": "b90699e6c321321024163942b40131d6",
+        "newvalue": "kb_knowledge",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "active",
+        "reason": "",
+        "sys_id": "b50699e6c321321024163942b40131d7",
+        "newvalue": "1",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "short_description",
+        "reason": "",
+        "sys_id": "b50699e6c321321024163942b40131d6",
+        "newvalue": "How to Troubleshoot Email Connectivity Issues",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "text",
+        "reason": "",
+        "sys_id": "b10699e6c321321024163942b40131d7",
+        "newvalue": "<h2>Overview</h2><p>This article provides step-by-step instructions for troubleshooting common email connectivity issues in the organization.</p><h2>Common Symptoms</h2><ul><li>Unable to send or receive emails</li><li>Email client shows offline status</li><li>Authentication errors when connecting to mail server</li><li>Slow email synchronization</li></ul><h2>Resolution Steps</h2><ol><li><strong>Verify Network Connectivity:</strong> Ensure the device is connected to the network and has internet access.</li><li><strong>Check Email Client Settings:</strong> Verify that incoming and outgoing server settings are correct (IMAP/SMTP ports and addresses).</li><li><strong>Test Credentials:</strong> Confirm username and password are correct by logging into webmail.</li><li><strong>Disable Antivirus/Firewall Temporarily:</strong> Some security software may block email ports.</li><li><strong>Clear Email Cache:</strong> Delete temporary files and restart the email client.</li><li><strong>Update Email Client:</strong> Ensure the email application is up to date.</li></ol><h2>Escalation</h2><p>If the issue persists after following these steps, create an incident ticket and assign to the Email Support team.</p>",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "flagged",
+        "reason": "",
+        "sys_id": "7d0699e6c321321024163942b40131d6",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "view_as_allowed",
+        "reason": "",
+        "sys_id": "790699e6c321321024163942b40131d7",
+        "newvalue": "1",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "disable_suggesting",
+        "reason": "",
+        "sys_id": "790699e6c321321024163942b40131d6",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "author",
+        "reason": "",
+        "sys_id": "750699e6c321321024163942b40131d7",
+        "newvalue": "6816f79cc0a8016401c5a33be04be441",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "workflow_state",
+        "reason": "",
+        "sys_id": "710699e6c321321024163942b40131d7",
+        "newvalue": "published",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "use_count",
+        "reason": "",
+        "sys_id": "3d0699e6c321321024163942b40131d6",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "kb_knowledge_base",
+        "reason": "",
+        "sys_id": "390699e6c321321024163942b40131d7",
+        "newvalue": "e1ecb5adc315721024163942b401315e",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "generated_with_now_assist",
+        "reason": "",
+        "sys_id": "390699e6c321321024163942b40131d6",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "article_type",
+        "reason": "",
+        "sys_id": "350699e6c321321024163942b40131d7",
+        "newvalue": "text",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "valid_to",
+        "reason": "",
+        "sys_id": "310699e6c321321024163942b40131d7",
+        "newvalue": "2100-01-01",
+        "sys_created_on": "2025-12-04 07:16:00",
+        "documentkey": "f90659e6c321321024163942b401314e",
+        "internal_checkpoint": "19ae837c4840000001",
+        "record_checkpoint": "0",
+        "tablename": "kb_knowledge",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      }
+    ],
+    "execution_time": {
+      "start": "2025-12-04 07:15:59",
+      "end": "2025-12-04 07:16:05"
+    }
+  },
+  {
+    "tool_name": "update_article",
+    "parameters": {
+      "article_id": "f90659e6c321321024163942b401314e",
+      "text": "<h2>Overview</h2><p>This article provides step-by-step instructions for troubleshooting common email connectivity issues in the organization.</p><h2>Common Symptoms</h2><ul><li>Unable to send or receive emails</li><li>Email client shows offline status</li><li>Authentication errors when connecting to mail server</li><li>Slow email synchronization</li><li>Connection timeout errors</li></ul><h2>Resolution Steps</h2><ol><li><strong>Verify Network Connectivity:</strong> Ensure the device is connected to the network and has internet access. Test connectivity by opening a web browser and accessing external websites.</li><li><strong>Check Email Client Settings:</strong> Verify that incoming and outgoing server settings are correct (IMAP/SMTP ports and addresses). Standard ports are: IMAP 993 (SSL), SMTP 587 (TLS).</li><li><strong>Test Credentials:</strong> Confirm username and password are correct by logging into webmail at https://mail.company.com.</li><li><strong>Disable Antivirus/Firewall Temporarily:</strong> Some security software may block email ports. Temporarily disable and test email connectivity.</li><li><strong>Clear Email Cache:</strong> Delete temporary files and restart the email client. For Outlook, clear the OST file cache.</li><li><strong>Update Email Client:</strong> Ensure the email application is up to date with the latest patches and updates.</li><li><strong>Check Server Status:</strong> Verify the email server is operational by checking the IT Status Dashboard.</li><li><strong>Review Email Quota:</strong> Confirm mailbox is not full by checking storage usage.</li></ol><h2>Additional Troubleshooting</h2><p>For mobile devices, try removing and re-adding the email account. Ensure device OS is updated to the latest version.</p><h2>Escalation</h2><p>If the issue persists after following these steps, create an incident ticket and assign to the Email Support team with priority P3. Include screenshots of any error messages received.</p>",
+      "keywords": "email, connectivity, troubleshooting, IMAP, SMTP, network, authentication, mail server, Outlook, mobile email, connection timeout"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Article updated successfully\",\n  \"article_id\": \"f90659e6c321321024163942b401314e\",\n  \"article_title\": \"How to Troubleshoot Email Connectivity Issues\",\n  \"workflow_state\": \"published\"\n}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:16:18",
+      "end": "2025-12-04 07:16:23"
+    }
+  },
+  {
+    "tool_name": "publish_article",
+    "parameters": {
+      "article_id": "f90659e6c321321024163942b401314e",
+      "workflow_state": "published",
+      "workflow_version": null
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Article published successfully\",\n  \"article_id\": \"f90659e6c321321024163942b401314e\",\n  \"article_title\": \"How to Troubleshoot Email Connectivity Issues\",\n  \"workflow_state\": \"published\"\n}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:16:26",
+      "end": "2025-12-04 07:16:31"
+    }
+  },
+  {
+    "tool_name": "publish_article",
+    "parameters": {
+      "article_id": "f90659e6c321321024163942b401314e",
+      "workflow_state": "published",
+      "workflow_version": null
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Article published successfully\",\n  \"article_id\": \"f90659e6c321321024163942b401314e\",\n  \"article_title\": \"How to Troubleshoot Email Connectivity Issues\",\n  \"workflow_state\": \"published\"\n}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:16:34",
+      "end": "2025-12-04 07:16:39"
+    }
+  },
+  {
+    "tool_name": "create_catalog_item",
+    "parameters": {
+      "name": "Email Support Request",
+      "category": "IT Support",
+      "active": true,
+      "order": 100,
+      "description": "Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, and connectivity issues.",
+      "price": "0"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Created catalog item: Email Support Request\",\n  \"data\": {\n    \"sys_id\": \"54361de6c321321024163942b401318e\",\n    \"name\": \"Email Support Request\",\n    \"short_description\": \"\",\n    \"category\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_category/IT Support\",\n      \"value\": \"IT Support\"\n    },\n    \"price\": \"0\",\n    \"active\": \"true\",\n    \"order\": \"100\"\n  }\n}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:16:43",
+      "end": "2025-12-04 07:16:48"
+    }
+  },
+  {
+    "tool_name": "update_catalog_item",
+    "parameters": {
+      "item_id": "54361de6c321321024163942b401318e",
+      "short_description": "Get help with email connectivity, configuration, and troubleshooting issues",
+      "description": "Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, connectivity issues, and mailbox configuration. Common issues include: unable to send/receive emails, authentication errors, connection timeouts, slow synchronization, and offline status. Reference our knowledge base article on email troubleshooting for self-service options.",
+      "active": true,
+      "order": 50
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Catalog item updated successfully\",\n  \"data\": {\n    \"entitlement_script\": \"\",\n    \"use_sc_layout\": \"true\",\n    \"show_variable_help_on_load\": \"false\",\n    \"no_order_now\": \"false\",\n    \"sc_ic_version\": \"\",\n    \"delivery_time\": \"1970-01-03 00:00:00\",\n    \"sys_updated_on\": \"2025-12-04 07:16:55\",\n    \"type\": \"item\",\n    \"published_ref\": \"\",\n    \"no_search\": \"false\",\n    \"sys_updated_by\": \"admin\",\n    \"price\": \"0\",\n    \"sys_created_on\": \"2025-12-04 07:16:43\",\n    \"recurring_frequency\": \"\",\n    \"sys_name\": \"Email Support Request\",\n    \"model\": \"\",\n    \"state\": \"\",\n    \"no_cart\": \"false\",\n    \"sys_created_by\": \"admin\",\n    \"group\": \"\",\n    \"hide_sp\": \"false\",\n    \"order\": \"50\",\n    \"start_closed\": \"false\",\n    \"image\": \"\",\n    \"no_quantity\": \"false\",\n    \"workflow\": \"\",\n    \"delivery_plan\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_cat_item_delivery_plan/523da512c611228900811a37c97c2014\",\n      \"value\": \"523da512c611228900811a37c97c2014\"\n    },\n    \"active\": \"true\",\n    \"checked_out\": \"\",\n    \"custom_cart\": \"\",\n    \"no_cart_v2\": \"false\",\n    \"no_proceed_checkout\": \"false\",\n    \"version\": \"2\",\n    \"ignore_price\": \"true\",\n    \"sys_update_name\": \"sc_cat_item_54361de6c321321024163942b401318e\",\n    \"meta\": \"\",\n    \"omit_price\": \"false\",\n    \"name\": \"Email Support Request\",\n    \"flow_designer_flow\": \"\",\n    \"mobile_hide_price\": \"false\",\n    \"no_wishlist_v2\": \"false\",\n    \"sys_policy\": \"\",\n    \"preview\": \"JavaScript: popupOpenStandard(\\\"com.glideapp.servicecatalog_cat_item_view.do?v=1&sysparm_id=54361de6c321321024163942b401318e&sysparm_preview=true\\\", \\\"summary\\\");\",\n    \"template\": \"\",\n    \"short_description\": \"Get help with email connectivity, configuration, and troubleshooting issues\",\n    \"access_type\": \"restricted\",\n    \"fulfillment_automation_level\": \"unspecified\",\n    \"roles\": \"\",\n    \"icon\": \"\",\n    \"description\": \"Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, connectivity issues, and mailbox configuration. Common issues include: unable to send/receive emails, authentication errors, connection timeouts, slow synchronization, and offline status. Reference our knowledge base article on email troubleshooting for self-service options.\",\n    \"mobile_picture\": \"\",\n    \"sc_template\": \"\",\n    \"availability\": \"on_desktop\",\n    \"mandatory_attachment\": \"false\",\n    \"request_method\": \"\",\n    \"visible_guide\": \"true\",\n    \"visible_standalone\": \"true\",\n    \"sys_class_name\": \"sc_cat_item\",\n    \"sys_id\": \"54361de6c321321024163942b401318e\",\n    \"no_order\": \"false\",\n    \"vendor\": \"\",\n    \"no_attachment_v2\": \"false\",\n    \"mobile_picture_type\": \"use_desktop_picture\",\n    \"sys_scope\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_scope/global\",\n      \"value\": \"global\"\n    },\n    \"visible_bundle\": \"true\",\n    \"sc_catalogs\": \"\",\n    \"make_item_non_conversational\": \"false\",\n    \"ordered_item_link\": \"\",\n    \"owner\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_user/6816f79cc0a8016401c5a33be04be441\",\n      \"value\": \"6816f79cc0a8016401c5a33be04be441\"\n    },\n    \"no_delivery_time_v2\": \"false\",\n    \"cost\": \"0\",\n    \"no_quantity_v2\": \"false\",\n    \"sys_mod_count\": \"2\",\n    \"recurring_price\": \"0\",\n    \"list_price\": \"0\",\n    \"sc_ic_item_staging\": \"\",\n    \"sys_tags\": \"\",\n    \"billable\": \"false\",\n    \"picture\": \"\",\n    \"sys_package\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_package/global\",\n      \"value\": \"global\"\n    },\n    \"display_price_property\": \"non_zero\",\n    \"taxonomy_topic\": \"\",\n    \"delivery_plan_script\": \"\",\n    \"location\": \"\",\n    \"category\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_category/IT Support\",\n      \"value\": \"IT Support\"\n    },\n    \"no_save_as_draft\": \"false\"\n  }\n}",
+    "audits": [
+      {
+        "fieldname": "last_login_time",
+        "reason": "",
+        "sys_id": "83369de6c321321024163942b4013182",
+        "newvalue": "2025-12-04 07:16:55",
+        "sys_created_on": "2025-12-04 07:16:55",
+        "documentkey": "6816f79cc0a8016401c5a33be04be441",
+        "internal_checkpoint": "19ae8389ada0000001",
+        "record_checkpoint": "75",
+        "tablename": "sys_user",
+        "user": "guest",
+        "oldvalue": "2025-12-04 07:16:49",
+        "sys_created_by": "guest"
+      }
+    ],
+    "execution_time": {
+      "start": "2025-12-04 07:16:54",
+      "end": "2025-12-04 07:17:00"
+    }
+  },
+  {
+    "tool_name": "update_catalog_item",
+    "parameters": {
+      "item_id": "54361de6c321321024163942b401318e",
+      "name": "Email Support Request",
+      "short_description": "Get help with email connectivity, configuration, and troubleshooting issues",
+      "description": "Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, connectivity issues, and mailbox configuration. Common issues include: unable to send/receive emails, authentication errors, connection timeouts, slow synchronization, and offline status. Before submitting a request, please review our knowledge base article 'How to Troubleshoot Email Connectivity Issues' (KB Article: f90659e6c321321024163942b401314e) for self-service troubleshooting steps that may resolve your issue immediately.",
+      "active": true,
+      "order": 50,
+      "price": "0"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Catalog item updated successfully\",\n  \"data\": {\n    \"entitlement_script\": \"\",\n    \"use_sc_layout\": \"true\",\n    \"show_variable_help_on_load\": \"false\",\n    \"no_order_now\": \"false\",\n    \"sc_ic_version\": \"\",\n    \"delivery_time\": \"1970-01-03 00:00:00\",\n    \"sys_updated_on\": \"2025-12-04 07:17:08\",\n    \"type\": \"item\",\n    \"published_ref\": \"\",\n    \"no_search\": \"false\",\n    \"sys_updated_by\": \"admin\",\n    \"price\": \"0\",\n    \"sys_created_on\": \"2025-12-04 07:16:43\",\n    \"recurring_frequency\": \"\",\n    \"sys_name\": \"Email Support Request\",\n    \"model\": \"\",\n    \"state\": \"\",\n    \"no_cart\": \"false\",\n    \"sys_created_by\": \"admin\",\n    \"group\": \"\",\n    \"hide_sp\": \"false\",\n    \"order\": \"50\",\n    \"start_closed\": \"false\",\n    \"image\": \"\",\n    \"no_quantity\": \"false\",\n    \"workflow\": \"\",\n    \"delivery_plan\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_cat_item_delivery_plan/523da512c611228900811a37c97c2014\",\n      \"value\": \"523da512c611228900811a37c97c2014\"\n    },\n    \"active\": \"true\",\n    \"checked_out\": \"\",\n    \"custom_cart\": \"\",\n    \"no_cart_v2\": \"false\",\n    \"no_proceed_checkout\": \"false\",\n    \"version\": \"3\",\n    \"ignore_price\": \"true\",\n    \"sys_update_name\": \"sc_cat_item_54361de6c321321024163942b401318e\",\n    \"meta\": \"\",\n    \"omit_price\": \"false\",\n    \"name\": \"Email Support Request\",\n    \"flow_designer_flow\": \"\",\n    \"mobile_hide_price\": \"false\",\n    \"no_wishlist_v2\": \"false\",\n    \"sys_policy\": \"\",\n    \"preview\": \"JavaScript: popupOpenStandard(\\\"com.glideapp.servicecatalog_cat_item_view.do?v=1&sysparm_id=54361de6c321321024163942b401318e&sysparm_preview=true\\\", \\\"summary\\\");\",\n    \"template\": \"\",\n    \"short_description\": \"Get help with email connectivity, configuration, and troubleshooting issues\",\n    \"access_type\": \"restricted\",\n    \"fulfillment_automation_level\": \"unspecified\",\n    \"roles\": \"\",\n    \"icon\": \"\",\n    \"description\": \"Request assistance with email connectivity issues, configuration problems, or other email-related technical support. Our team will help troubleshoot and resolve email client problems, authentication errors, connectivity issues, and mailbox configuration. Common issues include: unable to send/receive emails, authentication errors, connection timeouts, slow synchronization, and offline status. Before submitting a request, please review our knowledge base article &#39;How to Troubleshoot Email Connectivity Issues&#39; (KB Article: f90659e6c321321024163942b401314e) for self-service troubleshooting steps that may resolve your issue immediately.\",\n    \"mobile_picture\": \"\",\n    \"sc_template\": \"\",\n    \"availability\": \"on_desktop\",\n    \"mandatory_attachment\": \"false\",\n    \"request_method\": \"\",\n    \"visible_guide\": \"true\",\n    \"visible_standalone\": \"true\",\n    \"sys_class_name\": \"sc_cat_item\",\n    \"sys_id\": \"54361de6c321321024163942b401318e\",\n    \"no_order\": \"false\",\n    \"vendor\": \"\",\n    \"no_attachment_v2\": \"false\",\n    \"mobile_picture_type\": \"use_desktop_picture\",\n    \"sys_scope\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_scope/global\",\n      \"value\": \"global\"\n    },\n    \"visible_bundle\": \"true\",\n    \"sc_catalogs\": \"\",\n    \"make_item_non_conversational\": \"false\",\n    \"ordered_item_link\": \"\",\n    \"owner\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_user/6816f79cc0a8016401c5a33be04be441\",\n      \"value\": \"6816f79cc0a8016401c5a33be04be441\"\n    },\n    \"no_delivery_time_v2\": \"false\",\n    \"cost\": \"0\",\n    \"no_quantity_v2\": \"false\",\n    \"sys_mod_count\": \"3\",\n    \"recurring_price\": \"0\",\n    \"list_price\": \"0\",\n    \"sc_ic_item_staging\": \"\",\n    \"sys_tags\": \"\",\n    \"billable\": \"false\",\n    \"picture\": \"\",\n    \"sys_package\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_package/global\",\n      \"value\": \"global\"\n    },\n    \"display_price_property\": \"non_zero\",\n    \"taxonomy_topic\": \"\",\n    \"delivery_plan_script\": \"\",\n    \"location\": \"\",\n    \"category\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_category/IT Support\",\n      \"value\": \"IT Support\"\n    },\n    \"no_save_as_draft\": \"false\"\n  }\n}",
+    "audits": [
+      {
+        "fieldname": "last_login_time",
+        "reason": "",
+        "sys_id": "9246dde6c321321024163942b4013139",
+        "newvalue": "2025-12-04 07:17:08",
+        "sys_created_on": "2025-12-04 07:17:08",
+        "documentkey": "6816f79cc0a8016401c5a33be04be441",
+        "internal_checkpoint": "19ae838cd900000001",
+        "record_checkpoint": "75",
+        "tablename": "sys_user",
+        "user": "guest",
+        "oldvalue": "2025-12-04 07:17:00",
+        "sys_created_by": "guest"
+      }
+    ],
+    "execution_time": {
+      "start": "2025-12-04 07:17:07",
+      "end": "2025-12-04 07:17:13"
+    }
+  },
+  {
+    "tool_name": "create_catalog_item_variable",
+    "parameters": {
+      "catalog_item_id": "54361de6c321321024163942b401318e",
+      "name": "email_issue_type",
+      "type": "string",
+      "label": "Email Issue Type",
+      "mandatory": true,
+      "help_text": "Select the type of email issue you are experiencing",
+      "description": "The specific type of email problem the user is encountering",
+      "order": 100,
+      "default_value": "Cannot Send/Receive Emails"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Catalog item variable created successfully\",\n  \"variable_id\": \"ec56112ac321321024163942b401313b\",\n  \"details\": {\n    \"dynamic_ref_qual\": \"\",\n    \"rec_lookup_price\": \"\",\n    \"rec_price_if_checked\": \"0\",\n    \"display_title\": \"false\",\n    \"tooltip\": \"\",\n    \"show_help_on_load\": \"false\",\n    \"sys_updated_on\": \"2025-12-04 07:17:17\",\n    \"type\": \"6\",\n    \"published_ref\": \"\",\n    \"lookup_table\": \"\",\n    \"read_only\": \"false\",\n    \"record\": \"\",\n    \"sys_name\": \"Email Issue Type\",\n    \"sys_created_by\": \"admin\",\n    \"order\": \"100\",\n    \"map_to_field\": \"false\",\n    \"choice_direction\": \"down\",\n    \"delivery_plan\": \"\",\n    \"delete_roles\": \"\",\n    \"active\": \"true\",\n    \"dynamic_value_field\": \"\",\n    \"sys_update_name\": \"item_option_new_ec56112ac321321024163942b401313b\",\n    \"field\": \"\",\n    \"unique\": \"false\",\n    \"macroponent\": \"\",\n    \"variable_width\": \"\",\n    \"help_text\": \"Select the type of email issue you are experiencing\",\n    \"global\": \"false\",\n    \"mandatory\": \"true\",\n    \"sys_class_name\": \"item_option_new\",\n    \"dynamic_default_value\": \"\",\n    \"example_text\": \"\",\n    \"conversational_label\": \"\",\n    \"pricing_implications\": \"false\",\n    \"read_roles\": \"\",\n    \"sys_scope\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_scope/global\",\n      \"value\": \"global\"\n    },\n    \"visible_bundle\": \"true\",\n    \"create_roles\": \"\",\n    \"dynamic_value_dot_walk_path\": \"\",\n    \"table\": \"\",\n    \"mask_use_encryption\": \"false\",\n    \"include_none\": \"false\",\n    \"default_value\": \"Cannot Send/Receive Emails\",\n    \"price_if_checked\": \"0\",\n    \"help_tag\": \"More information\",\n    \"question_text\": \"Email Issue Type\",\n    \"sys_package\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_package/global\",\n      \"value\": \"global\"\n    },\n    \"cat_item\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_cat_item/54361de6c321321024163942b401318e\",\n      \"value\": \"54361de6c321321024163942b401318e\"\n    },\n    \"validate_regex\": \"\",\n    \"rich_text\": \"\",\n    \"record_producer_table\": \"\",\n    \"attributes\": \"\",\n    \"not_available_conversation\": \"false\",\n    \"lookup_unique\": \"false\",\n    \"reference_qual\": \"\",\n    \"default_html_value\": \"\",\n    \"instructions\": \"\",\n    \"lookup_label\": \"\",\n    \"choice_field\": \"\",\n    \"save_script\": \"/** This script is executed before the Record is generated\\r\\n* `current`- GlideRecord produced by Record Producer\\r\\n* Don't use `current.update()` or `current.insert()` as the record is generated by Record Producer\\r\\n* Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss\\r\\n* Avoid `current.setAbortAction()` and generate a separate record\\r\\n* Use `producer.var1` to access variables\\r\\n*/\",\n    \"ui_page\": \"\",\n    \"reference\": \"\",\n    \"sys_updated_by\": \"admin\",\n    \"lookup_value\": \"\",\n    \"sys_created_on\": \"2025-12-04 07:17:17\",\n    \"roles_to_use_also_request_for\": \"\",\n    \"mask_use_confirmation\": \"false\",\n    \"reference_qual_condition\": \"\",\n    \"read_script\": \"\",\n    \"visibility\": \"1\",\n    \"choice_table\": \"\",\n    \"name\": \"email_issue_type\",\n    \"sys_policy\": \"\",\n    \"hidden\": \"false\",\n    \"use_dynamic_default\": \"false\",\n    \"description\": \"The specific type of email problem the user is encountering\",\n    \"scale_min\": \"0\",\n    \"show_help\": \"false\",\n    \"visible_guide\": \"true\",\n    \"visible_standalone\": \"true\",\n    \"do_not_select_first\": \"false\",\n    \"sys_id\": \"ec56112ac321321024163942b401313b\",\n    \"variable_set\": \"\",\n    \"write_roles\": \"\",\n    \"variable_name\": \"\",\n    \"list_table\": \"\",\n    \"sp_widget\": \"\",\n    \"macro\": \"\",\n    \"use_reference_qualifier\": \"simple\",\n    \"sys_mod_count\": \"0\",\n    \"visible_summary\": \"true\",\n    \"lookup_price\": \"\",\n    \"post_insert_script\": \"\",\n    \"sys_tags\": \"\",\n    \"layout\": \"normal\",\n    \"enable_also_request_for\": \"false\",\n    \"summary_macro\": \"\",\n    \"scale_max\": \"5\",\n    \"category\": \"\",\n    \"topic_block\": \"\"\n  }\n}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:17:17",
+      "end": "2025-12-04 07:17:22"
+    }
+  },
+  {
+    "tool_name": "update_catalog_item_variable",
+    "parameters": {
+      "variable_id": "ec56112ac321321024163942b401313b",
+      "label": "What type of email issue are you experiencing?",
+      "mandatory": true,
+      "help_text": "Select the category that best describes your email problem. If you're unsure, choose the option that most closely matches your symptoms.",
+      "default_value": "Cannot Send/Receive Emails",
+      "description": "Categorizes the specific type of email problem to help route the request to the appropriate support team and provide faster resolution",
+      "order": 100
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Catalog item variable updated successfully\",\n  \"variable_id\": \"ec56112ac321321024163942b401313b\",\n  \"details\": {\n    \"dynamic_ref_qual\": \"\",\n    \"rec_lookup_price\": \"\",\n    \"rec_price_if_checked\": \"0\",\n    \"display_title\": \"false\",\n    \"tooltip\": \"\",\n    \"show_help_on_load\": \"false\",\n    \"sys_updated_on\": \"2025-12-04 07:17:28\",\n    \"type\": \"6\",\n    \"published_ref\": \"\",\n    \"lookup_table\": \"\",\n    \"read_only\": \"false\",\n    \"record\": \"\",\n    \"sys_name\": \"What type of email issue are you experiencing?\",\n    \"sys_created_by\": \"admin\",\n    \"order\": \"100\",\n    \"map_to_field\": \"false\",\n    \"choice_direction\": \"down\",\n    \"delivery_plan\": \"\",\n    \"delete_roles\": \"\",\n    \"active\": \"true\",\n    \"dynamic_value_field\": \"\",\n    \"sys_update_name\": \"item_option_new_ec56112ac321321024163942b401313b\",\n    \"field\": \"\",\n    \"unique\": \"false\",\n    \"macroponent\": \"\",\n    \"variable_width\": \"\",\n    \"help_text\": \"Select the category that best describes your email problem. If you're unsure, choose the option that most closely matches your symptoms.\",\n    \"global\": \"false\",\n    \"mandatory\": \"true\",\n    \"sys_class_name\": \"item_option_new\",\n    \"dynamic_default_value\": \"\",\n    \"example_text\": \"\",\n    \"conversational_label\": \"\",\n    \"pricing_implications\": \"false\",\n    \"read_roles\": \"\",\n    \"sys_scope\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_scope/global\",\n      \"value\": \"global\"\n    },\n    \"visible_bundle\": \"true\",\n    \"create_roles\": \"\",\n    \"dynamic_value_dot_walk_path\": \"\",\n    \"table\": \"\",\n    \"mask_use_encryption\": \"false\",\n    \"include_none\": \"false\",\n    \"default_value\": \"Cannot Send/Receive Emails\",\n    \"price_if_checked\": \"0\",\n    \"help_tag\": \"More information\",\n    \"question_text\": \"What type of email issue are you experiencing?\",\n    \"sys_package\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sys_package/global\",\n      \"value\": \"global\"\n    },\n    \"cat_item\": {\n      \"link\": \"https://dev185199.service-now.com/api/now/table/sc_cat_item/54361de6c321321024163942b401318e\",\n      \"value\": \"54361de6c321321024163942b401318e\"\n    },\n    \"validate_regex\": \"\",\n    \"rich_text\": \"\",\n    \"record_producer_table\": \"\",\n    \"attributes\": \"\",\n    \"not_available_conversation\": \"false\",\n    \"lookup_unique\": \"false\",\n    \"reference_qual\": \"\",\n    \"default_html_value\": \"\",\n    \"instructions\": \"\",\n    \"lookup_label\": \"\",\n    \"choice_field\": \"\",\n    \"save_script\": \"/** This script is executed before the Record is generated\\r\\n* `current`- GlideRecord produced by Record Producer\\r\\n* Don't use `current.update()` or `current.insert()` as the record is generated by Record Producer\\r\\n* Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss\\r\\n* Avoid `current.setAbortAction()` and generate a separate record\\r\\n* Use `producer.var1` to access variables\\r\\n*/\",\n    \"ui_page\": \"\",\n    \"reference\": \"\",\n    \"sys_updated_by\": \"admin\",\n    \"lookup_value\": \"\",\n    \"sys_created_on\": \"2025-12-04 07:17:17\",\n    \"roles_to_use_also_request_for\": \"\",\n    \"mask_use_confirmation\": \"false\",\n    \"reference_qual_condition\": \"\",\n    \"read_script\": \"\",\n    \"visibility\": \"1\",\n    \"choice_table\": \"\",\n    \"name\": \"email_issue_type\",\n    \"sys_policy\": \"\",\n    \"hidden\": \"false\",\n    \"use_dynamic_default\": \"false\",\n    \"description\": \"Categorizes the specific type of email problem to help route the request to the appropriate support team and provide faster resolution\",\n    \"scale_min\": \"0\",\n    \"show_help\": \"false\",\n    \"visible_guide\": \"true\",\n    \"visible_standalone\": \"true\",\n    \"do_not_select_first\": \"false\",\n    \"sys_id\": \"ec56112ac321321024163942b401313b\",\n    \"variable_set\": \"\",\n    \"write_roles\": \"\",\n    \"variable_name\": \"\",\n    \"list_table\": \"\",\n    \"sp_widget\": \"\",\n    \"macro\": \"\",\n    \"use_reference_qualifier\": \"simple\",\n    \"sys_mod_count\": \"1\",\n    \"visible_summary\": \"true\",\n    \"lookup_price\": \"\",\n    \"post_insert_script\": \"\",\n    \"sys_tags\": \"\",\n    \"layout\": \"normal\",\n    \"enable_also_request_for\": \"false\",\n    \"summary_macro\": \"\",\n    \"scale_max\": \"5\",\n    \"category\": \"\",\n    \"topic_block\": \"\"\n  }\n}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:17:28",
+      "end": "2025-12-04 07:17:33"
+    }
+  }
+]

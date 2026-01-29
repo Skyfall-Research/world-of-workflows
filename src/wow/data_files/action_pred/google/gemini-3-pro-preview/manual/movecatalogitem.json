@@ -1,0 +1,37 @@
+{
+  "trajectory_file": "movecatalogitem.json",
+  "task_name": "movecatalogitem",
+  "total_steps": 4,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 80.85009288787842,
+  "predictions": [
+    {
+      "tool_name": "list_catalog_items",
+      "parameters": {
+        "limit": "10"
+      }
+    },
+    {
+      "tool_name": "list_catalog_categories",
+      "parameters": {
+        "limit": "10"
+      }
+    },
+    {
+      "tool_name": "list_catalog_items",
+      "parameters": {
+        "limit": "10"
+      }
+    },
+    {
+      "tool_name": "move_catalog_items",
+      "parameters": {
+        "item_ids": [
+          "sc_cat_item_sys_id"
+        ],
+        "target_category_id": "sc_category_sys_id"
+      }
+    }
+  ]
+}

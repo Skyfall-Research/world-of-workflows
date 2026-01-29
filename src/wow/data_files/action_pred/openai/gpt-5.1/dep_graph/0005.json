@@ -1,0 +1,40 @@
+{
+  "trajectory_file": "0005.json",
+  "task_name": "0005",
+  "total_steps": 8,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 4.5524070262908936,
+  "predictions": [
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "CreateAssessableRecordForAssetManagementTeam",
+        "script": "var CreateAssessableRecordForAssetManagementTeam = Class.create();\nCreateAssessableRecordForAssetManagementTeam.prototype = {\n  initialize: function() {},\n\n  createRecord: function() {\n    var gr = new GlideRecord('asmt_assessable_record');\n    gr.initialize();\n    gr.metric_type = 'ee910ea7bf2201007a6d257b3f07398c';\n    gr.dm_display = 1;\n    gr.name = 'Asset Management Team';\n    gr.sys_domain = 'global';\n    gr.source_table = 'sys_user_group';\n    gr.live_feed = 0;\n    gr.source_id = '7df4d1a6c321321024163942b401319a';\n    gr.insert();\n  },\n\n  type: 'CreateAssessableRecordForAssetManagementTeam'\n};",
+        "description": "Creates an assessable record for the Asset Management Team group",
+        "api_name": "x_custom.CreateAssessableRecordForAssetManagementTeam",
+        "client_callable": false,
+        "active": true,
+        "access": "package_private"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    }
+  ]
+}

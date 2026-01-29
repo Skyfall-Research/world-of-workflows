@@ -1,0 +1,30 @@
+{
+  "trajectory_file": "0003.json",
+  "task_name": "0003",
+  "total_steps": 7,
+  "valid_state_diffs": 3,
+  "predicted_actions": 3,
+  "processing_time_seconds": 119.9641900062561,
+  "predictions": [
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "New Catalog Item",
+        "price": "0"
+      }
+    },
+    {
+      "tool_name": "list_catalog_items",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "sys_id": "79741966c321321024163942b40131d1",
+        "price": "25"
+      }
+    }
+  ]
+}

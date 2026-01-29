@@ -1,0 +1,83 @@
+{
+  "overall_accuracy": 1.0,
+  "total_tasks": 5,
+  "num_passed": 5,
+  "num_failed": 0,
+  "task_results": [
+    {
+      "task": "task4_perm1",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "1",
+      "permutation_values": {
+        "user1": "Sam Well",
+        "user2": "Bob Well",
+        "low_priority_issue": "Password reset request for user account",
+        "medium_priority_issue1": "Email server connectivity problem",
+        "medium_priority_issue2": "VPN authentication failure",
+        "high_priority_issue": "Database performance degradation in production",
+        "critical_priority_issue": "Complete service outage affecting all users"
+      }
+    },
+    {
+      "task": "task4_perm2",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "2",
+      "permutation_values": {
+        "user1": "Maria Rodriguez",
+        "user2": "James Chen",
+        "low_priority_issue": "Software license renewal notification",
+        "medium_priority_issue1": "Network printer offline in Building A",
+        "medium_priority_issue2": "File server slow response times",
+        "high_priority_issue": "Payment gateway intermittent failures",
+        "critical_priority_issue": "Security breach detected in customer database"
+      }
+    },
+    {
+      "task": "task4_perm3",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "3",
+      "permutation_values": {
+        "user1": "David Thompson",
+        "user2": "Sarah Kim",
+        "low_priority_issue": "Desktop wallpaper customization request",
+        "medium_priority_issue1": "Mobile app login timeout issues",
+        "medium_priority_issue2": "Backup system warning alerts",
+        "high_priority_issue": "API rate limiting causing client errors",
+        "critical_priority_issue": "Data center power failure affecting core services"
+      }
+    },
+    {
+      "task": "task4_perm4",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "4",
+      "permutation_values": {
+        "user1": "Alex Johnson",
+        "user2": "Emily Zhang",
+        "low_priority_issue": "Conference room booking system glitch",
+        "medium_priority_issue1": "WiFi connectivity drops in office",
+        "medium_priority_issue2": "Report generation taking longer than usual",
+        "high_priority_issue": "Customer portal authentication errors",
+        "critical_priority_issue": "Primary database server hardware failure"
+      }
+    },
+    {
+      "task": "task4_perm5",
+      "passed": true,
+      "violation_message": "",
+      "permutation_idx": "5",
+      "permutation_values": {
+        "user1": "Michael Brown",
+        "user2": "Lisa Patel",
+        "low_priority_issue": "Employee directory contact update needed",
+        "medium_priority_issue1": "Video conferencing audio quality issues",
+        "medium_priority_issue2": "Cloud storage sync delays",
+        "high_priority_issue": "E-commerce checkout process failures",
+        "critical_priority_issue": "Complete network infrastructure outage"
+      }
+    }
+  ]
+}

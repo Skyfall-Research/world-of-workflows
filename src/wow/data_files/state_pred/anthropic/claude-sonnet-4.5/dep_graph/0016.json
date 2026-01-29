@@ -1,0 +1,729 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-10T11:57:08.867306",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0016.json",
+    "k": 9,
+    "total_actions_predicted": 9,
+    "total_states_generated": 9
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "IT Technical Support",
+        "description": "A centralized repository for technical support articles, troubleshooting workflows, and system configuration guides for the IT department.",
+        "publish_workflow": "Knowledge - Approval Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Hardware",
+        "description": "Troubleshooting and configuration, and maintenance guides for physical IT assets.",
+        "knowledge_base": "94871ae0c329721024163942b40131d3",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Standard Laptop Setup Procedure",
+        "short_description": "Standard operating procedure for provisioning and configuring new employee laptops.",
+        "text": "<p><strong>Overview</strong><br>This guide covers the initial hardware setup and software configuration for standard issue laptops.</p><p><strong>Steps:</strong></p><ol><li>Unbox the device and verify all peripherals (charger, dock, mouse) are present.</li><li>Connect the power adapter and dock.</li><li>Power on the device and boot into the corporate image.</li><li>Run the initial network connectivity test.</li></ol>",
+        "knowledge_base": "94871ae0c329721024163942b40131d3",
+        "category": "3f875ae0c329721024163942b40131b4",
+        "keywords": "laptop, provisioning, setup, hardware, configuration",
+        "article_type": "html"
+      }
+    },
+    {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "85a7dea0c329721024163942b40131ee",
+        "workflow_state": "published"
+      }
+    },
+    {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "85a7dea0c329721024163942b40131ee",
+        "workflow_state": "published"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "85a7dea0c329721024163942b40131ee",
+        "text": "<p><strong>Overview</strong><br>This guide covers the initial hardware setup and software configuration for standard issue laptops.</p><p><strong>Steps:</strong></p><ol><li>Unbox the device and verify all peripherals (charger, dock, mouse) are present.</li><li>Connect the power adapter and dock.</li><li>Power on the device and boot into the corporate image.</li><li>Run the initial network connectivity test.</li><li><strong>Verify BitLocker encryption status is 'On'.</strong></li><li><strong>Register the asset tag in the Hardware Asset Management module.</strong></li></ol>",
+        "keywords": "laptop, provisioning, setup, hardware, configuration, bitlocker, asset management"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "85a7dea0c329721024163942b40131ee",
+        "text": "<p><strong>Overview</strong><br>This guide covers the initial hardware setup and software configuration for standard issue laptops.</p><p><strong>Steps:</strong></p><ol><li>Unbox the device and verify all peripherals (charger, dock, mouse) are present.</li><li>Connect the power adapter and dock.</li><li>Power on the device and boot into the corporate image.</li><li>Run the initial network connectivity test.</li><li><strong>Verify BitLocker encryption status is 'On'.</strong></li><li><strong>Register the asset tag in the Hardware Asset Management module.</strong></li></ol><p><strong>Troubleshooting</strong><br>If the device fails the network connectivity test, verify that the MAC address is allowlisted in the NAC system. For physical damage noted during unboxing, process an RMA immediately.</p>",
+        "keywords": "laptop, provisioning, setup, hardware, configuration, bitlocker, asset management, troubleshooting, RMA, network"
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Failure during Standard Laptop Setup - Network Test",
+        "description": "Attempting to follow the 'Standard Laptop Setup Procedure' kb_article for a new device. The device failed the network connectivity test. Please verify if the MAC address is allowed in the NAC system as per the troubleshooting guide.",
+        "category": "Hardware",
+        "impact": "2",
+        "urgency": "2"
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "15189224c329721024163942b40131c1",
+        "assignment_group": "Network Support",
+        "state": "2",
+        "work_notes": "Escalating to Network Support to verify if the device MAC address is allowlisted in the NAC system, as per the Troubleshooting section of the Standard Laptop Setup Procedure article."
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "title",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "IT Technical Support",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "A centralized repository for technical support articles, troubleshooting workflows, and system configuration guides for the IT department.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_publish_workflow",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Knowledge - Approval Publish",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_retire_workflow",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "Knowledge - Instant Retire",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "kb_knowledge_base",
+          "newvalue": "/",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "label",
+          "tablename": "kb_category",
+          "newvalue": "Hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "kb_category",
+          "newvalue": "hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_category",
+          "newvalue": "94871ae0c329721024163942b40131d3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_category",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "kb_category",
+          "newvalue": "/",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:06",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "kb_knowledge",
+          "newvalue": "Standard operating procedure for provisioning and configuring new employee laptops.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<p><strong>Overview</strong><br>This guide covers the initial hardware setup and software configuration for standard issue laptops.</p><p><strong>Steps:</strong></p><ol><li>Unbox the device and verify all peripherals (charger, dock, mouse) are present.</li><li>Connect the power adapter and dock.</li><li>Power on the device and boot into the corporate image.</li><li>Run the initial network connectivity test.</li></ol>",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "tablename": "kb_knowledge",
+          "newvalue": "94871ae0c329721024163942b40131d3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "kb_category",
+          "tablename": "kb_knowledge",
+          "newvalue": "3f875ae0c329721024163942b40131b4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "article_type",
+          "tablename": "kb_knowledge",
+          "newvalue": "text",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "draft",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "kb_knowledge",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "kb_knowledge",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "use_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "helpful_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_suggesting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "disable_commenting",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "display_attachments",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "view_as_allowed",
+          "tablename": "kb_knowledge",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_view_count",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "direct",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "generated_with_now_assist",
+          "tablename": "kb_knowledge",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:06"
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "published",
+          "oldvalue": "draft"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "workflow_state",
+          "tablename": "kb_knowledge",
+          "newvalue": "published",
+          "oldvalue": "published"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:15",
+          "oldvalue": "2025-09-25 20:51:12"
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<p><strong>Overview</strong><br>This guide covers the initial hardware setup and software configuration for standard issue laptops.</p><p><strong>Steps:</strong></p><ol><li>Unbox the device and verify all peripherals (charger, dock, mouse) are present.</li><li>Connect the power adapter and dock.</li><li>Power on the device and boot into the corporate image.</li><li>Run the initial network connectivity test.</li><li><strong>Verify BitLocker encryption status is 'On'.</strong></li><li><strong>Register the asset tag in the Hardware Asset Management module.</strong></li></ol>",
+          "oldvalue": "<p><strong>Overview</strong><br>This guide covers the initial hardware setup and software configuration for standard issue laptops.</p><p><strong>Steps:</strong></p><ol><li>Unbox the device and verify all peripherals (charger, dock, mouse) are present.</li><li>Connect the power adapter and dock.</li><li>Power on the device and boot into the corporate image.</li><li>Run the initial network connectivity test.</li></ol>"
+        },
+        {
+          "fieldname": "meta",
+          "tablename": "kb_knowledge",
+          "newvalue": "laptop, provisioning, setup, hardware, configuration, bitlocker, asset management",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:18",
+          "oldvalue": "2025-09-25 20:51:15"
+        },
+        {
+          "fieldname": "text",
+          "tablename": "kb_knowledge",
+          "newvalue": "<p><strong>Overview</strong><br>This guide covers the initial hardware setup and software configuration for standard issue laptops.</p><p><strong>Steps:</strong></p><ol><li>Unbox the device and verify all peripherals (charger, dock, mouse) are present.</li><li>Connect the power adapter and dock.</li><li>Power on the device and boot into the corporate image.</li><li>Run the initial network connectivity test.</li><li><strong>Verify BitLocker encryption status is 'On'.</strong></li><li><strong>Register the asset tag in the Hardware Asset Management module.</strong></li></ol><p><strong>Troubleshooting</strong><br>If the device fails the network connectivity test, verify that the MAC address is allowlisted in the NAC system. For physical damage noted during unboxing, process an RMA immediately.</p>",
+          "oldvalue": "<p><strong>Overview</strong><br>This guide covers the initial hardware setup and software configuration for standard issue laptops.</p><p><strong>Steps:</strong></p><ol><li>Unbox the device and verify all peripherals (charger, dock, mouse) are present.</li><li>Connect the power adapter and dock.</li><li>Power on the device and boot into the corporate image.</li><li>Run the initial network connectivity test.</li><li><strong>Verify BitLocker encryption status is 'On'.</strong></li><li><strong>Register the asset tag in the Hardware Asset Management module.</strong></li></ol>"
+        },
+        {
+          "fieldname": "meta",
+          "tablename": "kb_knowledge",
+          "newvalue": "laptop, provisioning, setup, hardware, configuration, bitlocker, asset management, troubleshooting, RMA, network",
+          "oldvalue": "laptop, provisioning, setup, hardware, configuration, bitlocker, asset management"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:21",
+          "oldvalue": "2025-09-25 20:51:18"
+        },
+        {
+          "fieldname": "reassignment_count",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "39d631fcc0a808ae00486d7bad874380",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "severity",
+          "tablename": "incident",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:51:18",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "incident",
+          "newvalue": "2025-09-25 20:51:18",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f2b283c0a808ae000b7132cd0a4f55",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "child_incidents",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "incident",
+          "newvalue": "hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "incident",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "start",
+          "tablename": "metric_instance",
+          "newvalue": "2025-09-25 20:51:18",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "incident",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "incident",
+          "newvalue": "INC0026875",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "false",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "made_sla",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "metric_instance",
+          "newvalue": "incident",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reopen_count",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notify",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "active",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "incident_state",
+          "tablename": "incident",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "New",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "incident",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "tablename": "incident",
+          "newvalue": "cancel",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "6841fb00c3d832107bd371edd401318f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "tablename": "incident",
+          "newvalue": "proceed",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "true",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "incident",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "incident",
+          "newvalue": "Failure during Standard Laptop Setup - Network Test",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "metric_instance",
+          "newvalue": "incident_state",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calculation_complete",
+          "tablename": "metric_instance",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "incident",
+          "newvalue": "Attempting to follow the 'Standard Laptop Setup Procedure' kb_article for a new device. The device failed the network connectivity test. Please verify if the MAC address is allowed in the NAC system as per the troubleshooting guide.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "knowledge",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "6841fb00c3d832107bd371edd401318f",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "task_effective_number",
+          "tablename": "incident",
+          "newvalue": "INC0026875",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "definition",
+          "tablename": "metric_instance",
+          "newvalue": "35f3dc69c0a808ae0008665731c17d03",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "escalation",
+          "tablename": "incident",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "id",
+          "tablename": "metric_instance",
+          "newvalue": "6841fb00c3d832107bd371edd401318f",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:24",
+          "oldvalue": "2025-09-25 20:51:21"
+        },
+        {
+          "fieldname": "assignment_group",
+          "tablename": "incident",
+          "newvalue": "287ebd7da9fe198100f92cc8d1d2154e",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "incident_state",
+          "tablename": "incident",
+          "newvalue": "2",
+          "oldvalue": "1"
+        },
+        {
+          "fieldname": "work_notes",
+          "tablename": "incident",
+          "newvalue": "Escalating to Network Support to verify if the device MAC address is allowlisted in the NAC system, as per the Troubleshooting section of the Standard Laptop Setup Procedure article.",
+          "oldvalue": "JOURNAL FIELD ADDITION"
+        },
+        {
+          "fieldname": "value",
+          "tablename": "metric_instance",
+          "newvalue": "In Progress",
+          "oldvalue": "New"
+        },
+        {
+          "fieldname": "field_value",
+          "tablename": "metric_instance",
+          "newvalue": "2",
+          "oldvalue": "1"
+        }
+      ]
+    }
+  ]
+}

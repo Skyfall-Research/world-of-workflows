@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "deleted_records": {
+    "60a9391283e9f2508f2298c6feaad330": "group membership 5ee74940b70022108d4406dd1e11a918 for user George Hack",
+    "bba9791283e9f2508f2298c6feaad38a": "group membership 77a9791283e9f2508f2298c6feaad33f for user George Hack",
+    "6b69f55e83a9f2508f2298c6feaad3f0": "user George Hack",
+    "1999b51283e9f2508f2298c6feaad3a7": "group membership 5ee74940b70022108d4406dd1e11a918 for user Henry Jackson",
+    "82c93d1283e9f2508f2298c6feaad39f": "group membership 77a9791283e9f2508f2298c6feaad33f for user Henry Jackson",
+    "f679b11283e9f2508f2298c6feaad395": "user Henry Jackson",
+    "77a9791283e9f2508f2298c6feaad33f": "group service admin group"
+  }
+}

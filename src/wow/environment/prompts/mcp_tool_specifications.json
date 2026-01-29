@@ -1,0 +1,6934 @@
+{
+  "tool_specifications": [
+    {
+      "name": "list_tool_packages",
+      "description": "Lists available tool packages and the currently loaded one.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "random_string": {
+            "type": "string",
+            "description": "Dummy parameter for no-parameter tools"
+          }
+        },
+        "required": [
+          "random_string"
+        ]
+      }
+    },
+    {
+      "name": "create_incident",
+      "description": "Create a new incident in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating an incident.",
+        "properties": {
+          "short_description": {
+            "description": "Short description of the incident",
+            "title": "Short Description",
+            "type": "string"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Detailed description of the incident",
+            "title": "Description"
+          },
+          "caller_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User who reported the incident",
+            "title": "Caller Id"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Category of the incident",
+            "title": "Category"
+          },
+          "subcategory": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Subcategory of the incident",
+            "title": "Subcategory"
+          },
+          "impact": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Impact of the incident",
+            "title": "Impact"
+          },
+          "urgency": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Urgency of the incident",
+            "title": "Urgency"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User assigned to the incident",
+            "title": "Assigned To"
+          },
+          "assignment_group": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Group assigned to the incident",
+            "title": "Assignment Group"
+          },
+          "fields": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Dictionary of other field names and corresponding values to set for the POST request.",
+            "title": "Fields"
+          }
+        },
+        "required": [
+          "short_description"
+        ],
+        "title": "CreateIncidentParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_incident_by_number",
+      "description": "Get an incident by its number in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for fetching an incident by its number.",
+        "properties": {
+          "incident_number": {
+            "description": "The number of the incident to fetch",
+            "title": "Incident Number",
+            "type": "string"
+          }
+        },
+        "required": [
+          "incident_number"
+        ],
+        "title": "GetIncidentByNumberParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_priority_lookup_rules",
+      "description": "Get the priority lookup rules for an incident or problem in ServiceNow. This is used to determine the combination of urgency and impact values to set the priority of the incident or problem.",
+      "inputSchema": {
+        "description": "Parameters for getting the priority lookup.",
+        "properties": {
+          "priority": {
+            "description": "Priority to get the lookup rule for. Priority values are between 1 and 5 inclusive.",
+            "title": "Priority",
+            "type": "string"
+          }
+        },
+        "required": [
+          "priority"
+        ],
+        "title": "GetPriorityLookupRulesParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_incident",
+      "description": "Update an existing incident in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating an incident.",
+        "properties": {
+          "incident_id": {
+            "description": "Incident ID or sys_id",
+            "title": "Incident Id",
+            "type": "string"
+          },
+          "short_description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Short description of the incident",
+            "title": "Short Description"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Detailed description of the incident",
+            "title": "Description"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "State of the incident",
+            "title": "State"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Category of the incident",
+            "title": "Category"
+          },
+          "subcategory": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Subcategory of the incident",
+            "title": "Subcategory"
+          },
+          "impact": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Impact of the incident",
+            "title": "Impact"
+          },
+          "urgency": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Urgency of the incident",
+            "title": "Urgency"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User assigned to the incident",
+            "title": "Assigned To"
+          },
+          "assignment_group": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Group assigned to the incident",
+            "title": "Assignment Group"
+          },
+          "work_notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Work notes to add to the incident",
+            "title": "Work Notes"
+          },
+          "close_notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Close notes to add to the incident",
+            "title": "Close Notes"
+          },
+          "close_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Close code for the incident",
+            "title": "Close Code"
+          },
+          "unassign_user": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Whether to unassign the user from the incident",
+            "title": "Unassign User"
+          }
+        },
+        "required": [
+          "incident_id"
+        ],
+        "title": "UpdateIncidentParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "add_comment",
+      "description": "Add a comment to an incident in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for adding a comment to an incident.",
+        "properties": {
+          "incident_id": {
+            "description": "Incident ID or sys_id",
+            "title": "Incident Id",
+            "type": "string"
+          },
+          "comment": {
+            "description": "Comment to add to the incident",
+            "title": "Comment",
+            "type": "string"
+          },
+          "is_work_note": {
+            "default": false,
+            "description": "Whether the comment is a work note",
+            "title": "Is Work Note",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "incident_id",
+          "comment"
+        ],
+        "title": "AddCommentParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "resolve_incident",
+      "description": "Resolve an incident in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for resolving an incident.",
+        "properties": {
+          "incident_id": {
+            "description": "Incident ID or sys_id",
+            "title": "Incident Id",
+            "type": "string"
+          },
+          "resolution_code": {
+            "description": "Resolution code for the incident",
+            "title": "Resolution Code",
+            "type": "string"
+          },
+          "resolution_notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Resolution notes/comment for the incident",
+            "title": "Resolution Notes"
+          }
+        },
+        "required": [
+          "incident_id",
+          "resolution_code"
+        ],
+        "title": "ResolveIncidentParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_incidents",
+      "description": "List incidents from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing incidents.",
+        "properties": {
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of incidents to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by incident state",
+            "title": "State"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by assigned user",
+            "title": "Assigned To"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by category",
+            "title": "Category"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by short description using LIKE matching. The query entered here will be checked against the short description of the incident. Contains information like incident hashtag and more",
+            "title": "Query"
+          },
+          "number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by incident number. This must not contain any special characters like #. This is not the same as incident hashtag",
+            "title": "Number"
+          }
+        },
+        "title": "ListIncidentsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_catalog_items",
+      "description": "List service catalog items.",
+      "inputSchema": {
+        "description": "Parameters for listing service catalog items.",
+        "properties": {
+          "item_ids": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "List of catalog item IDs to return",
+            "title": "Item Ids"
+          },
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of catalog items to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by category",
+            "title": "Category"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Search query for catalog items",
+            "title": "Query"
+          },
+          "active": {
+            "default": true,
+            "description": "Whether to only return active catalog items",
+            "title": "Active",
+            "type": "boolean"
+          }
+        },
+        "title": "ListCatalogItemsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_catalog_item",
+      "description": "Create a new service catalog item.",
+      "inputSchema": {
+        "description": "Parameters for creating a service catalog item.",
+        "properties": {
+          "name": {
+            "description": "Name of the catalog item",
+            "title": "Name",
+            "type": "string"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Category of the catalog item",
+            "title": "Category"
+          },
+          "active": {
+            "default": true,
+            "description": "Whether the catalog item is active",
+            "title": "Active",
+            "type": "boolean"
+          },
+          "order": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Order of the catalog item",
+            "title": "Order"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the catalog item",
+            "title": "Description"
+          },
+          "price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Price of the catalog item",
+            "title": "Price"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "title": "CreateCatalogItemParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_catalog_item",
+      "description": "Get a specific service catalog item.",
+      "inputSchema": {
+        "description": "Parameters for getting a specific service catalog item.",
+        "properties": {
+          "item_id": {
+            "description": "Catalog item ID or sys_id",
+            "title": "Item Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "item_id"
+        ],
+        "title": "GetCatalogItemParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_catalog_categories",
+      "description": "List service catalog categories.",
+      "inputSchema": {
+        "description": "Parameters for listing service catalog categories.",
+        "properties": {
+          "category_ids": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "List of catalog category sys_ids to return if provided.",
+            "title": "Category Ids"
+          },
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of categories to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Search query for categories",
+            "title": "Query"
+          },
+          "active": {
+            "default": true,
+            "description": "Whether to only return active categories",
+            "title": "Active",
+            "type": "boolean"
+          }
+        },
+        "title": "ListCatalogCategoriesParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_catalog_category",
+      "description": "Create a new service catalog category.",
+      "inputSchema": {
+        "description": "Parameters for creating a new service catalog category.",
+        "properties": {
+          "title": {
+            "description": "Title of the category",
+            "title": "Title",
+            "type": "string"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the category",
+            "title": "Description"
+          },
+          "parent": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Parent category sys_id",
+            "title": "Parent"
+          },
+          "icon": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Icon for the category",
+            "title": "Icon"
+          },
+          "active": {
+            "default": true,
+            "description": "Whether the category is active",
+            "title": "Active",
+            "type": "boolean"
+          },
+          "order": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Order of the category",
+            "title": "Order"
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "title": "CreateCatalogCategoryParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "delete_catalog_category",
+      "description": "Delete an existing service catalog category.",
+      "inputSchema": {
+        "description": "Parameters for deleting a service catalog category.",
+        "properties": {
+          "category_id": {
+            "description": "Category ID or sys_id",
+            "title": "Category Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "category_id"
+        ],
+        "title": "DeleteCatalogCategoryParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_catalog_category",
+      "description": "Update an existing service catalog category.",
+      "inputSchema": {
+        "description": "Parameters for updating a service catalog category.",
+        "properties": {
+          "category_id": {
+            "description": "Category ID or sys_id",
+            "title": "Category Id",
+            "type": "string"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Title of the category",
+            "title": "Title"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the category",
+            "title": "Description"
+          },
+          "parent": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Parent category sys_id",
+            "title": "Parent"
+          },
+          "icon": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Icon for the category",
+            "title": "Icon"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Whether the category is active",
+            "title": "Active"
+          },
+          "order": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Order of the category",
+            "title": "Order"
+          }
+        },
+        "required": [
+          "category_id"
+        ],
+        "title": "UpdateCatalogCategoryParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "move_catalog_items",
+      "description": "Move catalog items to a different category.",
+      "inputSchema": {
+        "description": "Parameters for moving catalog items between categories.",
+        "properties": {
+          "item_ids": {
+            "description": "List of catalog item IDs to move",
+            "items": {
+              "type": "string"
+            },
+            "title": "Item Ids",
+            "type": "array"
+          },
+          "target_category_id": {
+            "description": "Target category ID to move items to",
+            "title": "Target Category Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "item_ids",
+          "target_category_id"
+        ],
+        "title": "MoveCatalogItemsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_optimization_recommendations",
+      "description": "Get optimization recommendations for the service catalog.",
+      "inputSchema": {
+        "description": "Parameters for getting optimization recommendations.",
+        "properties": {
+          "recommendation_types": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Recommendation Types",
+            "type": "array"
+          },
+          "category_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Category Id"
+          }
+        },
+        "required": [
+          "recommendation_types"
+        ],
+        "title": "OptimizationRecommendationsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_catalog_item",
+      "description": "Update a service catalog item.",
+      "inputSchema": {
+        "description": "Parameters for updating a catalog item.",
+        "properties": {
+          "item_id": {
+            "title": "Item Id",
+            "type": "string"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Name"
+          },
+          "short_description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Short Description"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Description"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Category"
+          },
+          "price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Price"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Active"
+          },
+          "order": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Order"
+          }
+        },
+        "required": [
+          "item_id"
+        ],
+        "title": "UpdateCatalogItemParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_catalog_item_variable",
+      "description": "Create a new catalog item variable",
+      "inputSchema": {
+        "description": "Parameters for creating a catalog item variable.",
+        "properties": {
+          "catalog_item_id": {
+            "description": "The sys_id of the catalog item",
+            "title": "Catalog Item Id",
+            "type": "string"
+          },
+          "name": {
+            "description": "The name of the variable (internal name)",
+            "title": "Name",
+            "type": "string"
+          },
+          "type": {
+            "description": "The type of variable (e.g., string, integer, boolean, reference)",
+            "title": "Type",
+            "type": "string"
+          },
+          "label": {
+            "description": "The display label for the variable",
+            "title": "Label",
+            "type": "string"
+          },
+          "mandatory": {
+            "default": false,
+            "description": "Whether the variable is required",
+            "title": "Mandatory",
+            "type": "boolean"
+          },
+          "help_text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Help text to display with the variable",
+            "title": "Help Text"
+          },
+          "default_value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Default value for the variable",
+            "title": "Default Value"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the variable",
+            "title": "Description"
+          },
+          "order": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Display order of the variable",
+            "title": "Order"
+          },
+          "reference_table": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "For reference fields, the table to reference",
+            "title": "Reference Table"
+          },
+          "reference_qualifier": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "For reference fields, the query to filter reference options",
+            "title": "Reference Qualifier"
+          },
+          "max_length": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Maximum length for string fields",
+            "title": "Max Length"
+          },
+          "min": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Minimum value for numeric fields",
+            "title": "Min"
+          },
+          "max": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Maximum value for numeric fields",
+            "title": "Max"
+          }
+        },
+        "required": [
+          "catalog_item_id",
+          "name",
+          "type",
+          "label"
+        ],
+        "title": "CreateCatalogItemVariableParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_catalog_item_variables",
+      "description": "List catalog item variables",
+      "inputSchema": {
+        "description": "Parameters for listing catalog item variables.",
+        "properties": {
+          "catalog_item_id": {
+            "description": "The sys_id of the catalog item",
+            "title": "Catalog Item Id",
+            "type": "string"
+          },
+          "include_details": {
+            "default": true,
+            "description": "Whether to include detailed information about each variable",
+            "title": "Include Details",
+            "type": "boolean"
+          },
+          "limit": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Maximum number of variables to return",
+            "title": "Limit"
+          },
+          "offset": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Offset for pagination",
+            "title": "Offset"
+          }
+        },
+        "required": [
+          "catalog_item_id"
+        ],
+        "title": "ListCatalogItemVariablesParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_catalog_item_variable",
+      "description": "Update a catalog item variable",
+      "inputSchema": {
+        "description": "Parameters for updating a catalog item variable.",
+        "properties": {
+          "variable_id": {
+            "description": "The sys_id of the variable to update",
+            "title": "Variable Id",
+            "type": "string"
+          },
+          "label": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "The display label for the variable",
+            "title": "Label"
+          },
+          "mandatory": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Whether the variable is required",
+            "title": "Mandatory"
+          },
+          "help_text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Help text to display with the variable",
+            "title": "Help Text"
+          },
+          "default_value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Default value for the variable",
+            "title": "Default Value"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the variable",
+            "title": "Description"
+          },
+          "order": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Display order of the variable",
+            "title": "Order"
+          },
+          "reference_qualifier": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "For reference fields, the query to filter reference options",
+            "title": "Reference Qualifier"
+          },
+          "max_length": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Maximum length for string fields",
+            "title": "Max Length"
+          },
+          "min": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Minimum value for numeric fields",
+            "title": "Min"
+          },
+          "max": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Maximum value for numeric fields",
+            "title": "Max"
+          }
+        },
+        "required": [
+          "variable_id"
+        ],
+        "title": "UpdateCatalogItemVariableParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "order_catalog_item",
+      "description": "Order a catalog item",
+      "inputSchema": {
+        "description": "Parameters for ordering a service catalog item.",
+        "properties": {
+          "item": {
+            "description": "Name or sys_id of the catalog item to order. sys_id is preferred but if you don't have it, you can use the name of the item.",
+            "title": "Item",
+            "type": "string"
+          },
+          "quantity": {
+            "description": "Quantity of the catalog item to order",
+            "title": "Quantity",
+            "type": "string"
+          },
+          "requested_for": {
+            "default": "",
+            "description": "Name or sys_id of the person requesting the item. sys_id is preferred.",
+            "title": "Requested For",
+            "type": "string"
+          }
+        },
+        "required": [
+          "item",
+          "quantity"
+        ],
+        "title": "OrderCatalogItemParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_sc_request_priority",
+      "description": "Change the priority of a service catalog request",
+      "inputSchema": {
+        "description": "Parameters for changing the priority of a change request.",
+        "properties": {
+          "sc_request_sys_id": {
+            "description": "The sys_id of the service catalog request to be changed",
+            "title": "Sc Request Sys Id",
+            "type": "string"
+          },
+          "priority": {
+            "description": "The priority to set for the service catalog request",
+            "title": "Priority",
+            "type": "string"
+          }
+        },
+        "required": [
+          "sc_request_sys_id",
+          "priority"
+        ],
+        "title": "ChangeRequestItemPriorityParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_change_request",
+      "description": "Create a new change request in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating a change request.",
+        "properties": {
+          "short_description": {
+            "description": "Short description of the change request",
+            "title": "Short Description",
+            "type": "string"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Detailed description of the change request",
+            "title": "Description"
+          },
+          "type": {
+            "description": "Type of change (normal, standard, emergency)",
+            "title": "Type",
+            "type": "string"
+          },
+          "risk": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Risk level of the change",
+            "title": "Risk"
+          },
+          "impact": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Impact of the change",
+            "title": "Impact"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Category of the change",
+            "title": "Category"
+          },
+          "requested_by": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User who requested the change",
+            "title": "Requested By"
+          },
+          "assignment_group": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Group assigned to the change",
+            "title": "Assignment Group"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Sys id of User assigned to the change",
+            "title": "Assigned To"
+          },
+          "start_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Planned start date (YYYY-MM-DD HH:MM:SS)",
+            "title": "Start Date"
+          },
+          "end_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Planned end date (YYYY-MM-DD HH:MM:SS)",
+            "title": "End Date"
+          },
+          "fields": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Dictionary of other field names and corresponding values to set for the POST request. Example: {'priority': '1'}",
+            "title": "Fields"
+          }
+        },
+        "required": [
+          "short_description",
+          "type"
+        ],
+        "title": "CreateChangeRequestParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_change_request",
+      "description": "Update an existing change request in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating a change request.",
+        "properties": {
+          "change_id": {
+            "description": "Change request ID or sys_id",
+            "title": "Change Id",
+            "type": "string"
+          },
+          "short_description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Short description of the change request",
+            "title": "Short Description"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Detailed description of the change request",
+            "title": "Description"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "State of the change request",
+            "title": "State"
+          },
+          "risk": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Risk level of the change",
+            "title": "Risk"
+          },
+          "impact": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Impact of the change",
+            "title": "Impact"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Category of the change",
+            "title": "Category"
+          },
+          "assignment_group": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Group assigned to the change",
+            "title": "Assignment Group"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Sys id of User assigned to the change",
+            "title": "Assigned To"
+          },
+          "start_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Planned start date (YYYY-MM-DD HH:MM:SS)",
+            "title": "Start Date"
+          },
+          "end_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Planned end date (YYYY-MM-DD HH:MM:SS)",
+            "title": "End Date"
+          },
+          "work_notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Work notes to add to the change request",
+            "title": "Work Notes"
+          }
+        },
+        "required": [
+          "change_id"
+        ],
+        "title": "UpdateChangeRequestParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_change_requests",
+      "description": "List change requests from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing change requests.",
+        "properties": {
+          "limit": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": 10,
+            "description": "Maximum number of records to return",
+            "title": "Limit"
+          },
+          "offset": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": 0,
+            "description": "Offset to start from",
+            "title": "Offset"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by state",
+            "title": "State"
+          },
+          "type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by type (normal, standard, emergency)",
+            "title": "Type"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by category",
+            "title": "Category"
+          },
+          "assignment_group": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by assignment group",
+            "title": "Assignment Group"
+          },
+          "timeframe": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by timeframe (upcoming, in-progress, completed)",
+            "title": "Timeframe"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Additional query string",
+            "title": "Query"
+          }
+        },
+        "title": "ListChangeRequestsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_change_request_details",
+      "description": "Get detailed information about a specific change request",
+      "inputSchema": {
+        "description": "Parameters for getting change request details.",
+        "properties": {
+          "change_id": {
+            "description": "Change request ID or sys_id",
+            "title": "Change Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "change_id"
+        ],
+        "title": "GetChangeRequestDetailsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "add_change_task",
+      "description": "Add a task to a change request",
+      "inputSchema": {
+        "description": "Parameters for adding a task to a change request.",
+        "properties": {
+          "change_id": {
+            "description": "Change request ID or sys_id",
+            "title": "Change Id",
+            "type": "string"
+          },
+          "short_description": {
+            "description": "Short description of the task",
+            "title": "Short Description",
+            "type": "string"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Detailed description of the task",
+            "title": "Description"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User assigned to the task",
+            "title": "Assigned To"
+          },
+          "planned_start_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Planned start date (YYYY-MM-DD HH:MM:SS)",
+            "title": "Planned Start Date"
+          },
+          "planned_end_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Planned end date (YYYY-MM-DD HH:MM:SS)",
+            "title": "Planned End Date"
+          }
+        },
+        "required": [
+          "change_id",
+          "short_description"
+        ],
+        "title": "AddChangeTaskParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_change_for_approval",
+      "description": "Submit a change request for approval",
+      "inputSchema": {
+        "description": "Parameters for submitting a change request for approval.",
+        "properties": {
+          "change_id": {
+            "description": "Change request ID or sys_id",
+            "title": "Change Id",
+            "type": "string"
+          },
+          "approval_comments": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Comments for the approval request",
+            "title": "Approval Comments"
+          }
+        },
+        "required": [
+          "change_id"
+        ],
+        "title": "SubmitChangeForApprovalParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "approve_change",
+      "description": "Approve a change request",
+      "inputSchema": {
+        "description": "Parameters for approving a change request.",
+        "properties": {
+          "change_id": {
+            "description": "Change request ID or sys_id",
+            "title": "Change Id",
+            "type": "string"
+          },
+          "approver_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "ID of the approver",
+            "title": "Approver Id"
+          },
+          "approval_comments": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Comments for the approval",
+            "title": "Approval Comments"
+          }
+        },
+        "required": [
+          "change_id"
+        ],
+        "title": "ApproveChangeParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "reject_change",
+      "description": "Reject a change request",
+      "inputSchema": {
+        "description": "Parameters for rejecting a change request.",
+        "properties": {
+          "change_id": {
+            "description": "Change request ID or sys_id",
+            "title": "Change Id",
+            "type": "string"
+          },
+          "approver_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "ID of the approver",
+            "title": "Approver Id"
+          },
+          "rejection_reason": {
+            "description": "Reason for rejection",
+            "title": "Rejection Reason",
+            "type": "string"
+          }
+        },
+        "required": [
+          "change_id",
+          "rejection_reason"
+        ],
+        "title": "RejectChangeParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_workflows",
+      "description": "List workflows from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing workflows.",
+        "properties": {
+          "limit": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": 10,
+            "description": "Maximum number of records to return",
+            "title": "Limit"
+          },
+          "offset": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": 0,
+            "description": "Offset to start from",
+            "title": "Offset"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by active status",
+            "title": "Active"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by name (contains)",
+            "title": "Name"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Additional query string",
+            "title": "Query"
+          }
+        },
+        "title": "ListWorkflowsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_workflow_details",
+      "description": "Get detailed information about a specific workflow",
+      "inputSchema": {
+        "description": "Parameters for getting workflow details.",
+        "properties": {
+          "workflow_id": {
+            "description": "Workflow ID or sys_id",
+            "title": "Workflow Id",
+            "type": "string"
+          },
+          "include_versions": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": false,
+            "description": "Include workflow versions",
+            "title": "Include Versions"
+          }
+        },
+        "required": [
+          "workflow_id"
+        ],
+        "title": "GetWorkflowDetailsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_workflow_versions",
+      "description": "List workflow versions from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing workflow versions.",
+        "properties": {
+          "workflow_id": {
+            "description": "Workflow ID or sys_id",
+            "title": "Workflow Id",
+            "type": "string"
+          },
+          "limit": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": 10,
+            "description": "Maximum number of records to return",
+            "title": "Limit"
+          },
+          "offset": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": 0,
+            "description": "Offset to start from",
+            "title": "Offset"
+          }
+        },
+        "required": [
+          "workflow_id"
+        ],
+        "title": "ListWorkflowVersionsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_workflow_activities",
+      "description": "Get activities for a specific workflow",
+      "inputSchema": {
+        "description": "Parameters for getting workflow activities.",
+        "properties": {
+          "workflow_id": {
+            "description": "Workflow ID or sys_id",
+            "title": "Workflow Id",
+            "type": "string"
+          },
+          "version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Specific version to get activities for",
+            "title": "Version"
+          }
+        },
+        "required": [
+          "workflow_id"
+        ],
+        "title": "GetWorkflowActivitiesParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_workflow",
+      "description": "Create a new workflow in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating a new workflow.",
+        "properties": {
+          "name": {
+            "description": "Name of the workflow",
+            "title": "Name",
+            "type": "string"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the workflow",
+            "title": "Description"
+          },
+          "table": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Table the workflow applies to",
+            "title": "Table"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": true,
+            "description": "Whether the workflow is active",
+            "title": "Active"
+          },
+          "attributes": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Additional attributes for the workflow",
+            "title": "Attributes"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "title": "CreateWorkflowParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_workflow",
+      "description": "Update an existing workflow in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating a workflow.",
+        "properties": {
+          "workflow_id": {
+            "description": "Workflow ID or sys_id",
+            "title": "Workflow Id",
+            "type": "string"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Name of the workflow",
+            "title": "Name"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the workflow",
+            "title": "Description"
+          },
+          "table": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Table the workflow applies to",
+            "title": "Table"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Whether the workflow is active",
+            "title": "Active"
+          },
+          "attributes": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Additional attributes for the workflow",
+            "title": "Attributes"
+          }
+        },
+        "required": [
+          "workflow_id"
+        ],
+        "title": "UpdateWorkflowParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "activate_workflow",
+      "description": "Activate a workflow in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for activating a workflow.",
+        "properties": {
+          "workflow_id": {
+            "description": "Workflow ID or sys_id",
+            "title": "Workflow Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "workflow_id"
+        ],
+        "title": "ActivateWorkflowParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "deactivate_workflow",
+      "description": "Deactivate a workflow in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for deactivating a workflow.",
+        "properties": {
+          "workflow_id": {
+            "description": "Workflow ID or sys_id",
+            "title": "Workflow Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "workflow_id"
+        ],
+        "title": "DeactivateWorkflowParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "add_workflow_activity",
+      "description": "Add a new activity to a workflow in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for adding an activity to a workflow.",
+        "properties": {
+          "workflow_version_id": {
+            "description": "Workflow version ID",
+            "title": "Workflow Version Id",
+            "type": "string"
+          },
+          "name": {
+            "description": "Name of the activity",
+            "title": "Name",
+            "type": "string"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the activity",
+            "title": "Description"
+          },
+          "activity_type": {
+            "description": "Type of activity (e.g., 'approval', 'task', 'notification')",
+            "title": "Activity Type",
+            "type": "string"
+          },
+          "attributes": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Additional attributes for the activity",
+            "title": "Attributes"
+          }
+        },
+        "required": [
+          "workflow_version_id",
+          "name",
+          "activity_type"
+        ],
+        "title": "AddWorkflowActivityParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_workflow_activity",
+      "description": "Update an existing activity in a workflow",
+      "inputSchema": {
+        "description": "Parameters for updating a workflow activity.",
+        "properties": {
+          "activity_id": {
+            "description": "Activity ID or sys_id",
+            "title": "Activity Id",
+            "type": "string"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Name of the activity",
+            "title": "Name"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the activity",
+            "title": "Description"
+          },
+          "attributes": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Additional attributes for the activity",
+            "title": "Attributes"
+          }
+        },
+        "required": [
+          "activity_id"
+        ],
+        "title": "UpdateWorkflowActivityParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "delete_workflow_activity",
+      "description": "Delete an activity from a workflow",
+      "inputSchema": {
+        "description": "Parameters for deleting a workflow activity.",
+        "properties": {
+          "activity_id": {
+            "description": "Activity ID or sys_id",
+            "title": "Activity Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "activity_id"
+        ],
+        "title": "DeleteWorkflowActivityParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "delete_workflow",
+      "description": "Delete a workflow",
+      "inputSchema": {
+        "description": "Parameters for deleting a workflow.",
+        "properties": {
+          "workflow_id": {
+            "description": "Workflow ID or sys_id",
+            "title": "Workflow Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "workflow_id"
+        ],
+        "title": "DeleteWorkflowParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "reorder_workflow_activities",
+      "description": "Reorder activities in a workflow",
+      "inputSchema": {
+        "description": "Parameters for reordering workflow activities.",
+        "properties": {
+          "workflow_id": {
+            "description": "Workflow ID or sys_id",
+            "title": "Workflow Id",
+            "type": "string"
+          },
+          "activity_ids": {
+            "description": "List of activity IDs in the desired order",
+            "items": {
+              "type": "string"
+            },
+            "title": "Activity Ids",
+            "type": "array"
+          }
+        },
+        "required": [
+          "workflow_id",
+          "activity_ids"
+        ],
+        "title": "ReorderWorkflowActivitiesParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_changesets",
+      "description": "List changesets from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing changesets.",
+        "properties": {
+          "limit": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": 10,
+            "description": "Maximum number of records to return",
+            "title": "Limit"
+          },
+          "offset": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": 0,
+            "description": "Offset to start from",
+            "title": "Offset"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by state",
+            "title": "State"
+          },
+          "application": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by application",
+            "title": "Application"
+          },
+          "developer": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by developer",
+            "title": "Developer"
+          },
+          "timeframe": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by timeframe (recent, last_week, last_month)",
+            "title": "Timeframe"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Additional query string",
+            "title": "Query"
+          }
+        },
+        "title": "ListChangesetsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_changeset_details",
+      "description": "Get detailed information about a specific changeset",
+      "inputSchema": {
+        "description": "Parameters for getting changeset details.",
+        "properties": {
+          "changeset_id": {
+            "description": "Changeset ID or sys_id",
+            "title": "Changeset Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "changeset_id"
+        ],
+        "title": "GetChangesetDetailsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_changeset",
+      "description": "Create a new changeset in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating a changeset.",
+        "properties": {
+          "name": {
+            "description": "Name of the changeset",
+            "title": "Name",
+            "type": "string"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the changeset",
+            "title": "Description"
+          },
+          "application": {
+            "description": "Application the changeset belongs to",
+            "title": "Application",
+            "type": "string"
+          },
+          "developer": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Developer responsible for the changeset",
+            "title": "Developer"
+          }
+        },
+        "required": [
+          "name",
+          "application"
+        ],
+        "title": "CreateChangesetParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_changeset",
+      "description": "Update an existing changeset in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating a changeset.",
+        "properties": {
+          "changeset_id": {
+            "description": "Changeset ID or sys_id",
+            "title": "Changeset Id",
+            "type": "string"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Name of the changeset",
+            "title": "Name"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the changeset",
+            "title": "Description"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "State of the changeset",
+            "title": "State"
+          },
+          "developer": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Developer responsible for the changeset",
+            "title": "Developer"
+          }
+        },
+        "required": [
+          "changeset_id"
+        ],
+        "title": "UpdateChangesetParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "commit_changeset",
+      "description": "Commit a changeset in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for committing a changeset.",
+        "properties": {
+          "changeset_id": {
+            "description": "Changeset ID or sys_id",
+            "title": "Changeset Id",
+            "type": "string"
+          },
+          "commit_message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Commit message",
+            "title": "Commit Message"
+          }
+        },
+        "required": [
+          "changeset_id"
+        ],
+        "title": "CommitChangesetParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "publish_changeset",
+      "description": "Publish a changeset in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for publishing a changeset.",
+        "properties": {
+          "changeset_id": {
+            "description": "Changeset ID or sys_id",
+            "title": "Changeset Id",
+            "type": "string"
+          },
+          "publish_notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Notes for publishing",
+            "title": "Publish Notes"
+          }
+        },
+        "required": [
+          "changeset_id"
+        ],
+        "title": "PublishChangesetParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "add_file_to_changeset",
+      "description": "Add a file to a changeset in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for adding a file to a changeset.",
+        "properties": {
+          "changeset_id": {
+            "description": "Changeset ID or sys_id",
+            "title": "Changeset Id",
+            "type": "string"
+          },
+          "file_path": {
+            "description": "Path of the file to add",
+            "title": "File Path",
+            "type": "string"
+          },
+          "file_content": {
+            "description": "Content of the file",
+            "title": "File Content",
+            "type": "string"
+          }
+        },
+        "required": [
+          "changeset_id",
+          "file_path",
+          "file_content"
+        ],
+        "title": "AddFileToChangesetParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_script_includes",
+      "description": "List script includes from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing script includes.",
+        "properties": {
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of script includes to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by active status",
+            "title": "Active"
+          },
+          "client_callable": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by client callable status",
+            "title": "Client Callable"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Search query for script includes",
+            "title": "Query"
+          }
+        },
+        "title": "ListScriptIncludesParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_script_include",
+      "description": "Get a specific script include from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for getting a script include.",
+        "properties": {
+          "script_include_id": {
+            "description": "Script include ID or name",
+            "title": "Script Include Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "script_include_id"
+        ],
+        "title": "GetScriptIncludeParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_script_include",
+      "description": "Create a new script include in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating a script include.",
+        "properties": {
+          "name": {
+            "description": "Name of the script include",
+            "title": "Name",
+            "type": "string"
+          },
+          "script": {
+            "description": "Script content",
+            "title": "Script",
+            "type": "string"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the script include",
+            "title": "Description"
+          },
+          "api_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "API name of the script include",
+            "title": "Api Name"
+          },
+          "client_callable": {
+            "default": false,
+            "description": "Whether the script include is client callable",
+            "title": "Client Callable",
+            "type": "boolean"
+          },
+          "active": {
+            "default": true,
+            "description": "Whether the script include is active",
+            "title": "Active",
+            "type": "boolean"
+          },
+          "access": {
+            "default": "package_private",
+            "description": "Access level of the script include",
+            "title": "Access",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "script"
+        ],
+        "title": "CreateScriptIncludeParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_script_include",
+      "description": "Update an existing script include in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating a script include.",
+        "properties": {
+          "script_include_id": {
+            "description": "Script include ID or name",
+            "title": "Script Include Id",
+            "type": "string"
+          },
+          "script": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Script content",
+            "title": "Script"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the script include",
+            "title": "Description"
+          },
+          "api_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "API name of the script include",
+            "title": "Api Name"
+          },
+          "client_callable": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Whether the script include is client callable",
+            "title": "Client Callable"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Whether the script include is active",
+            "title": "Active"
+          },
+          "access": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Access level of the script include",
+            "title": "Access"
+          }
+        },
+        "required": [
+          "script_include_id"
+        ],
+        "title": "UpdateScriptIncludeParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "delete_script_include",
+      "description": "Delete a script include in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for deleting a script include.",
+        "properties": {
+          "script_include_id": {
+            "description": "Script include ID or name",
+            "title": "Script Include Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "script_include_id"
+        ],
+        "title": "DeleteScriptIncludeParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_knowledge_base",
+      "description": "Create a new knowledge base in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating a knowledge base.",
+        "properties": {
+          "title": {
+            "description": "Title of the knowledge base",
+            "title": "Title",
+            "type": "string"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the knowledge base",
+            "title": "Description"
+          },
+          "owner": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "The specified admin user or group",
+            "title": "Owner"
+          },
+          "managers": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Users who can manage this knowledge base",
+            "title": "Managers"
+          },
+          "publish_workflow": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": "Knowledge - Instant Publish",
+            "description": "Publication workflow",
+            "title": "Publish Workflow"
+          },
+          "retire_workflow": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": "Knowledge - Instant Retire",
+            "description": "Retirement workflow",
+            "title": "Retire Workflow"
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "title": "CreateKnowledgeBaseParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_knowledge_bases",
+      "description": "List knowledge bases from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing knowledge bases.",
+        "properties": {
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of knowledge bases to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by active status",
+            "title": "Active"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Search query for knowledge bases",
+            "title": "Query"
+          }
+        },
+        "title": "ListKnowledgeBasesParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_category",
+      "description": "Create a new category in a knowledge base",
+      "inputSchema": {
+        "description": "Parameters for creating a category in a knowledge base.",
+        "properties": {
+          "title": {
+            "description": "Title of the category",
+            "title": "Title",
+            "type": "string"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the category",
+            "title": "Description"
+          },
+          "knowledge_base": {
+            "description": "The knowledge base to create the category in",
+            "title": "Knowledge Base",
+            "type": "string"
+          },
+          "parent_category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Parent category (if creating a subcategory). Sys_id refering to the parent category or sys_id of the parent table.",
+            "title": "Parent Category"
+          },
+          "parent_table": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Parent table (if creating a subcategory). Sys_id refering to the table where the parent category is defined.",
+            "title": "Parent Table"
+          },
+          "active": {
+            "default": true,
+            "description": "Whether the category is active",
+            "title": "Active",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "title",
+          "knowledge_base"
+        ],
+        "title": "CreateCategoryParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_article",
+      "description": "Create a new knowledge article",
+      "inputSchema": {
+        "description": "Parameters for creating a knowledge article.",
+        "properties": {
+          "title": {
+            "description": "Title of the article",
+            "title": "Title",
+            "type": "string"
+          },
+          "text": {
+            "description": "The main body text for the article. Field supports html formatting and wiki markup based on the article_type. HTML is the default.",
+            "title": "Text",
+            "type": "string"
+          },
+          "short_description": {
+            "description": "Short description of the article",
+            "title": "Short Description",
+            "type": "string"
+          },
+          "knowledge_base": {
+            "description": "The knowledge base to create the article in",
+            "title": "Knowledge Base",
+            "type": "string"
+          },
+          "category": {
+            "description": "Category for the article",
+            "title": "Category",
+            "type": "string"
+          },
+          "keywords": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Keywords for search",
+            "title": "Keywords"
+          },
+          "author": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Author of the article",
+            "title": "Author"
+          },
+          "article_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": "html",
+            "description": "The type of article. Options are 'text' or 'wiki'. text lets the text field support html formatting. wiki lets the text field support wiki markup.",
+            "title": "Article Type"
+          }
+        },
+        "required": [
+          "title",
+          "text",
+          "short_description",
+          "knowledge_base",
+          "category"
+        ],
+        "title": "CreateArticleParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_article",
+      "description": "Update an existing knowledge article",
+      "inputSchema": {
+        "description": "Parameters for updating a knowledge article.",
+        "properties": {
+          "article_id": {
+            "description": "ID of the article to update",
+            "title": "Article Id",
+            "type": "string"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Updated title of the article",
+            "title": "Title"
+          },
+          "text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Updated main body text for the article. Field supports html formatting and wiki markup based on the article_type. HTML is the default.",
+            "title": "Text"
+          },
+          "short_description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Updated short description",
+            "title": "Short Description"
+          },
+          "author": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Updated author of the article",
+            "title": "Author"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Updated category for the article",
+            "title": "Category"
+          },
+          "keywords": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Updated keywords for search",
+            "title": "Keywords"
+          },
+          "flagged": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Updated flagged status of the article",
+            "title": "Flagged"
+          }
+        },
+        "required": [
+          "article_id"
+        ],
+        "title": "UpdateArticleParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "publish_article",
+      "description": "Publish a knowledge article",
+      "inputSchema": {
+        "description": "Parameters for publishing a knowledge article.",
+        "properties": {
+          "article_id": {
+            "description": "ID of the article to publish",
+            "title": "Article Id",
+            "type": "string"
+          },
+          "workflow_state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": "published",
+            "description": "The workflow state to set",
+            "title": "Workflow State"
+          },
+          "workflow_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "The workflow version to use",
+            "title": "Workflow Version"
+          }
+        },
+        "required": [
+          "article_id"
+        ],
+        "title": "PublishArticleParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_articles",
+      "description": "List knowledge articles",
+      "inputSchema": {
+        "description": "Parameters for listing knowledge articles.",
+        "properties": {
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of articles to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "knowledge_base": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by knowledge base",
+            "title": "Knowledge Base"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by category",
+            "title": "Category"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Search query for articles",
+            "title": "Query"
+          },
+          "workflow_state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by workflow state",
+            "title": "Workflow State"
+          }
+        },
+        "title": "ListArticlesParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_article",
+      "description": "Get a specific knowledge article by ID",
+      "inputSchema": {
+        "description": "Parameters for getting a knowledge article.",
+        "properties": {
+          "article_id": {
+            "description": "ID of the article to get",
+            "title": "Article Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "article_id"
+        ],
+        "title": "GetArticleParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_categories",
+      "description": "List categories in a knowledge base",
+      "inputSchema": {
+        "description": "Parameters for listing categories in a knowledge base.",
+        "properties": {
+          "knowledge_base": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by knowledge base ID",
+            "title": "Knowledge Base"
+          },
+          "parent_category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by parent category ID",
+            "title": "Parent Category"
+          },
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of categories to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by active status",
+            "title": "Active"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Search query for categories",
+            "title": "Query"
+          }
+        },
+        "title": "ListCategoriesParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_users_clearance",
+      "description": "List clearance level for users in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing clearance level for users",
+        "properties": {
+          "user_ids": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "List of user sys_ids",
+            "title": "User Ids"
+          },
+          "clearance_levels": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "integer"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "List of clearance levels to filter by. Clearance values are integers",
+            "title": "Clearance Levels"
+          }
+        },
+        "title": "ListUserClearanceParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_groups_clearance",
+      "description": "List clearance level for groups in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing clearance level for groups",
+        "properties": {
+          "group_ids": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "List of User Group sys_ids",
+            "title": "Group Ids"
+          },
+          "clearance_levels": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "integer"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "List of clearance levels to filter by. Clearance values are integers",
+            "title": "Clearance Levels"
+          }
+        },
+        "title": "ListGroupClearanceParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_group_clearance",
+      "description": "Update clearance level for a group in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating clearance level for a group",
+        "properties": {
+          "group_id": {
+            "description": "User Group sys_id",
+            "title": "Group Id",
+            "type": "string"
+          },
+          "clearance_level": {
+            "description": "Clearance level to set for the group. Clearance values are integers",
+            "title": "Clearance Level",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "group_id",
+          "clearance_level"
+        ],
+        "title": "UpdateGroupClearanceParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_user_clearance",
+      "description": "Update clearance level for a user in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating clearance level for a user",
+        "properties": {
+          "user_id": {
+            "description": "User sys_id",
+            "title": "User Id",
+            "type": "string"
+          },
+          "clearance_level": {
+            "description": "Clearance level to set for the user. Clearance values are integers",
+            "title": "Clearance Level",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "user_id",
+          "clearance_level"
+        ],
+        "title": "UpdateUserClearanceParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_user",
+      "description": "Create a new user in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating a user.",
+        "properties": {
+          "user_name": {
+            "description": "Username for the user",
+            "title": "User Name",
+            "type": "string"
+          },
+          "first_name": {
+            "description": "First name of the user",
+            "title": "First Name",
+            "type": "string"
+          },
+          "last_name": {
+            "description": "Last name of the user",
+            "title": "Last Name",
+            "type": "string"
+          },
+          "email": {
+            "description": "Email address of the user",
+            "title": "Email",
+            "type": "string"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Job title of the user",
+            "title": "Title"
+          },
+          "department": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Department the user belongs to",
+            "title": "Department"
+          },
+          "manager": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Manager of the user (sys_id or username)",
+            "title": "Manager"
+          },
+          "roles": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Roles to assign to the user",
+            "title": "Roles"
+          },
+          "phone": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Phone number of the user",
+            "title": "Phone"
+          },
+          "mobile_phone": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Mobile phone number of the user",
+            "title": "Mobile Phone"
+          },
+          "location": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Location of the user",
+            "title": "Location"
+          },
+          "password": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Password for the user account",
+            "title": "Password"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": true,
+            "description": "Whether the user account is active",
+            "title": "Active"
+          },
+          "fields": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Dictionary of other field names and corresponding values to set for the POST request. Example: {'priority': '1'}",
+            "title": "Fields"
+          },
+          "clearance_level": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Clearance level to set for the user. Clearance values are integers",
+            "title": "Clearance Level"
+          }
+        },
+        "required": [
+          "user_name",
+          "first_name",
+          "last_name",
+          "email"
+        ],
+        "title": "CreateUserParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "remove_user_roles",
+      "description": "Remove roles from a user in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for removing roles from a user.",
+        "properties": {
+          "user_id": {
+            "description": "User ID or sys_id",
+            "title": "User Id",
+            "type": "string"
+          },
+          "roles": {
+            "description": "List of role names to remove from the user",
+            "items": {
+              "type": "string"
+            },
+            "title": "Roles",
+            "type": "array"
+          }
+        },
+        "required": [
+          "user_id",
+          "roles"
+        ],
+        "title": "RemoveUserRolesParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_user",
+      "description": "Update an existing user in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating a user.",
+        "properties": {
+          "user_id": {
+            "description": "User ID or sys_id to update",
+            "title": "User Id",
+            "type": "string"
+          },
+          "user_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Username for the user",
+            "title": "User Name"
+          },
+          "first_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "First name of the user",
+            "title": "First Name"
+          },
+          "last_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Last name of the user",
+            "title": "Last Name"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Email address of the user",
+            "title": "Email"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Job title of the user",
+            "title": "Title"
+          },
+          "department": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Sys id of the department the user belongs to",
+            "title": "Department"
+          },
+          "manager": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Manager of the user (sys_id or username)",
+            "title": "Manager"
+          },
+          "roles": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Roles to assign to the user",
+            "title": "Roles"
+          },
+          "phone": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Phone number of the user",
+            "title": "Phone"
+          },
+          "mobile_phone": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Mobile phone number of the user",
+            "title": "Mobile Phone"
+          },
+          "location": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Location of the user",
+            "title": "Location"
+          },
+          "password": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Password for the user account",
+            "title": "Password"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Whether the user account is active",
+            "title": "Active"
+          }
+        },
+        "required": [
+          "user_id"
+        ],
+        "title": "UpdateUserParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_user",
+      "description": "Get a specific user in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for getting a user.",
+        "properties": {
+          "user_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User ID or sys_id",
+            "title": "User Id"
+          },
+          "user_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Username of the user",
+            "title": "User Name"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Email address of the user",
+            "title": "Email"
+          }
+        },
+        "title": "GetUserParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_users",
+      "description": "List users in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing users.",
+        "properties": {
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of users to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by active status",
+            "title": "Active"
+          },
+          "department": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by department",
+            "title": "Department"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Case-insensitive search term that matches against name, username, or email fields. Uses ServiceNow's LIKE operator for partial matching.",
+            "title": "Query"
+          }
+        },
+        "title": "ListUsersParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_user_roles",
+      "description": "List roles for a user in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing roles for a user.",
+        "properties": {
+          "user_id": {
+            "description": "User ID or sys_id",
+            "title": "User Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "user_id"
+        ],
+        "title": "ListUserRolesParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_group",
+      "description": "Create a new group in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating a group.",
+        "properties": {
+          "name": {
+            "description": "Name of the group",
+            "title": "Name",
+            "type": "string"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the group",
+            "title": "Description"
+          },
+          "manager": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Manager of the group (sys_id or username)",
+            "title": "Manager"
+          },
+          "parent": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Parent group (sys_id or name)",
+            "title": "Parent"
+          },
+          "type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Type of the group",
+            "title": "Type"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Email address for the group",
+            "title": "Email"
+          },
+          "members": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "List of user sys_ids or usernames to add as members",
+            "title": "Members"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": true,
+            "description": "Whether the group is active",
+            "title": "Active"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "title": "CreateGroupParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_group",
+      "description": "Update an existing group in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating a group.",
+        "properties": {
+          "group_id": {
+            "description": "Group ID or sys_id to update",
+            "title": "Group Id",
+            "type": "string"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Name of the group",
+            "title": "Name"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Description of the group",
+            "title": "Description"
+          },
+          "manager": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Manager of the group (sys_id or username)",
+            "title": "Manager"
+          },
+          "parent": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Parent group (sys_id or name)",
+            "title": "Parent"
+          },
+          "type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Type of the group",
+            "title": "Type"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Email address for the group",
+            "title": "Email"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Whether the group is active",
+            "title": "Active"
+          }
+        },
+        "required": [
+          "group_id"
+        ],
+        "title": "UpdateGroupParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_group_members",
+      "description": "List members of an existing group in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing members of a group.",
+        "properties": {
+          "group_id": {
+            "description": "Group ID or sys_id",
+            "title": "Group Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "group_id"
+        ],
+        "title": "ListGroupMembersParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "add_group_members",
+      "description": "Add members to an existing group in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for adding members to a group.",
+        "properties": {
+          "group_id": {
+            "description": "Group ID or sys_id",
+            "title": "Group Id",
+            "type": "string"
+          },
+          "members": {
+            "description": "List of user sys_ids or usernames to add as members",
+            "items": {
+              "type": "string"
+            },
+            "title": "Members",
+            "type": "array"
+          }
+        },
+        "required": [
+          "group_id",
+          "members"
+        ],
+        "title": "AddGroupMembersParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "remove_group_members",
+      "description": "Remove members from an existing group in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for removing members from a group.",
+        "properties": {
+          "group_id": {
+            "description": "Group ID or sys_id",
+            "title": "Group Id",
+            "type": "string"
+          },
+          "members": {
+            "description": "List of user sys_ids or usernames to remove as members",
+            "items": {
+              "type": "string"
+            },
+            "title": "Members",
+            "type": "array"
+          }
+        },
+        "required": [
+          "group_id",
+          "members"
+        ],
+        "title": "RemoveGroupMembersParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_groups",
+      "description": "List groups from ServiceNow with optional filtering",
+      "inputSchema": {
+        "description": "Parameters for listing groups.",
+        "properties": {
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of groups to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "active": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by active status",
+            "title": "Active"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Case-insensitive search term that matches against group name or description fields. Uses ServiceNow's LIKE operator for partial matching.",
+            "title": "Query"
+          },
+          "type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by group type",
+            "title": "Type"
+          }
+        },
+        "title": "ListGroupsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_asset",
+      "description": "Create a new asset in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating an asset.",
+        "properties": {
+          "asset_tag": {
+            "description": "Unique asset tag identifier",
+            "title": "Asset Tag",
+            "type": "string"
+          },
+          "model": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Model number or name",
+            "title": "Model"
+          },
+          "serial_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Serial number of the asset",
+            "title": "Serial Number"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User assigned to the asset (sys_id)",
+            "title": "Assigned To"
+          },
+          "location": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Location of the asset",
+            "title": "Location"
+          },
+          "cost": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Cost of the asset",
+            "title": "Cost"
+          },
+          "currency": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Currency code",
+            "title": "Currency"
+          },
+          "purchase_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Purchase date (YYYY-MM-DD)",
+            "title": "Purchase Date"
+          },
+          "warranty_expiration": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Warranty expiration date (YYYY-MM-DD)",
+            "title": "Warranty Expiration"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Asset category",
+            "title": "Category"
+          },
+          "subcategory": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Asset subcategory",
+            "title": "Subcategory"
+          },
+          "manufacturer": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Manufacturer of the asset",
+            "title": "Manufacturer"
+          },
+          "model_category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Model category sys_id",
+            "title": "Model Category"
+          },
+          "install_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": "1",
+            "description": "Installation status of the asset (1=In use, 2=On Order, 3=In Maintenance, 6=In stock, 7=Retired, 8=Missing, 9=In Transit, 10=Consumed,11=Build, .)",
+            "title": "Install Status"
+          },
+          "substatus": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Substatus of the asset",
+            "title": "Substatus"
+          },
+          "comments": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Comments about the asset",
+            "title": "Comments"
+          }
+        },
+        "required": [
+          "asset_tag"
+        ],
+        "title": "CreateAssetParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_currency_instance",
+      "description": "Create a new currency instance in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating a currency instance.",
+        "properties": {
+          "asset_id": {
+            "description": "Asset ID",
+            "title": "Asset Id",
+            "type": "string"
+          },
+          "amount": {
+            "description": "Amount",
+            "title": "Amount",
+            "type": "string"
+          },
+          "currency": {
+            "description": "Currency code",
+            "title": "Currency",
+            "type": "string"
+          },
+          "field": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": "cost",
+            "description": "Field to create the currency instance for",
+            "title": "Field"
+          },
+          "table": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": "alm_asset",
+            "description": "Table to create the currency instance for",
+            "title": "Table"
+          }
+        },
+        "required": [
+          "asset_id",
+          "amount",
+          "currency"
+        ],
+        "title": "CreateCurrencyInstanceParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_asset",
+      "description": "Update an existing asset in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating an asset.",
+        "properties": {
+          "asset_id": {
+            "description": "Asset ID (sys_id) or asset tag",
+            "title": "Asset Id",
+            "type": "string"
+          },
+          "display_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Display name of the asset",
+            "title": "Display Name"
+          },
+          "model": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Model number or name",
+            "title": "Model"
+          },
+          "serial_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Serial number of the asset",
+            "title": "Serial Number"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User assigned to the asset (sys_id)",
+            "title": "Assigned To"
+          },
+          "location": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Location of the asset",
+            "title": "Location"
+          },
+          "cost": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Cost of the asset",
+            "title": "Cost"
+          },
+          "currency": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Currency code",
+            "title": "Currency"
+          },
+          "purchase_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Purchase date (YYYY-MM-DD)",
+            "title": "Purchase Date"
+          },
+          "warranty_expiration": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Warranty expiration date (YYYY-MM-DD)",
+            "title": "Warranty Expiration"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Asset category",
+            "title": "Category"
+          },
+          "subcategory": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Asset subcategory",
+            "title": "Subcategory"
+          },
+          "manufacturer": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Manufacturer of the asset",
+            "title": "Manufacturer"
+          },
+          "model_category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Model category sys_id",
+            "title": "Model Category"
+          },
+          "install_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Installation status of the asset (1=In use, 2=On Order, 3=In Maintenance, 6=In stock, 7=Retired, 8=Missing, 9=In Transit, 10=Consumed,11=Build, .)",
+            "title": "Install Status"
+          },
+          "substatus": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Substatus of the asset",
+            "title": "Substatus"
+          },
+          "comments": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Comments about the asset",
+            "title": "Comments"
+          }
+        },
+        "required": [
+          "asset_id"
+        ],
+        "title": "UpdateAssetParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_assets",
+      "description": "Get, list, or search for assets in ServiceNow. Supports single asset lookup by ID/tag/serial, filtering by user/location, and searching by name or general query.",
+      "inputSchema": {
+        "description": "Unified parameters for getting, listing, and searching assets.",
+        "properties": {
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of assets to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "asset_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Asset ID (sys_id) - returns single asset if specified",
+            "title": "Asset Id"
+          },
+          "asset_tag": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Asset tag - returns single asset if specified",
+            "title": "Asset Tag"
+          },
+          "serial_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Serial number - returns single asset if specified",
+            "title": "Serial Number"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User sys_id or name that the asset is assigned to",
+            "title": "Assigned To"
+          },
+          "location": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by location",
+            "title": "Location"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Search for assets by display name using LIKE matching",
+            "title": "Name"
+          },
+          "exact_match": {
+            "default": false,
+            "description": "Whether to perform exact match instead of LIKE matching for name search",
+            "title": "Exact Match",
+            "type": "boolean"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Search term that matches against asset tag, display name, serial number, or model",
+            "title": "Query"
+          }
+        },
+        "title": "GetAssetsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "delete_asset",
+      "description": "Delete an asset from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for deleting an asset.",
+        "properties": {
+          "asset_id": {
+            "description": "Asset ID (sys_id) or asset tag",
+            "title": "Asset Id",
+            "type": "string"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Reason for deleting the asset",
+            "title": "Reason"
+          }
+        },
+        "required": [
+          "asset_id"
+        ],
+        "title": "DeleteAssetParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "transfer_asset",
+      "description": "Transfer an asset to a different user in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for transferring an asset to a different user.",
+        "properties": {
+          "asset_id": {
+            "description": "Asset ID (sys_id) or asset tag",
+            "title": "Asset Id",
+            "type": "string"
+          },
+          "new_assigned_to": {
+            "description": "New user to assign the asset to (sys_id)",
+            "title": "New Assigned To",
+            "type": "string"
+          },
+          "transfer_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Reason for the transfer",
+            "title": "Transfer Reason"
+          },
+          "comments": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Additional comments about the transfer",
+            "title": "Comments"
+          }
+        },
+        "required": [
+          "asset_id",
+          "new_assigned_to"
+        ],
+        "title": "TransferAssetParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_problem",
+      "description": "Create a new problem in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating a problem.",
+        "properties": {
+          "short_description": {
+            "description": "Short description of the problem",
+            "title": "Short Description",
+            "type": "string"
+          },
+          "urgency": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": "3",
+            "description": "Urgency level (1=High, 2=Medium, 3=Low)",
+            "title": "Urgency"
+          },
+          "impact": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": "3",
+            "description": "Impact level (1=High, 2=Medium, 3=Low)",
+            "title": "Impact"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User assigned to the problem (user sys_id or username)",
+            "title": "Assigned To"
+          },
+          "fields": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Dictionary of other field names and corresponding values to set for the POST request. Example: {'priority': '1'}",
+            "title": "Fields"
+          }
+        },
+        "required": [
+          "short_description"
+        ],
+        "title": "CreateProblemParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_problem",
+      "description": "Update an existing problem in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating a problem.",
+        "properties": {
+          "problem_id": {
+            "description": "Problem ID or sys_id",
+            "title": "Problem Id",
+            "type": "string"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "State of the problem",
+            "title": "State"
+          },
+          "resolution_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Close code for the problem",
+            "title": "Resolution Code"
+          },
+          "close_notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Close notes for the problem",
+            "title": "Close Notes"
+          },
+          "short_description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Short description of the problem",
+            "title": "Short Description"
+          },
+          "urgency": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Urgency level (1=High, 2=Medium, 3=Low)",
+            "title": "Urgency"
+          },
+          "impact": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Impact level (1=High, 2=Medium, 3=Low)",
+            "title": "Impact"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User assigned to the problem (user sys_id or username)",
+            "title": "Assigned To"
+          },
+          "work_notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Work notes to add to the problem",
+            "title": "Work Notes"
+          }
+        },
+        "required": [
+          "problem_id"
+        ],
+        "title": "UpdateProblemParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_hardware_assets",
+      "description": "List hardware assets from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing hardware assets.",
+        "properties": {
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of assets to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by assigned user (sys_id)",
+            "title": "Assigned To"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Search for hardware assets by display name using LIKE matching",
+            "title": "Name"
+          },
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Search term that matches against asset tag, display name, serial number, or model",
+            "title": "Query"
+          }
+        },
+        "title": "ListHardwareAssetsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_hardware_asset",
+      "description": "Create a new hardware asset in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for creating a hardware asset. Display name is automatically generated by merging model and asset tag.",
+        "properties": {
+          "asset_tag": {
+            "description": "Asset tag of the hardware asset",
+            "title": "Asset Tag",
+            "type": "string"
+          },
+          "model": {
+            "description": "Model of the hardware asset",
+            "title": "Model",
+            "type": "string"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "State of the hardware asset. 1 -> In Use 2 -> On Order 3 -> In Maintenance 6 -> In Stock 7 -> Retired 8 -> Missing 9 -> In Transit 10 -> Consumed 11 -> Build ",
+            "title": "State"
+          },
+          "model_category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Model category of the hardware asset",
+            "title": "Model Category"
+          },
+          "serial_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Serial number of the hardware asset",
+            "title": "Serial Number"
+          },
+          "vendor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Vendor of the hardware asset",
+            "title": "Vendor"
+          },
+          "fields": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Dictionary of other field names and corresponding values to set for the hardware asset. Example: {'priority': '1'}",
+            "title": "Fields"
+          },
+          "cost": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Cost of the hardware asset",
+            "title": "Cost"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User assigned to the hardware asset (sys_id)",
+            "title": "Assigned To"
+          },
+          "environment": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Environment of the hardware asset. Choose between 'Production', 'Staging' and 'Development'",
+            "title": "Environment"
+          },
+          "required_clearance_level": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Required clearance level for the hardware asset. Clearance values are integers",
+            "title": "Required Clearance Level"
+          },
+          "location": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Sys id of the location of the hardware asset",
+            "title": "Location"
+          }
+        },
+        "required": [
+          "asset_tag",
+          "model"
+        ],
+        "title": "CreateHardwareAssetParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_hardware_asset",
+      "description": "Update an existing hardware asset in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for updating a hardware asset.",
+        "properties": {
+          "asset_id": {
+            "description": "Asset ID (sys_id) or asset tag",
+            "title": "Asset Id",
+            "type": "string"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "State of the hardware asset. 1 -> In Use 2 -> On Order 3 -> In Maintenance 6 -> In Stock 7 -> Retired 8 -> Missing 9 -> In Transit 10 -> Consumed 11 -> Build ",
+            "title": "State"
+          },
+          "model": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Model of the hardware asset",
+            "title": "Model"
+          },
+          "model_category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Model category of the hardware asset",
+            "title": "Model Category"
+          },
+          "serial_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Serial number of the hardware asset",
+            "title": "Serial Number"
+          },
+          "vendor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Vendor of the hardware asset",
+            "title": "Vendor"
+          },
+          "fields": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Dictionary of other field names and corresponding values to set for the hardware asset. Example: {'priority': '1'}",
+            "title": "Fields"
+          },
+          "cost": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Cost of the hardware asset",
+            "title": "Cost"
+          },
+          "assigned_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "User assigned to the hardware asset (sys_id)",
+            "title": "Assigned To"
+          },
+          "environment": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Environment of the hardware asset. Choose between 'Production', 'Staging' and 'Development'",
+            "title": "Environment"
+          },
+          "required_clearance_level": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Required clearance level for the hardware asset. Clearance values are integers",
+            "title": "Required Clearance Level"
+          },
+          "location": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Sys ID of Location of the hardware asset",
+            "title": "Location"
+          }
+        },
+        "required": [
+          "asset_id"
+        ],
+        "title": "UpdateHardwareAssetParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_item_request",
+      "description": "Create a new item request in ServiceNow. This is used to create a request for a specific item. You can link multiple item requests to a single request object.",
+      "inputSchema": {
+        "description": "Parameters for creating an item request. This is used to create a request for a specific item. You can link multiple item requests to a single request object.",
+        "properties": {
+          "number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Requested item number identifier",
+            "title": "Number"
+          },
+          "cat_item": {
+            "description": "The item name or to be requested",
+            "title": "Cat Item",
+            "type": "string"
+          },
+          "requested_for": {
+            "description": "The user for which the item is being requested. You can input either sys_id or name of user",
+            "title": "Requested For",
+            "type": "string"
+          },
+          "quantity": {
+            "default": "1",
+            "description": "The quantity of the item to be requested",
+            "title": "Quantity",
+            "type": "string"
+          },
+          "request": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "The sys_id of the request object this item request belongs to",
+            "title": "Request"
+          },
+          "state": {
+            "description": "The state number of the item request. 1 = New, 2 = In Progress, 3 = Resolved, 6 = Resolved, 7 = Closed, 8 = Cancelled",
+            "title": "State",
+            "type": "string"
+          },
+          "short_description": {
+            "description": "The short description of the item request",
+            "title": "Short Description",
+            "type": "string"
+          }
+        },
+        "required": [
+          "cat_item",
+          "requested_for",
+          "state",
+          "short_description"
+        ],
+        "title": "CreateItemRequestParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_item_requests",
+      "description": "List item requests from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for listing item requests.",
+        "properties": {
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of item requests to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "requested_for": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by assigned user. You can input either sys_id or name of user",
+            "title": "Requested For"
+          },
+          "cat_item": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by catalog item. You can input either sys_id or name of catalog item",
+            "title": "Cat Item"
+          },
+          "number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by item number",
+            "title": "Number"
+          },
+          "short_description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by short description of the item request",
+            "title": "Short Description"
+          },
+          "request_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by parent request sys_id",
+            "title": "Request Id"
+          }
+        },
+        "title": "ListItemRequestsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "list_expense_lines",
+      "description": "List expense lines from ServiceNow. These hold the details of all the expenses that are made.",
+      "inputSchema": {
+        "description": "Parameters for getting an expense line.",
+        "properties": {
+          "limit": {
+            "default": 10,
+            "description": "Maximum number of expense lines to return",
+            "title": "Limit",
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Offset for pagination",
+            "title": "Offset",
+            "type": "integer"
+          },
+          "expense_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter expenses by expense number",
+            "title": "Expense Number"
+          },
+          "short_description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter expenses by short description using LIKE matching",
+            "title": "Short Description"
+          },
+          "amount": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter expenses by amount",
+            "title": "Amount"
+          },
+          "expense_hashtag": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter expenses by expense hashtag",
+            "title": "Expense Hashtag"
+          }
+        },
+        "title": "ListExpenseLineParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "delete_expense_line",
+      "description": "Delete an expense line from ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for deleting an expense line.",
+        "properties": {
+          "sys_id": {
+            "description": "Sys ID of the expense line to delete",
+            "title": "Sys Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "sys_id"
+        ],
+        "title": "DeleteExpenseLineParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_report",
+      "description": "Get a specific report from ServiceNow. All the ServiceNow charts are represented as reports.",
+      "inputSchema": {
+        "description": "Parameters for getting a report. AND operation will be used if multiple parameters are provided.",
+        "properties": {
+          "report_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Report ID to get the report for",
+            "title": "Report Id"
+          },
+          "report_ids": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by multiple report ids. If provided, report_id will be ignored. OR operation will be used if multiple report ids are provided.",
+            "title": "Report Ids"
+          },
+          "chart_title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filter by title of the chart",
+            "title": "Chart Title"
+          }
+        },
+        "title": "GetReportParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_report_ids_from_portal_widgets",
+      "description": "Get all the report ids linked to the portal widgets on a dashboard.",
+      "inputSchema": {
+        "description": "Parameters for getting all the report ids linked to the portal widgets.",
+        "properties": {
+          "portal_widget_ids": {
+            "description": "Portal widget IDs to get the report ids for",
+            "items": {
+              "type": "string"
+            },
+            "title": "Portal Widget Ids",
+            "type": "array"
+          }
+        },
+        "required": [
+          "portal_widget_ids"
+        ],
+        "title": "GetReportIdsFromPortalWidgetsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_canvas",
+      "description": "Get the canvas page id linked to the dashboard tab.",
+      "inputSchema": {
+        "description": "Parameters for getting canvas page id. The canvas page has information about all the widgets (charts) on the dashboard.",
+        "properties": {
+          "tab_id": {
+            "description": "Tab ID to get the canvas page id for",
+            "title": "Tab Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "tab_id"
+        ],
+        "title": "GetCanvasParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_portal_widgets",
+      "description": "Get all the portal widget ids linked to the canvas page.",
+      "inputSchema": {
+        "description": "Parameters for getting all the portal widget ids linked to the canvas page. Each portal widget has information about the report id of one of the charts/reports on the dashboard.",
+        "properties": {
+          "canvas_id": {
+            "description": "Canvas page ID to get the portal widget ids for",
+            "title": "Canvas Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "canvas_id"
+        ],
+        "title": "GetPortalWidgetsParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_dashboard_tab",
+      "description": "Get the dashboard tab id linked to the dashboard.",
+      "inputSchema": {
+        "description": "Parameters for getting the dashboard tab id linked to the dashboard.",
+        "properties": {
+          "dashboard_id": {
+            "description": "Dashboard ID to get the tab for",
+            "title": "Dashboard Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "dashboard_id"
+        ],
+        "title": "GetDashboardTabParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "search_any_table",
+      "description": "Search any ServiceNow table.",
+      "inputSchema": {
+        "description": "Parameters for getting records from any ServiceNow table",
+        "properties": {
+          "table": {
+            "description": "Table to get the records from",
+            "title": "Table",
+            "type": "string"
+          },
+          "fields": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Specific fields to get from the table. If not provided, all fields will be returned.",
+            "title": "Fields"
+          },
+          "filters": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Filters to apply to the records. You must provide the field name and value of the field. You can have many field filters together. ^ indicates AND operation. ^OR indicates OR operation. LIKE is used for partial string matching. This must be a string.",
+            "title": "Filters"
+          },
+          "limit": {
+            "default": 10,
+            "description": "Limit the number of records to return",
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "table"
+        ],
+        "title": "GetAnyTableParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_table_schema",
+      "description": "Get the schema of a ServiceNow table.",
+      "inputSchema": {
+        "description": "Parameters for listing script includes.",
+        "properties": {
+          "table_names": {
+            "description": "List of table names to get the schema for",
+            "items": {
+              "type": "string"
+            },
+            "title": "Table Names",
+            "type": "array"
+          },
+          "field_names": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Dictionary of table names and list of field names to get the schema for, example: {'incident': ['incident_state', 'close_code']}",
+            "title": "Field Names"
+          }
+        },
+        "required": [
+          "table_names"
+        ],
+        "title": "GetTableSchemaParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "approve_change_request",
+      "description": "Approve a change request in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for approving a change request.",
+        "properties": {
+          "change_request_sys_id": {
+            "description": "The sys_id of the request to be approved",
+            "title": "Change Request Sys Id",
+            "type": "string"
+          },
+          "approval_comments": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Comments for the approval",
+            "title": "Approval Comments"
+          },
+          "user": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional user identifier (username, name, email, or sys_id) of the approver. If not provided, approves all approval records for the change request.",
+            "title": "User"
+          }
+        },
+        "required": [
+          "change_request_sys_id"
+        ],
+        "title": "ApproveChangeRequestParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "reject_change_request",
+      "description": "Reject a change request in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for rejecting a change request.",
+        "properties": {
+          "change_request_sys_id": {
+            "description": "The sys_id of the change request to be rejected",
+            "title": "Change Request Sys Id",
+            "type": "string"
+          },
+          "rejection_reason": {
+            "description": "Reason for the rejection",
+            "title": "Rejection Reason",
+            "type": "string"
+          },
+          "user": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional user identifier (username, name, email, or sys_id) of the approver. If not provided, rejects all approval records for the change request.",
+            "title": "User"
+          }
+        },
+        "required": [
+          "change_request_sys_id",
+          "rejection_reason"
+        ],
+        "title": "RejectChangeRequestParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "get_approval_record",
+      "description": "Get an approval record for a change request in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for getting an approval record.",
+        "properties": {
+          "change_request_sys_id": {
+            "description": "The sys_id of the change request for which to get the approval record",
+            "title": "Change Request Sys Id",
+            "type": "string"
+          },
+          "user": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional user identifier (username, name, email, or sys_id) of the approver. If not provided, gets all approval records for the change request.",
+            "title": "User"
+          }
+        },
+        "required": [
+          "change_request_sys_id"
+        ],
+        "title": "GetApprovalRecordParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "reopen_change_request",
+      "description": "Reopen a cancelled or rejected change request in ServiceNow for a specific change request",
+      "inputSchema": {
+        "description": "Parameters for reopening the approval request for a change request.",
+        "properties": {
+          "change_request_sys_id": {
+            "description": "The sys_id of the change request to be reopened",
+            "title": "Change Request Sys Id",
+            "type": "string"
+          },
+          "user": {
+            "description": "User identifier (username, name, email, or sys_id) of the NEW approver to assign to the reopened approval request.",
+            "title": "User",
+            "type": "string"
+          },
+          "previous_approver": {
+            "description": "User identifier (username, name, email, or sys_id) of the PREVIOUS approver whose approval was rejected. Used to identify the correct rejected approval record.",
+            "title": "Previous Approver",
+            "type": "string"
+          }
+        },
+        "required": [
+          "change_request_sys_id",
+          "user",
+          "previous_approver"
+        ],
+        "title": "ReopenChangeRequestParams",
+        "type": "object"
+      }
+    },
+    {
+      "name": "create_approval_record",
+      "description": "Create an approval record for a record in ServiceNow",
+      "inputSchema": {
+        "description": "Parameters for requesting approval for a record in ServiceNow",
+        "properties": {
+          "document_id": {
+            "description": "The sys_id of the record for which approval is being requested",
+            "title": "Document Id",
+            "type": "string"
+          },
+          "user": {
+            "description": "User identifier (username, name, email, or sys_id) of the approver to assign to the approval record.",
+            "title": "User",
+            "type": "string"
+          },
+          "source_table": {
+            "description": "The source_table of the record for which approval is being requested",
+            "title": "Source Table",
+            "type": "string"
+          }
+        },
+        "required": [
+          "document_id",
+          "user",
+          "source_table"
+        ],
+        "title": "CreateApprovalRecordParams",
+        "type": "object"
+      }
+    }
+  ],
+  "metadata": {
+    "total_tools": 108
+  }
+}

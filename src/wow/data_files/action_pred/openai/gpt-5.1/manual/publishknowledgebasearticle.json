@@ -1,0 +1,56 @@
+{
+  "trajectory_file": "publishknowledgebasearticle.json",
+  "task_name": "publishknowledgebasearticle",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 5.122194051742554,
+  "predictions": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Test Knowledge Base 20251007_140343",
+        "description": "Data policy for Test Knowledge Base 20251007_140343 knowledge base",
+        "owner": null,
+        "managers": null,
+        "publish_workflow": "Knowledge - Instant Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Test Article 20251007_140343",
+        "text": "<p>This is a test article created at 20251007_140343. It contains sample content for testing purposes.</p>",
+        "short_description": "Test Article 20251007_140343",
+        "knowledge_base": "981ef408c3a83e1024163942b4013133",
+        "category": "13eeb408c3a83e1024163942b4013195",
+        "keywords": null,
+        "article_type": "text"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "KB0010456",
+        "title": null,
+        "text": "<p>This is a test article created at 20251007_140343. It contains sample content for testing purposes.</p><p><strong>Updated:</strong> This article has been updated with additional information.</p>",
+        "short_description": null,
+        "category": null,
+        "keywords": null
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    }
+  ]
+}

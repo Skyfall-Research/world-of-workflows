@@ -1,0 +1,1446 @@
+[
+  {
+    "action": {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "fred_jones",
+        "first_name": "Fred",
+        "last_name": "Jones",
+        "email": "fred.jones@example.com"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User created successfully. The sys_id of the user is: 978b294383697a508f2298c6feaad310",
+      "user_id": "978b294383697a508f2298c6feaad310",
+      "user_name": "fred_jones",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "status",
+          "newvalue": "2",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": "",
+          "documentkey": "7f8b294383697a508f2298c6feaad37b"
+        },
+        {
+          "fieldname": "verification",
+          "newvalue": "12c34f0deb6001006a668c505206fefd",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": "",
+          "documentkey": "7f8b294383697a508f2298c6feaad37b"
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "978b294383697a508f2298c6feaad310",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": "",
+          "documentkey": "7f8b294383697a508f2298c6feaad37b"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "pwd_enrollment_snapshot",
+          "oldvalue": "",
+          "documentkey": "7f8b294383697a508f2298c6feaad37b"
+        },
+        {
+          "fieldname": "locked_out",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "hashed_user_id",
+          "newvalue": "51fb7b266de416148b0a84d68e2850b0919ced8f6d9c78d556bb1a07a8541722",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "u_user",
+          "newvalue": "978b294383697a508f2298c6feaad310",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": "",
+          "documentkey": "178b294383697a508f2298c6feaad34d"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "sys_user",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "order",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": "",
+          "documentkey": "9f8b294383697a508f2298c6feaad345"
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Fred Jones",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "email_address",
+          "newvalue": "fred.jones@example.com",
+          "tablename": "cmn_notif_device",
+          "oldvalue": "",
+          "documentkey": "9f8b294383697a508f2298c6feaad345"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "email",
+          "newvalue": "fred.jones@example.com",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "calendar_integration",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "u_clearance_level",
+          "newvalue": "0",
+          "tablename": "u_user_group_clearance",
+          "oldvalue": "",
+          "documentkey": "178b294383697a508f2298c6feaad34d"
+        },
+        {
+          "fieldname": "edu_status",
+          "newvalue": "faculty",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "978b294383697a508f2298c6feaad310",
+          "tablename": "cmn_notif_device",
+          "oldvalue": "",
+          "documentkey": "9f8b294383697a508f2298c6feaad345"
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "type",
+          "newvalue": "Email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": "",
+          "documentkey": "9f8b294383697a508f2298c6feaad345"
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "first_name",
+          "newvalue": "Fred",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "user_name",
+          "newvalue": "fred_jones",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "primary_email",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": "",
+          "documentkey": "9f8b294383697a508f2298c6feaad345"
+        },
+        {
+          "fieldname": "identity_type",
+          "newvalue": "unclassified",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "cmn_notif_device",
+          "oldvalue": "",
+          "documentkey": "9f8b294383697a508f2298c6feaad345"
+        },
+        {
+          "fieldname": "notification",
+          "newvalue": "2",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "password_needs_reset",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "name",
+          "newvalue": "Primary email",
+          "tablename": "cmn_notif_device",
+          "oldvalue": "",
+          "documentkey": "9f8b294383697a508f2298c6feaad345"
+        },
+        {
+          "fieldname": "vip",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "last_name",
+          "newvalue": "Jones",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "newvalue": "0",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 32,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 32,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "pwd_enrollment_snapshot",
+          "cmn_notif_device",
+          "u_user_group_clearance",
+          "sys_user"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "978b294383697a508f2298c6feaad310",
+        "department": "Sales"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User updated successfully",
+      "user_id": "978b294383697a508f2298c6feaad310",
+      "user_name": "fred_jones",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "department",
+          "newvalue": "221db0edc611228401760aec06c9d929",
+          "tablename": "sys_user",
+          "oldvalue": "",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 1,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 1,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "sys_user"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Product Documentation Portal",
+        "manager": "978b294383697a508f2298c6feaad310"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Knowledge base created successfully",
+      "kb_id": "61ab694383697a508f2298c6feaad3e8",
+      "kb_name": "Product Documentation Portal"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "kb_publish_flow",
+          "newvalue": "2222030614f75210f8779da9137d35b3",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "disable_commenting",
+          "newvalue": "0",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "newvalue": "61ab694383697a508f2298c6feaad3e8",
+          "tablename": "kb_uc_can_read_mtom",
+          "oldvalue": "",
+          "documentkey": "a9abe94383697a508f2298c6feaad351"
+        },
+        {
+          "fieldname": "user_criteria",
+          "newvalue": "76f09af6cb1200108ad442fcf7076dbf",
+          "tablename": "kb_uc_cannot_contribute_mtom",
+          "oldvalue": "",
+          "documentkey": "2dabe94383697a508f2298c6feaad34c"
+        },
+        {
+          "fieldname": "user_criteria",
+          "newvalue": "76f09af6cb1200108ad442fcf7076dbf",
+          "tablename": "kb_uc_cannot_read_mtom",
+          "oldvalue": "",
+          "documentkey": "65abe94383697a508f2298c6feaad33b"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "kb_uc_can_contribute_mtom",
+          "tablename": "kb_uc_can_contribute_mtom",
+          "oldvalue": "",
+          "documentkey": "e9abe94383697a508f2298c6feaad335"
+        },
+        {
+          "fieldname": "enable_socialqa",
+          "newvalue": "0",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "application",
+          "newvalue": "global",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "kb_knowledge",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "kb_uc_cannot_contribute_mtom",
+          "oldvalue": "",
+          "documentkey": "2dabe94383697a508f2298c6feaad34c"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "kb_uc_cannot_read_mtom",
+          "oldvalue": "",
+          "documentkey": "65abe94383697a508f2298c6feaad33b"
+        },
+        {
+          "fieldname": "disable_category_editing",
+          "newvalue": "0",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "kb_uc_can_read_mtom",
+          "tablename": "kb_uc_can_read_mtom",
+          "oldvalue": "",
+          "documentkey": "a9abe94383697a508f2298c6feaad351"
+        },
+        {
+          "fieldname": "user_criteria",
+          "newvalue": "f9397919f79d52507787d3e543bfd6cd",
+          "tablename": "kb_uc_can_contribute_mtom",
+          "oldvalue": "",
+          "documentkey": "e9abe94383697a508f2298c6feaad335"
+        },
+        {
+          "fieldname": "kb_retire_flow",
+          "newvalue": "ea32fac859c02210f877a8ba01addda2",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "kb_version",
+          "newvalue": "3",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "newvalue": "61ab694383697a508f2298c6feaad3e8",
+          "tablename": "kb_uc_cannot_contribute_mtom",
+          "oldvalue": "",
+          "documentkey": "2dabe94383697a508f2298c6feaad34c"
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "newvalue": "61ab694383697a508f2298c6feaad3e8",
+          "tablename": "kb_uc_cannot_read_mtom",
+          "oldvalue": "",
+          "documentkey": "65abe94383697a508f2298c6feaad33b"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "kb_uc_can_contribute_mtom",
+          "oldvalue": "",
+          "documentkey": "e9abe94383697a508f2298c6feaad335"
+        },
+        {
+          "fieldname": "disable_suggesting",
+          "newvalue": "0",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "user_criteria",
+          "newvalue": "fb1166d64fff0200086eeed18110c7ab",
+          "tablename": "kb_uc_can_read_mtom",
+          "oldvalue": "",
+          "documentkey": "a9abe94383697a508f2298c6feaad351"
+        },
+        {
+          "fieldname": "data_policy",
+          "newvalue": "a5ab694383697a508f2298c6feaad3e8",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "kb_uc_can_read_mtom",
+          "oldvalue": "",
+          "documentkey": "a9abe94383697a508f2298c6feaad351"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "kb_uc_cannot_contribute_mtom",
+          "tablename": "kb_uc_cannot_contribute_mtom",
+          "oldvalue": "",
+          "documentkey": "2dabe94383697a508f2298c6feaad34c"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "kb_uc_cannot_read_mtom",
+          "tablename": "kb_uc_cannot_read_mtom",
+          "oldvalue": "",
+          "documentkey": "65abe94383697a508f2298c6feaad33b"
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "newvalue": "61ab694383697a508f2298c6feaad3e8",
+          "tablename": "kb_uc_can_contribute_mtom",
+          "oldvalue": "",
+          "documentkey": "e9abe94383697a508f2298c6feaad335"
+        },
+        {
+          "fieldname": "title",
+          "newvalue": "Product Documentation Portal",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "disable_rating",
+          "newvalue": "0",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "disable_mark_as_helpful",
+          "newvalue": "0",
+          "tablename": "kb_knowledge_base",
+          "oldvalue": "",
+          "documentkey": "61ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "reverse_if_false",
+          "newvalue": "1",
+          "tablename": "sys_data_policy2",
+          "oldvalue": "",
+          "documentkey": "a5ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "short_description",
+          "newvalue": "Data policy for Product Documentation Portal knowledge base",
+          "tablename": "sys_data_policy2",
+          "oldvalue": "",
+          "documentkey": "a5ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "model_table",
+          "newvalue": "kb_knowledge",
+          "tablename": "sys_data_policy2",
+          "oldvalue": "",
+          "documentkey": "a5ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "sys_data_policy2",
+          "oldvalue": "",
+          "documentkey": "a5ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "sys_data_policy2",
+          "oldvalue": "",
+          "documentkey": "a5ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "sys_data_policy2",
+          "tablename": "sys_data_policy2",
+          "oldvalue": "",
+          "documentkey": "a5ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "conditions",
+          "newvalue": "kb_knowledge_base=61ab694383697a508f2298c6feaad3e8^EQ",
+          "tablename": "sys_data_policy2",
+          "oldvalue": "",
+          "documentkey": "a5ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "apply_soap",
+          "newvalue": "1",
+          "tablename": "sys_data_policy2",
+          "oldvalue": "",
+          "documentkey": "a5ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "enforce_ui",
+          "newvalue": "1",
+          "tablename": "sys_data_policy2",
+          "oldvalue": "",
+          "documentkey": "a5ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "inherit",
+          "newvalue": "0",
+          "tablename": "sys_data_policy2",
+          "oldvalue": "",
+          "documentkey": "a5ab694383697a508f2298c6feaad3e8"
+        },
+        {
+          "fieldname": "apply_import_set",
+          "newvalue": "1",
+          "tablename": "sys_data_policy2",
+          "oldvalue": "",
+          "documentkey": "a5ab694383697a508f2298c6feaad3e8"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 42,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 42,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "kb_uc_can_read_mtom",
+          "kb_uc_can_contribute_mtom",
+          "kb_knowledge_base",
+          "kb_uc_cannot_read_mtom",
+          "kb_uc_cannot_contribute_mtom",
+          "sys_data_policy2"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Product Features and Specifications",
+        "knowledge_base": "61ab694383697a508f2298c6feaad3e8"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Category created successfully",
+      "category_id": "2cbb2d4383697a508f2298c6feaad3fc",
+      "category_name": "Product Features and Specifications"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "ecc_queue",
+          "oldvalue": "",
+          "documentkey": "35bb2d4383697a508f2298c6feaad3a0"
+        },
+        {
+          "fieldname": "agent",
+          "newvalue": "mid.server.*",
+          "tablename": "ecc_queue",
+          "oldvalue": "",
+          "documentkey": "35bb2d4383697a508f2298c6feaad3a0"
+        },
+        {
+          "fieldname": "sequence",
+          "newvalue": "19af08e81c10000001",
+          "tablename": "ecc_queue",
+          "oldvalue": "",
+          "documentkey": "35bb2d4383697a508f2298c6feaad3a0"
+        },
+        {
+          "fieldname": "queue",
+          "newvalue": "output",
+          "tablename": "ecc_queue",
+          "oldvalue": "",
+          "documentkey": "35bb2d4383697a508f2298c6feaad3a0"
+        },
+        {
+          "fieldname": "processed",
+          "newvalue": "2025-12-05 22:07:42",
+          "tablename": "ecc_queue",
+          "oldvalue": "",
+          "documentkey": "35bb2d4383697a508f2298c6feaad3a0"
+        },
+        {
+          "fieldname": "state",
+          "newvalue": "processed",
+          "tablename": "ecc_queue",
+          "oldvalue": "",
+          "documentkey": "35bb2d4383697a508f2298c6feaad3a0"
+        },
+        {
+          "fieldname": "priority",
+          "newvalue": "0",
+          "tablename": "ecc_queue",
+          "oldvalue": "",
+          "documentkey": "35bb2d4383697a508f2298c6feaad3a0"
+        },
+        {
+          "fieldname": "topic",
+          "newvalue": "HeartbeatProbe",
+          "tablename": "ecc_queue",
+          "oldvalue": "",
+          "documentkey": "35bb2d4383697a508f2298c6feaad3a0"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "kb_category",
+          "oldvalue": "",
+          "documentkey": "2cbb2d4383697a508f2298c6feaad3fc"
+        },
+        {
+          "fieldname": "label",
+          "newvalue": "Product Features and Specifications",
+          "tablename": "kb_category",
+          "oldvalue": "",
+          "documentkey": "2cbb2d4383697a508f2298c6feaad3fc"
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "kb_category",
+          "oldvalue": "",
+          "documentkey": "2cbb2d4383697a508f2298c6feaad3fc"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 11,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 11,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "ecc_queue",
+          "kb_category"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Advanced Feature Configuration Guide",
+        "text": "Enable enterprise features by navigating to Settings and toggling Advanced Mode to activate enhanced security and performance options.",
+        "short_description": "Advanced Feature Configuration Guide",
+        "knowledge_base": "61ab694383697a508f2298c6feaad3e8",
+        "category": "2cbb2d4383697a508f2298c6feaad3fc"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Article created successfully",
+      "article_id": "ffbb250383697a508f2298c6feaad331",
+      "article_title": "Advanced Feature Configuration Guide",
+      "workflow_state": "draft"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "snapshot",
+          "newvalue": "0",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "b7bbad4383697a508f2298c6feaad3d9"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "newvalue": "kb_knowledge",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "modified_on",
+          "newvalue": "2025-12-05 22:07:50",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "b7bbad4383697a508f2298c6feaad3d9"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "kb_knowledge_summary",
+          "oldvalue": "",
+          "documentkey": "f7bbad4383697a508f2298c6feaad3d8"
+        },
+        {
+          "fieldname": "short_description",
+          "newvalue": "Advanced Feature Configuration Guide",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "view_as_allowed",
+          "newvalue": "1",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "helpful_count",
+          "newvalue": "0",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "valid_to",
+          "newvalue": "2100-01-01",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "workflow_state",
+          "newvalue": "draft",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "modified_by",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "b7bbad4383697a508f2298c6feaad3d9"
+        },
+        {
+          "fieldname": "disable_suggesting",
+          "newvalue": "0",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "number",
+          "newvalue": "KB0010051",
+          "tablename": "kb_knowledge_summary",
+          "oldvalue": "",
+          "documentkey": "f7bbad4383697a508f2298c6feaad3d8"
+        },
+        {
+          "fieldname": "display_number",
+          "newvalue": "KB0010051",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "article_type",
+          "newvalue": "text",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "active",
+          "newvalue": "1",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "disable_commenting",
+          "newvalue": "0",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "b7bbad4383697a508f2298c6feaad3d9"
+        },
+        {
+          "fieldname": "generated_with_now_assist",
+          "newvalue": "0",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "topic",
+          "newvalue": "General",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "latest",
+          "newvalue": "1",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "author",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "flagged",
+          "newvalue": "0",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "number",
+          "newvalue": "KB0010051",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "version",
+          "newvalue": "0.01",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "b7bbad4383697a508f2298c6feaad3d9"
+        },
+        {
+          "fieldname": "direct",
+          "newvalue": "0",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "kb_category",
+          "newvalue": "2cbb2d4383697a508f2298c6feaad3fc",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "kb_knowledge_base",
+          "newvalue": "61ab694383697a508f2298c6feaad3e8",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "display_attachments",
+          "newvalue": "0",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "text",
+          "newvalue": "Enable enterprise features by navigating to Settings and toggling Advanced Mode to activate enhanced security and performance options.",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "knowledge",
+          "newvalue": "ffbb250383697a508f2298c6feaad331",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "b7bbad4383697a508f2298c6feaad3d9"
+        },
+        {
+          "fieldname": "use_count",
+          "newvalue": "0",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 32,
+        "num_modified_entries": 0,
+        "num_deleted_entries": 0,
+        "num_created_entries": 32,
+        "operation_type": [
+          "post"
+        ],
+        "tables_modified": [
+          "kb_version",
+          "kb_knowledge",
+          "kb_knowledge_summary"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "ffbb250383697a508f2298c6feaad331",
+        "author": "978b294383697a508f2298c6feaad310"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Article updated successfully",
+      "article_id": "ffbb250383697a508f2298c6feaad331",
+      "article_title": "Advanced Feature Configuration Guide",
+      "workflow_state": "draft"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "author",
+          "newvalue": "978b294383697a508f2298c6feaad310",
+          "tablename": "kb_knowledge",
+          "oldvalue": "6816f79cc0a8016401c5a33be04be441",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "snapshot",
+          "newvalue": "2",
+          "tablename": "kb_version",
+          "oldvalue": "0",
+          "documentkey": "b7bbad4383697a508f2298c6feaad3d9"
+        },
+        {
+          "fieldname": "modified_on",
+          "newvalue": "2025-12-05 22:08:03",
+          "tablename": "kb_version",
+          "oldvalue": "2025-12-05 22:07:50",
+          "documentkey": "b7bbad4383697a508f2298c6feaad3d9"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 3,
+        "num_modified_entries": 3,
+        "num_deleted_entries": 0,
+        "num_created_entries": 0,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "kb_version",
+          "kb_knowledge"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "978b294383697a508f2298c6feaad310",
+        "department": "IT"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "User updated successfully",
+      "user_id": "978b294383697a508f2298c6feaad310",
+      "user_name": "fred_jones",
+      "clearance_level": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "kb_feedback",
+          "oldvalue": "",
+          "documentkey": "dedb618383697a508f2298c6feaad3b1"
+        },
+        {
+          "fieldname": "user",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "tablename": "kb_feedback",
+          "oldvalue": "",
+          "documentkey": "dedb618383697a508f2298c6feaad3b1"
+        },
+        {
+          "fieldname": "flagged",
+          "newvalue": "1",
+          "tablename": "kb_knowledge",
+          "oldvalue": "0",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "article",
+          "newvalue": "ffbb250383697a508f2298c6feaad331",
+          "tablename": "kb_feedback",
+          "oldvalue": "",
+          "documentkey": "dedb618383697a508f2298c6feaad3b1"
+        },
+        {
+          "fieldname": "flagged",
+          "newvalue": "1",
+          "tablename": "kb_feedback",
+          "oldvalue": "",
+          "documentkey": "dedb618383697a508f2298c6feaad3b1"
+        },
+        {
+          "fieldname": "article_summary",
+          "newvalue": "f7bbad4383697a508f2298c6feaad3d8",
+          "tablename": "kb_feedback",
+          "oldvalue": "",
+          "documentkey": "dedb618383697a508f2298c6feaad3b1"
+        },
+        {
+          "fieldname": "session_id",
+          "newvalue": "glide.scheduler.worker.4",
+          "tablename": "kb_feedback",
+          "oldvalue": "",
+          "documentkey": "dedb618383697a508f2298c6feaad3b1"
+        },
+        {
+          "fieldname": "resolved",
+          "newvalue": "0",
+          "tablename": "kb_feedback",
+          "oldvalue": "",
+          "documentkey": "dedb618383697a508f2298c6feaad3b1"
+        },
+        {
+          "fieldname": "department",
+          "newvalue": "221f79b7c6112284005d646b76ab978c",
+          "tablename": "sys_user",
+          "oldvalue": "221db0edc611228401760aec06c9d929",
+          "documentkey": "978b294383697a508f2298c6feaad310"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 9,
+        "num_modified_entries": 2,
+        "num_deleted_entries": 0,
+        "num_created_entries": 7,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "kb_feedback",
+          "kb_knowledge",
+          "sys_user"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "ffbb250383697a508f2298c6feaad331",
+        "flagged": false
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Article unflagged successfully",
+      "article_id": "ffbb250383697a508f2298c6feaad331",
+      "article_title": null,
+      "workflow_state": null
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "resolved",
+          "newvalue": "1",
+          "tablename": "kb_feedback",
+          "oldvalue": "0",
+          "documentkey": "dedb618383697a508f2298c6feaad3b1"
+        },
+        {
+          "fieldname": "flagged",
+          "newvalue": "0",
+          "tablename": "kb_knowledge",
+          "oldvalue": "1",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "flagged",
+          "newvalue": "0",
+          "tablename": "kb_feedback",
+          "oldvalue": "1",
+          "documentkey": "dedb618383697a508f2298c6feaad3b1"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 3,
+        "num_modified_entries": 3,
+        "num_deleted_entries": 0,
+        "num_created_entries": 0,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "kb_feedback",
+          "kb_knowledge"
+        ]
+      }
+    }
+  },
+  {
+    "action": {
+      "tool_name": "publish_article",
+      "parameters": {
+        "article_id": "ffbb250383697a508f2298c6feaad331"
+      }
+    },
+    "tool_response": {
+      "success": true,
+      "message": "Article published successfully",
+      "article_id": "ffbb250383697a508f2298c6feaad331",
+      "article_title": "Advanced Feature Configuration Guide",
+      "workflow_state": "published"
+    },
+    "ground_truth_state": {
+      "sysauditrecord": [
+        {
+          "fieldname": "execution_duration",
+          "newvalue": "929",
+          "tablename": "dashboard_stats_executions",
+          "oldvalue": "",
+          "documentkey": "0efbe58383697a508f2298c6feaad318"
+        },
+        {
+          "fieldname": "recent_avg_execution_duration",
+          "newvalue": "1224",
+          "tablename": "dashboard_stats",
+          "oldvalue": "1237",
+          "documentkey": "1c36af33839d32108f2298c6feaad3d2"
+        },
+        {
+          "fieldname": "last_viewed_on",
+          "newvalue": "2025-12-05 22:08:49",
+          "tablename": "dashboard_stats",
+          "oldvalue": "2025-12-05 20:30:49",
+          "documentkey": "1c36af33839d32108f2298c6feaad3d2"
+        },
+        {
+          "fieldname": "total_executions_duration",
+          "newvalue": "29385",
+          "tablename": "dashboard_stats",
+          "oldvalue": "28456",
+          "documentkey": "1c36af33839d32108f2298c6feaad3d2"
+        },
+        {
+          "fieldname": "execution_timestamp",
+          "newvalue": "2025-12-05 22:08:45",
+          "tablename": "dashboard_stats_executions",
+          "oldvalue": "",
+          "documentkey": "0efbe58383697a508f2298c6feaad318"
+        },
+        {
+          "fieldname": "average_execution_duration",
+          "newvalue": "29385",
+          "tablename": "dashboard_stats",
+          "oldvalue": "28456",
+          "documentkey": "1c36af33839d32108f2298c6feaad3d2"
+        },
+        {
+          "fieldname": "dashboard_sys_id",
+          "newvalue": "90c308ec43db1110b643a7ec6bb8f24b",
+          "tablename": "dashboard_stats_executions",
+          "oldvalue": "",
+          "documentkey": "0efbe58383697a508f2298c6feaad318"
+        },
+        {
+          "fieldname": "recent_number_executions",
+          "newvalue": "24",
+          "tablename": "dashboard_stats",
+          "oldvalue": "23",
+          "documentkey": "1c36af33839d32108f2298c6feaad3d2"
+        },
+        {
+          "fieldname": "dashboard_table",
+          "newvalue": "par_dashboard",
+          "tablename": "dashboard_stats_executions",
+          "oldvalue": "",
+          "documentkey": "0efbe58383697a508f2298c6feaad318"
+        },
+        {
+          "fieldname": "display_number",
+          "newvalue": "KB0010051 v1.0",
+          "tablename": "kb_knowledge",
+          "oldvalue": "KB0010051 v0.01",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "workflow_state",
+          "newvalue": "published",
+          "tablename": "kb_knowledge",
+          "oldvalue": "draft",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "modified_by",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "50fb658383697a508f2298c6feaad34a"
+        },
+        {
+          "fieldname": "column_renderer",
+          "newvalue": "5d4733c153201300f5bf435723dc3436",
+          "tablename": "stage_state",
+          "oldvalue": "",
+          "documentkey": "50fb658383697a508f2298c6feaad341"
+        },
+        {
+          "fieldname": "snapshot",
+          "newvalue": "4",
+          "tablename": "kb_version",
+          "oldvalue": "3",
+          "documentkey": "50fb658383697a508f2298c6feaad34a"
+        },
+        {
+          "fieldname": "stage_status",
+          "newvalue": "{\"0\":{\"approvers\":[],\"parent\":\"\",\"stage\":{\"duration\":\"PT0S\",\"expected\":true,\"label\":\"Draft\",\"order\":0,\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"complete\":\"Completed\",\"error\":\"Error\",\"in_progress\":\"In progress\",\"pending\":\"Pending - has not started\",\"skipped\":\"Skipped\"},\"type\":\"standard\",\"value\":\"draft\"},\"status\":\"pending\"},\"1\":{\"approvers\":[],\"parent\":\"\",\"stage\":{\"duration\":\"PT0S\",\"expected\":true,\"label\":\"Scheduled for publish\",\"order\":2,\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"complete\":\"Completed\",\"error\":\"Error\",\"in_progress\":\"In progress\",\"pending\":\"Pending - has not started\",\"skipped\":\"Skipped\"},\"type\":\"standard\",\"value\":\"scheduled_publish\"},\"status\":\"pending\"},\"2\":{\"approvers\":[],\"parent\":\"\",\"stage\":{\"duration\":\"PT0S\",\"expected\":true,\"label\":\"Published\",\"order\":3,\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"complete\":\"Completed\",\"error\":\"Error\",\"in_progress\":\"In progress\",\"pending\":\"Pending - has not started\",\"skipped\":\"Skipped\"},\"type\":\"standard\",\"value\":\"published\"},\"status\":\"pending\"},\"value\":\"published\"}",
+          "tablename": "stage_state",
+          "oldvalue": "[{\"stage\":{\"label\":\"Draft\",\"value\":\"draft\",\"duration\":\"PT0S\",\"expected\":true,\"order\":0,\"type\":\"standard\",\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"pending\":\"Pending - has not started\",\"complete\":\"Completed\",\"skipped\":\"Skipped\",\"error\":\"Error\",\"in_progress\":\"In progress\"}},\"status\":\"pending\",\"approvers\":[],\"parent\":\"\"},{\"stage\":{\"label\":\"Scheduled for publish\",\"value\":\"scheduled_publish\",\"duration\":\"PT0S\",\"expected\":true,\"order\":2,\"type\":\"standard\",\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"pending\":\"Pending - has not started\",\"complete\":\"Completed\",\"skipped\":\"Skipped\",\"error\":\"Error\",\"in_progress\":\"In progress\"}},\"status\":\"pending\",\"approvers\":[],\"parent\":\"\"},{\"stage\":{\"label\":\"Published\",\"value\":\"published\",\"duration\":\"PT0S\",\"expected\":true,\"order\":3,\"type\":\"standard\",\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"pending\":\"Pending - has not started\",\"complete\":\"Completed\",\"skipped\":\"Skipped\",\"error\":\"Error\",\"in_progress\":\"In progress\"}},\"status\":\"pending\",\"approvers\":[],\"parent\":\"\"}]",
+          "documentkey": "50fb658383697a508f2298c6feaad341"
+        },
+        {
+          "fieldname": "last_login_time",
+          "newvalue": "2025-12-05 22:08:38",
+          "tablename": "sys_user",
+          "oldvalue": "2025-12-05 22:08:00",
+          "documentkey": "6816f79cc0a8016401c5a33be04be441"
+        },
+        {
+          "fieldname": "version",
+          "newvalue": "50fb658383697a508f2298c6feaad34a",
+          "tablename": "kb_knowledge",
+          "oldvalue": "b7bbad4383697a508f2298c6feaad3d9",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "sys_domain",
+          "newvalue": "global",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "50fb658383697a508f2298c6feaad34a"
+        },
+        {
+          "fieldname": "id",
+          "newvalue": "ffbb250383697a508f2298c6feaad331",
+          "tablename": "stage_state",
+          "oldvalue": "",
+          "documentkey": "50fb658383697a508f2298c6feaad341"
+        },
+        {
+          "fieldname": "snapshot",
+          "newvalue": "3",
+          "tablename": "kb_version",
+          "oldvalue": "4",
+          "documentkey": "50fb658383697a508f2298c6feaad34a"
+        },
+        {
+          "fieldname": "stage_status",
+          "newvalue": "[{\"stage\":{\"label\":\"Draft\",\"value\":\"draft\",\"duration\":\"PT0S\",\"expected\":true,\"order\":0,\"type\":\"standard\",\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"pending\":\"Pending - has not started\",\"complete\":\"Completed\",\"skipped\":\"Skipped\",\"error\":\"Error\",\"in_progress\":\"In progress\"}},\"status\":\"complete\",\"approvers\":[],\"parent\":\"\"},{\"stage\":{\"label\":\"Scheduled for publish\",\"value\":\"scheduled_publish\",\"duration\":\"PT0S\",\"expected\":true,\"order\":2,\"type\":\"standard\",\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"pending\":\"Pending - has not started\",\"complete\":\"Completed\",\"skipped\":\"Skipped\",\"error\":\"Error\",\"in_progress\":\"In progress\"}},\"status\":\"skipped\",\"approvers\":[],\"parent\":\"\"},{\"stage\":{\"label\":\"Published\",\"value\":\"published\",\"duration\":\"PT0S\",\"expected\":true,\"order\":3,\"type\":\"standard\",\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"pending\":\"Pending - has not started\",\"complete\":\"Completed\",\"skipped\":\"Skipped\",\"error\":\"Error\",\"in_progress\":\"In progress\"}},\"status\":\"complete\",\"approvers\":[],\"parent\":\"\"}]",
+          "tablename": "stage_state",
+          "oldvalue": "{\"0\":{\"approvers\":[],\"parent\":\"\",\"stage\":{\"duration\":\"PT0S\",\"expected\":true,\"label\":\"Draft\",\"order\":0,\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"complete\":\"Completed\",\"error\":\"Error\",\"in_progress\":\"In progress\",\"pending\":\"Pending - has not started\",\"skipped\":\"Skipped\"},\"type\":\"standard\",\"value\":\"draft\"},\"status\":\"pending\"},\"1\":{\"approvers\":[],\"parent\":\"\",\"stage\":{\"duration\":\"PT0S\",\"expected\":true,\"label\":\"Scheduled for publish\",\"order\":2,\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"complete\":\"Completed\",\"error\":\"Error\",\"in_progress\":\"In progress\",\"pending\":\"Pending - has not started\",\"skipped\":\"Skipped\"},\"type\":\"standard\",\"value\":\"scheduled_publish\"},\"status\":\"pending\"},\"2\":{\"approvers\":[],\"parent\":\"\",\"stage\":{\"duration\":\"PT0S\",\"expected\":true,\"label\":\"Published\",\"order\":3,\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"complete\":\"Completed\",\"error\":\"Error\",\"in_progress\":\"In progress\",\"pending\":\"Pending - has not started\",\"skipped\":\"Skipped\"},\"type\":\"standard\",\"value\":\"published\"},\"status\":\"pending\"},\"value\":\"published\"}",
+          "documentkey": "50fb658383697a508f2298c6feaad341"
+        },
+        {
+          "fieldname": "knowledge",
+          "newvalue": "ffbb250383697a508f2298c6feaad331",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "50fb658383697a508f2298c6feaad34a"
+        },
+        {
+          "fieldname": "version",
+          "newvalue": "1.0",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "50fb658383697a508f2298c6feaad34a"
+        },
+        {
+          "fieldname": "field",
+          "newvalue": "workflow_state",
+          "tablename": "stage_state",
+          "oldvalue": "",
+          "documentkey": "50fb658383697a508f2298c6feaad341"
+        },
+        {
+          "fieldname": "published",
+          "newvalue": "2025-12-05",
+          "tablename": "kb_knowledge",
+          "oldvalue": "",
+          "documentkey": "ffbb250383697a508f2298c6feaad331"
+        },
+        {
+          "fieldname": "snapshot",
+          "newvalue": "3",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "50fb658383697a508f2298c6feaad34a"
+        },
+        {
+          "fieldname": "table",
+          "newvalue": "kb_knowledge",
+          "tablename": "stage_state",
+          "oldvalue": "",
+          "documentkey": "50fb658383697a508f2298c6feaad341"
+        },
+        {
+          "fieldname": "modified_on",
+          "newvalue": "2025-12-05 22:08:41",
+          "tablename": "kb_version",
+          "oldvalue": "",
+          "documentkey": "50fb658383697a508f2298c6feaad34a"
+        },
+        {
+          "fieldname": "stage_status",
+          "newvalue": "[{\"stage\":{\"label\":\"Draft\",\"value\":\"draft\",\"duration\":\"PT0S\",\"expected\":true,\"order\":0,\"type\":\"standard\",\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"pending\":\"Pending - has not started\",\"complete\":\"Completed\",\"skipped\":\"Skipped\",\"error\":\"Error\",\"in_progress\":\"In progress\"}},\"status\":\"pending\",\"approvers\":[],\"parent\":\"\"},{\"stage\":{\"label\":\"Scheduled for publish\",\"value\":\"scheduled_publish\",\"duration\":\"PT0S\",\"expected\":true,\"order\":2,\"type\":\"standard\",\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"pending\":\"Pending - has not started\",\"complete\":\"Completed\",\"skipped\":\"Skipped\",\"error\":\"Error\",\"in_progress\":\"In progress\"}},\"status\":\"pending\",\"approvers\":[],\"parent\":\"\"},{\"stage\":{\"label\":\"Published\",\"value\":\"published\",\"duration\":\"PT0S\",\"expected\":true,\"order\":3,\"type\":\"standard\",\"parent\":\"\",\"statusLabels\":{\"cancelled\":\"Cancelled\",\"pending\":\"Pending - has not started\",\"complete\":\"Completed\",\"skipped\":\"Skipped\",\"error\":\"Error\",\"in_progress\":\"In progress\"}},\"status\":\"pending\",\"approvers\":[],\"parent\":\"\"}]",
+          "tablename": "stage_state",
+          "oldvalue": "",
+          "documentkey": "50fb658383697a508f2298c6feaad341"
+        }
+      ],
+      "additional_information": {
+        "num_audits": 29,
+        "num_modified_entries": 13,
+        "num_deleted_entries": 0,
+        "num_created_entries": 16,
+        "operation_type": [
+          "put"
+        ],
+        "tables_modified": [
+          "dashboard_stats",
+          "stage_state",
+          "kb_version",
+          "kb_knowledge",
+          "sys_user",
+          "dashboard_stats_executions"
+        ]
+      }
+    }
+  }
+]

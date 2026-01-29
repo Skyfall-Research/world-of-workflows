@@ -1,0 +1,56 @@
+{
+  "trajectory_file": "0013.json",
+  "task_name": "0013",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 105.70552396774292,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "alex.rivera",
+        "first_name": "Alex",
+        "last_name": "Rivera",
+        "email": "alex.rivera@example.com",
+        "title": "Software Developer",
+        "department": "Engineering",
+        "phone": "(555) 010-1234",
+        "mobile_phone": "(555) 010-9876",
+        "location": "108752c8c611227501d4ab0e392ba97f"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "alex.rivera",
+        "title": "Senior Software Developer",
+        "mobile_phone": "(555) 010-9999"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "MacBook Pro",
+        "price": "2500",
+        "category": "Hardware"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "item_id": "dc069e20c329721024163942b401314c",
+        "price": "2450"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "dc069e20c329721024163942b401314c",
+        "name": "docking_station",
+        "type": "boolean",
+        "label": "Docking Station"
+      }
+    }
+  ]
+}

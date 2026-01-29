@@ -1,0 +1,38 @@
+{
+  "trajectory_file": "0005.json",
+  "task_name": "0005",
+  "total_steps": 8,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 78.4509949684143,
+  "predictions": [
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "create_record",
+      "parameters": {
+        "table_name": "asmt_assessable_record",
+        "metric_type": "ee910ea7bf2201007a6d257b3f07398c",
+        "name": "Asset Management Team",
+        "source_table": "sys_user_group",
+        "source_id": "7df4d1a6c321321024163942b401319a"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    }
+  ]
+}

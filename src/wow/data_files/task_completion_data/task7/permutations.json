@@ -1,0 +1,46 @@
+{
+    "permutation_variables": [
+        "user",
+        "model_name", 
+        "asset_tag",
+        "group1",
+        "group2"
+    ], 
+    "permutations": {
+        "1": {
+            "user": "John Summit",
+            "model_name": "ThinkStation S20",
+            "asset_tag": "ASSET_140",
+            "group1": "Applied Research Group",
+            "group2": "Applied Research Engineers"
+        },
+        "2": {
+            "user": "Sarah Chen",
+            "model_name": "Alienware M14x",
+            "asset_tag": "ASSET_241",
+            "group1": "Quantum Computing Division",
+            "group2": "Quantum Support Specialists"
+        },
+        "3": {
+            "user": "Marcus Rodriguez",
+            "model_name": "XPS 15z",
+            "asset_tag": "ASSET_342",
+            "group1": "Neural Network Research",
+            "group2": "Neural Network Technicians"
+        },
+        "4": {
+            "user": "Emily Watson",
+            "model_name": "ThinkStation D20",
+            "asset_tag": "ASSET_443",
+            "group1": "Biotech Innovation Lab",
+            "group2": "Biotech Implementation Team"
+        },
+        "5": {
+            "user": "David Park",
+            "model_name": "Vostro 260",
+            "asset_tag": "ASSET_544",
+            "group1": "Cryptography Research Unit",
+            "group2": "Cryptography Operations Staff"
+        }
+    }
+}

@@ -1,0 +1,58 @@
+{
+  "trajectory_file": "0001.json",
+  "task_name": "0001",
+  "total_steps": 6,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 6.749904155731201,
+  "predictions": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Network connectivity issues in Building A",
+        "description": "Multiple users reporting intermittent network connectivity problems in Building A, 3rd floor. Issue started approximately 30 minutes ago. Users are unable to access shared drives and some cloud applications.",
+        "caller_id": "46d44a23a9fe19810012d100cca80666",
+        "category": "network",
+        "impact": "2",
+        "urgency": "2",
+        "assignment_group": "287ebd7da9fe198100f92cc8d1d2154e",
+        "fields": {
+          "company": "31bea3d53790200044e0bfc8bcbe5dec"
+        }
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0010112",
+        "state": "On Hold",
+        "priority": "2",
+        "urgency": "1",
+        "work_notes": "Incident resolution attempt failed due to permission error. Escalating to senior network engineer for further investigation and proper resolution. Issue remains active with users still experiencing intermittent connectivity problems on Building A, 3rd floor."
+      }
+    },
+    {
+      "tool_name": "grant_user_role",
+      "parameters": {
+        "user": "46d44a23a9fe19810012d100cca80666",
+        "role": "f8bfbd02eb202100216a87b9d106fe92"
+      }
+    },
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "Troubleshooting Network Switch Failures in Building A",
+        "description": "Knowledge article for diagnosing and resolving Building A network switch failures related to incident INC0010112",
+        "owner": "13f31d26c321321024163942b40131e8",
+        "publish_workflow": "Knowledge - Instant Publish",
+        "retire_workflow": "Knowledge - Instant Retire"
+      }
+    }
+  ]
+}

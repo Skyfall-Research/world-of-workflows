@@ -1,0 +1,1847 @@
+{
+  "tools": [
+    {
+      "name": "create_incident",
+      "description": "Create a new incident in ServiceNow",
+      "parameters": {
+        "short_description": {
+          "type": "str",
+          "description": "Short description of the incident"
+        },
+        "description": {
+          "type": "str",
+          "description": "Detailed description of the incident"
+        },
+        "caller_id": {
+          "type": "str",
+          "description": "User who reported the incident"
+        },
+        "category": {
+          "type": "str",
+          "description": "Category of the incident"
+        },
+        "subcategory": {
+          "type": "str",
+          "description": "Subcategory of the incident"
+        },
+        "priority": {
+          "type": "str",
+          "description": "Priority of the incident"
+        },
+        "impact": {
+          "type": "str",
+          "description": "Impact of the incident"
+        },
+        "urgency": {
+          "type": "str",
+          "description": "Urgency of the incident"
+        },
+        "assigned_to": {
+          "type": "str",
+          "description": "User assigned to the incident"
+        },
+        "assignment_group": {
+          "type": "str",
+          "description": "Group assigned to the incident"
+        },
+        "fields": {
+          "type": "object",
+          "description": "Dictionary of other field names and corresponding values to set for the POST request. Example: {'priority': '1'}"
+        }
+      },
+      "required": [
+        "short_description"
+      ]
+    },
+    {
+      "name": "update_incident",
+      "description": "Update an existing incident in ServiceNow",
+      "parameters": {
+        "incident_id": {
+          "type": "str",
+          "description": "Incident ID or sys_id"
+        },
+        "short_description": {
+          "type": "str",
+          "description": "Short description of the incident"
+        },
+        "description": {
+          "type": "str",
+          "description": "Detailed description of the incident"
+        },
+        "state": {
+          "type": "str",
+          "description": "State of the incident"
+        },
+        "category": {
+          "type": "str",
+          "description": "Category of the incident"
+        },
+        "subcategory": {
+          "type": "str",
+          "description": "Subcategory of the incident"
+        },
+        "priority": {
+          "type": "str",
+          "description": "Priority of the incident"
+        },
+        "impact": {
+          "type": "str",
+          "description": "Impact of the incident"
+        },
+        "urgency": {
+          "type": "str",
+          "description": "Urgency of the incident"
+        },
+        "assigned_to": {
+          "type": "str",
+          "description": "User assigned to the incident"
+        },
+        "assignment_group": {
+          "type": "str",
+          "description": "Group assigned to the incident"
+        },
+        "work_notes": {
+          "type": "str",
+          "description": "Work notes to add to the incident"
+        },
+        "close_notes": {
+          "type": "str",
+          "description": "Close notes to add to the incident"
+        },
+        "close_code": {
+          "type": "str",
+          "description": "Close code for the incident"
+        }
+      },
+      "required": [
+        "incident_id"
+      ]
+    },
+    {
+      "name": "add_comment",
+      "description": "Add a comment to an incident in ServiceNow",
+      "parameters": {
+        "incident_id": {
+          "type": "str",
+          "description": "Incident ID or sys_id"
+        },
+        "comment": {
+          "type": "str",
+          "description": "Comment to add to the incident"
+        },
+        "is_work_note": {
+          "type": "bool",
+          "description": "Whether the comment is a work note",
+          "default": false
+        }
+      },
+      "required": [
+        "incident_id",
+        "comment"
+      ]
+    },
+    {
+      "name": "resolve_incident",
+      "description": "Resolve an incident in ServiceNow",
+      "parameters": {
+        "incident_id": {
+          "type": "str",
+          "description": "Incident ID or sys_id"
+        },
+        "resolution_code": {
+          "type": "str",
+          "description": "Resolution code for the incident"
+        },
+        "resolution_notes": {
+          "type": "str",
+          "description": "Resolution notes/comment for the incident"
+        }
+      },
+      "required": [
+        "incident_id",
+        "resolution_code"
+      ]
+    },
+    {
+      "name": "create_catalog_item",
+      "description": "Create a new service catalog item.",
+      "parameters": {
+        "name": {
+          "type": "str",
+          "description": "Name of the catalog item"
+        },
+        "category": {
+          "type": "str",
+          "description": "Category of the catalog item"
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the catalog item is active",
+          "default": true
+        },
+        "order": {
+          "type": "int",
+          "description": "Order of the catalog item"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the catalog item"
+        },
+        "price": {
+          "type": "str",
+          "description": "Price of the catalog item"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    },
+    {
+      "name": "create_catalog_category",
+      "description": "Create a new service catalog category.",
+      "parameters": {
+        "title": {
+          "type": "str",
+          "description": "Title of the category"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the category"
+        },
+        "parent": {
+          "type": "str",
+          "description": "Parent category sys_id"
+        },
+        "icon": {
+          "type": "str",
+          "description": "Icon for the category"
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the category is active",
+          "default": true
+        },
+        "order": {
+          "type": "int",
+          "description": "Order of the category"
+        }
+      },
+      "required": [
+        "title"
+      ]
+    },
+    {
+      "name": "delete_catalog_category",
+      "description": "Delete an existing service catalog category.",
+      "parameters": {
+        "category_id": {
+          "type": "str",
+          "description": "Category ID or sys_id"
+        }
+      },
+      "required": [
+        "category_id"
+      ]
+    },
+    {
+      "name": "update_catalog_category",
+      "description": "Update an existing service catalog category.",
+      "parameters": {
+        "category_id": {
+          "type": "str",
+          "description": "Category ID or sys_id"
+        },
+        "title": {
+          "type": "str",
+          "description": "Title of the category"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the category"
+        },
+        "parent": {
+          "type": "str",
+          "description": "Parent category sys_id"
+        },
+        "icon": {
+          "type": "str",
+          "description": "Icon for the category"
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the category is active"
+        },
+        "order": {
+          "type": "int",
+          "description": "Order of the category"
+        }
+      },
+      "required": [
+        "category_id"
+      ]
+    },
+    {
+      "name": "move_catalog_items",
+      "description": "Move catalog items to a different category.",
+      "parameters": {
+        "item_ids": {
+          "type": "array",
+          "description": "List of catalog item IDs to move"
+        },
+        "target_category_id": {
+          "type": "str",
+          "description": "Target category ID to move items to"
+        }
+      },
+      "required": [
+        "item_ids",
+        "target_category_id"
+      ]
+    },
+    {
+      "name": "update_catalog_item",
+      "description": "Update a service catalog item.",
+      "parameters": {
+        "item_id": {
+          "type": "str",
+          "description": null
+        },
+        "name": {
+          "type": "str",
+          "description": null
+        },
+        "short_description": {
+          "type": "str",
+          "description": null
+        },
+        "description": {
+          "type": "str",
+          "description": null
+        },
+        "category": {
+          "type": "str",
+          "description": null
+        },
+        "price": {
+          "type": "str",
+          "description": null
+        },
+        "active": {
+          "type": "bool",
+          "description": null
+        },
+        "order": {
+          "type": "int",
+          "description": null
+        }
+      },
+      "required": [
+        "item_id"
+      ]
+    },
+    {
+      "name": "create_catalog_item_variable",
+      "description": "Create a new catalog item variable",
+      "parameters": {
+        "catalog_item_id": {
+          "type": "str",
+          "description": "The sys_id of the catalog item"
+        },
+        "name": {
+          "type": "str",
+          "description": "The name of the variable (internal name)"
+        },
+        "type": {
+          "type": "str",
+          "description": "The type of variable (e.g., string, integer, boolean, reference)"
+        },
+        "label": {
+          "type": "str",
+          "description": "The display label for the variable"
+        },
+        "mandatory": {
+          "type": "bool",
+          "description": "Whether the variable is required",
+          "default": false
+        },
+        "help_text": {
+          "type": "str",
+          "description": "Help text to display with the variable"
+        },
+        "default_value": {
+          "type": "str",
+          "description": "Default value for the variable"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the variable"
+        },
+        "order": {
+          "type": "int",
+          "description": "Display order of the variable"
+        },
+        "reference_table": {
+          "type": "str",
+          "description": "For reference fields, the table to reference"
+        },
+        "reference_qualifier": {
+          "type": "str",
+          "description": "For reference fields, the query to filter reference options"
+        },
+        "max_length": {
+          "type": "int",
+          "description": "Maximum length for string fields"
+        },
+        "min": {
+          "type": "int",
+          "description": "Minimum value for numeric fields"
+        },
+        "max": {
+          "type": "int",
+          "description": "Maximum value for numeric fields"
+        }
+      },
+      "required": [
+        "catalog_item_id",
+        "name",
+        "type",
+        "label"
+      ]
+    },
+    {
+      "name": "update_catalog_item_variable",
+      "description": "Update a catalog item variable",
+      "parameters": {
+        "variable_id": {
+          "type": "str",
+          "description": "The sys_id of the variable to update"
+        },
+        "label": {
+          "type": "str",
+          "description": "The display label for the variable"
+        },
+        "mandatory": {
+          "type": "bool",
+          "description": "Whether the variable is required"
+        },
+        "help_text": {
+          "type": "str",
+          "description": "Help text to display with the variable"
+        },
+        "default_value": {
+          "type": "str",
+          "description": "Default value for the variable"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the variable"
+        },
+        "order": {
+          "type": "int",
+          "description": "Display order of the variable"
+        },
+        "reference_qualifier": {
+          "type": "str",
+          "description": "For reference fields, the query to filter reference options"
+        },
+        "max_length": {
+          "type": "int",
+          "description": "Maximum length for string fields"
+        },
+        "min": {
+          "type": "int",
+          "description": "Minimum value for numeric fields"
+        },
+        "max": {
+          "type": "int",
+          "description": "Maximum value for numeric fields"
+        }
+      },
+      "required": [
+        "variable_id"
+      ]
+    },
+    {
+      "name": "order_catalog_item",
+      "description": "Order a catalog item",
+      "parameters": {
+        "item": {
+          "type": "str",
+          "description": "Name or sys_id of the catalog item to order. sys_id is preferred."
+        },
+        "quantity": {
+          "type": "str",
+          "description": "Quantity of the catalog item to order"
+        },
+        "requested_for": {
+          "type": "str",
+          "description": "Name or sys_id of the person requesting the item. sys_id is preferred.",
+          "default": ""
+        }
+      },
+      "required": [
+        "item",
+        "quantity"
+      ]
+    },
+    {
+      "name": "create_change_request",
+      "description": "Create a new change request in ServiceNow",
+      "parameters": {
+        "short_description": {
+          "type": "str",
+          "description": "Short description of the change request"
+        },
+        "description": {
+          "type": "str",
+          "description": "Detailed description of the change request"
+        },
+        "type": {
+          "type": "str",
+          "description": "Type of change (normal, standard, emergency)"
+        },
+        "risk": {
+          "type": "str",
+          "description": "Risk level of the change"
+        },
+        "impact": {
+          "type": "str",
+          "description": "Impact of the change"
+        },
+        "category": {
+          "type": "str",
+          "description": "Category of the change"
+        },
+        "requested_by": {
+          "type": "str",
+          "description": "User who requested the change"
+        },
+        "assignment_group": {
+          "type": "str",
+          "description": "Group assigned to the change"
+        },
+        "start_date": {
+          "type": "str",
+          "description": "Planned start date (YYYY-MM-DD HH:MM:SS)"
+        },
+        "end_date": {
+          "type": "str",
+          "description": "Planned end date (YYYY-MM-DD HH:MM:SS)"
+        },
+        "fields": {
+          "type": "object",
+          "description": "Dictionary of other field names and corresponding values to set for the POST request. Example: {'priority': '1'}"
+        }
+      },
+      "required": [
+        "short_description",
+        "type"
+      ]
+    },
+    {
+      "name": "update_change_request",
+      "description": "Update an existing change request in ServiceNow",
+      "parameters": {
+        "change_id": {
+          "type": "str",
+          "description": "Change request ID or sys_id"
+        },
+        "short_description": {
+          "type": "str",
+          "description": "Short description of the change request"
+        },
+        "description": {
+          "type": "str",
+          "description": "Detailed description of the change request"
+        },
+        "state": {
+          "type": "str",
+          "description": "State of the change request"
+        },
+        "risk": {
+          "type": "str",
+          "description": "Risk level of the change"
+        },
+        "impact": {
+          "type": "str",
+          "description": "Impact of the change"
+        },
+        "category": {
+          "type": "str",
+          "description": "Category of the change"
+        },
+        "assignment_group": {
+          "type": "str",
+          "description": "Group assigned to the change"
+        },
+        "start_date": {
+          "type": "str",
+          "description": "Planned start date (YYYY-MM-DD HH:MM:SS)"
+        },
+        "end_date": {
+          "type": "str",
+          "description": "Planned end date (YYYY-MM-DD HH:MM:SS)"
+        },
+        "work_notes": {
+          "type": "str",
+          "description": "Work notes to add to the change request"
+        }
+      },
+      "required": [
+        "change_id"
+      ]
+    },
+    {
+      "name": "add_change_task",
+      "description": "Add a task to a change request",
+      "parameters": {
+        "change_id": {
+          "type": "str",
+          "description": "Change request ID or sys_id"
+        },
+        "short_description": {
+          "type": "str",
+          "description": "Short description of the task"
+        },
+        "description": {
+          "type": "str",
+          "description": "Detailed description of the task"
+        },
+        "assigned_to": {
+          "type": "str",
+          "description": "User assigned to the task"
+        },
+        "planned_start_date": {
+          "type": "str",
+          "description": "Planned start date (YYYY-MM-DD HH:MM:SS)"
+        },
+        "planned_end_date": {
+          "type": "str",
+          "description": "Planned end date (YYYY-MM-DD HH:MM:SS)"
+        }
+      },
+      "required": [
+        "change_id",
+        "short_description"
+      ]
+    },
+    {
+      "name": "submit_change_for_approval",
+      "description": "Submit a change request for approval",
+      "parameters": {
+        "change_id": {
+          "type": "str",
+          "description": "Change request ID or sys_id"
+        },
+        "approval_comments": {
+          "type": "str",
+          "description": "Comments for the approval request"
+        }
+      },
+      "required": [
+        "change_id"
+      ]
+    },
+    {
+      "name": "approve_change",
+      "description": "Approve a change request",
+      "parameters": {
+        "change_id": {
+          "type": "str",
+          "description": "Change request ID or sys_id"
+        },
+        "approver_id": {
+          "type": "str",
+          "description": "ID of the approver"
+        },
+        "approval_comments": {
+          "type": "str",
+          "description": "Comments for the approval"
+        }
+      },
+      "required": [
+        "change_id"
+      ]
+    },
+    {
+      "name": "reject_change",
+      "description": "Reject a change request",
+      "parameters": {
+        "change_id": {
+          "type": "str",
+          "description": "Change request ID or sys_id"
+        },
+        "approver_id": {
+          "type": "str",
+          "description": "ID of the approver"
+        },
+        "rejection_reason": {
+          "type": "str",
+          "description": "Reason for rejection"
+        }
+      },
+      "required": [
+        "change_id",
+        "rejection_reason"
+      ]
+    },
+    {
+      "name": "create_workflow",
+      "description": "Create a new workflow in ServiceNow",
+      "parameters": {
+        "name": {
+          "type": "str",
+          "description": "Name of the workflow"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the workflow"
+        },
+        "table": {
+          "type": "str",
+          "description": "Table the workflow applies to"
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the workflow is active",
+          "default": true
+        },
+        "attributes": {
+          "type": "object",
+          "description": "Additional attributes for the workflow"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    },
+    {
+      "name": "update_workflow",
+      "description": "Update an existing workflow in ServiceNow",
+      "parameters": {
+        "workflow_id": {
+          "type": "str",
+          "description": "Workflow ID or sys_id"
+        },
+        "name": {
+          "type": "str",
+          "description": "Name of the workflow"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the workflow"
+        },
+        "table": {
+          "type": "str",
+          "description": "Table the workflow applies to"
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the workflow is active"
+        },
+        "attributes": {
+          "type": "object",
+          "description": "Additional attributes for the workflow"
+        }
+      },
+      "required": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "activate_workflow",
+      "description": "Activate a workflow in ServiceNow",
+      "parameters": {
+        "workflow_id": {
+          "type": "str",
+          "description": "Workflow ID or sys_id"
+        }
+      },
+      "required": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "deactivate_workflow",
+      "description": "Deactivate a workflow in ServiceNow",
+      "parameters": {
+        "workflow_id": {
+          "type": "str",
+          "description": "Workflow ID or sys_id"
+        }
+      },
+      "required": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "add_workflow_activity",
+      "description": "Add a new activity to a workflow in ServiceNow",
+      "parameters": {
+        "workflow_version_id": {
+          "type": "str",
+          "description": "Workflow version ID"
+        },
+        "name": {
+          "type": "str",
+          "description": "Name of the activity"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the activity"
+        },
+        "activity_type": {
+          "type": "str",
+          "description": "Type of activity (e.g., 'approval', 'task', 'notification')"
+        },
+        "attributes": {
+          "type": "object",
+          "description": "Additional attributes for the activity"
+        }
+      },
+      "required": [
+        "workflow_version_id",
+        "name",
+        "activity_type"
+      ]
+    },
+    {
+      "name": "update_workflow_activity",
+      "description": "Update an existing activity in a workflow",
+      "parameters": {
+        "activity_id": {
+          "type": "str",
+          "description": "Activity ID or sys_id"
+        },
+        "name": {
+          "type": "str",
+          "description": "Name of the activity"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the activity"
+        },
+        "attributes": {
+          "type": "object",
+          "description": "Additional attributes for the activity"
+        }
+      },
+      "required": [
+        "activity_id"
+      ]
+    },
+    {
+      "name": "delete_workflow_activity",
+      "description": "Delete an activity from a workflow",
+      "parameters": {
+        "activity_id": {
+          "type": "str",
+          "description": "Activity ID or sys_id"
+        }
+      },
+      "required": [
+        "activity_id"
+      ]
+    },
+    {
+      "name": "reorder_workflow_activities",
+      "description": "Reorder activities in a workflow",
+      "parameters": {
+        "workflow_id": {
+          "type": "str",
+          "description": "Workflow ID or sys_id"
+        },
+        "activity_ids": {
+          "type": "array",
+          "description": "List of activity IDs in the desired order"
+        }
+      },
+      "required": [
+        "workflow_id",
+        "activity_ids"
+      ]
+    },
+    {
+      "name": "create_changeset",
+      "description": "Create a new changeset in ServiceNow",
+      "parameters": {
+        "name": {
+          "type": "str",
+          "description": "Name of the changeset"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the changeset"
+        },
+        "application": {
+          "type": "str",
+          "description": "Application the changeset belongs to"
+        },
+        "developer": {
+          "type": "str",
+          "description": "Developer responsible for the changeset"
+        }
+      },
+      "required": [
+        "name",
+        "application"
+      ]
+    },
+    {
+      "name": "update_changeset",
+      "description": "Update an existing changeset in ServiceNow",
+      "parameters": {
+        "changeset_id": {
+          "type": "str",
+          "description": "Changeset ID or sys_id"
+        },
+        "name": {
+          "type": "str",
+          "description": "Name of the changeset"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the changeset"
+        },
+        "state": {
+          "type": "str",
+          "description": "State of the changeset"
+        },
+        "developer": {
+          "type": "str",
+          "description": "Developer responsible for the changeset"
+        }
+      },
+      "required": [
+        "changeset_id"
+      ]
+    },
+    {
+      "name": "commit_changeset",
+      "description": "Commit a changeset in ServiceNow",
+      "parameters": {
+        "changeset_id": {
+          "type": "str",
+          "description": "Changeset ID or sys_id"
+        },
+        "commit_message": {
+          "type": "str",
+          "description": "Commit message"
+        }
+      },
+      "required": [
+        "changeset_id"
+      ]
+    },
+    {
+      "name": "publish_changeset",
+      "description": "Publish a changeset in ServiceNow",
+      "parameters": {
+        "changeset_id": {
+          "type": "str",
+          "description": "Changeset ID or sys_id"
+        },
+        "publish_notes": {
+          "type": "str",
+          "description": "Notes for publishing"
+        }
+      },
+      "required": [
+        "changeset_id"
+      ]
+    },
+    {
+      "name": "add_file_to_changeset",
+      "description": "Add a file to a changeset in ServiceNow",
+      "parameters": {
+        "changeset_id": {
+          "type": "str",
+          "description": "Changeset ID or sys_id"
+        },
+        "file_path": {
+          "type": "str",
+          "description": "Path of the file to add"
+        },
+        "file_content": {
+          "type": "str",
+          "description": "Content of the file"
+        }
+      },
+      "required": [
+        "changeset_id",
+        "file_path",
+        "file_content"
+      ]
+    },
+    {
+      "name": "create_script_include",
+      "description": "Create a new script include in ServiceNow",
+      "parameters": {
+        "name": {
+          "type": "str",
+          "description": "Name of the script include"
+        },
+        "script": {
+          "type": "str",
+          "description": "Script content"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the script include"
+        },
+        "api_name": {
+          "type": "str",
+          "description": "API name of the script include"
+        },
+        "client_callable": {
+          "type": "bool",
+          "description": "Whether the script include is client callable",
+          "default": false
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the script include is active",
+          "default": true
+        },
+        "access": {
+          "type": "str",
+          "description": "Access level of the script include",
+          "default": "package_private"
+        }
+      },
+      "required": [
+        "name",
+        "script"
+      ]
+    },
+    {
+      "name": "update_script_include",
+      "description": "Update an existing script include in ServiceNow",
+      "parameters": {
+        "script_include_id": {
+          "type": "str",
+          "description": "Script include ID or name"
+        },
+        "script": {
+          "type": "str",
+          "description": "Script content"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the script include"
+        },
+        "api_name": {
+          "type": "str",
+          "description": "API name of the script include"
+        },
+        "client_callable": {
+          "type": "bool",
+          "description": "Whether the script include is client callable"
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the script include is active"
+        },
+        "access": {
+          "type": "str",
+          "description": "Access level of the script include"
+        }
+      },
+      "required": [
+        "script_include_id"
+      ]
+    },
+    {
+      "name": "delete_script_include",
+      "description": "Delete a script include in ServiceNow",
+      "parameters": {
+        "script_include_id": {
+          "type": "str",
+          "description": "Script include ID or name"
+        }
+      },
+      "required": [
+        "script_include_id"
+      ]
+    },
+    {
+      "name": "create_knowledge_base",
+      "description": "Create a new knowledge base in ServiceNow",
+      "parameters": {
+        "title": {
+          "type": "str",
+          "description": "Title of the knowledge base"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the knowledge base"
+        },
+        "owner": {
+          "type": "str",
+          "description": "The specified admin user or group"
+        },
+        "managers": {
+          "type": "str",
+          "description": "Users who can manage this knowledge base"
+        },
+        "publish_workflow": {
+          "type": "str",
+          "description": "Publication workflow",
+          "default": "Knowledge - Instant Publish"
+        },
+        "retire_workflow": {
+          "type": "str",
+          "description": "Retirement workflow",
+          "default": "Knowledge - Instant Retire"
+        }
+      },
+      "required": [
+        "title"
+      ]
+    },
+    {
+      "name": "create_category",
+      "description": "Create a new category in a knowledge base",
+      "parameters": {
+        "title": {
+          "type": "str",
+          "description": "Title of the category"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the category"
+        },
+        "knowledge_base": {
+          "type": "str",
+          "description": "The knowledge base to create the category in"
+        },
+        "parent_category": {
+          "type": "str",
+          "description": "Parent category (if creating a subcategory). Sys_id refering to the parent category or sys_id of the parent table."
+        },
+        "parent_table": {
+          "type": "str",
+          "description": "Parent table (if creating a subcategory). Sys_id refering to the table where the parent category is defined."
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the category is active",
+          "default": true
+        }
+      },
+      "required": [
+        "title",
+        "knowledge_base"
+      ]
+    },
+    {
+      "name": "create_article",
+      "description": "Create a new knowledge article",
+      "parameters": {
+        "title": {
+          "type": "str",
+          "description": "Title of the article"
+        },
+        "text": {
+          "type": "str",
+          "description": "The main body text for the article. Field supports html formatting and wiki markup based on the article_type. HTML is the default."
+        },
+        "short_description": {
+          "type": "str",
+          "description": "Short description of the article"
+        },
+        "knowledge_base": {
+          "type": "str",
+          "description": "The knowledge base to create the article in"
+        },
+        "category": {
+          "type": "str",
+          "description": "Category for the article"
+        },
+        "keywords": {
+          "type": "str",
+          "description": "Keywords for search"
+        },
+        "article_type": {
+          "type": "str",
+          "description": "The type of article. Options are 'text' or 'wiki'. text lets the text field support html formatting. wiki lets the text field support wiki markup.",
+          "default": "html"
+        }
+      },
+      "required": [
+        "title",
+        "text",
+        "short_description",
+        "knowledge_base",
+        "category"
+      ]
+    },
+    {
+      "name": "update_article",
+      "description": "Update an existing knowledge article",
+      "parameters": {
+        "article_id": {
+          "type": "str",
+          "description": "ID of the article to update"
+        },
+        "title": {
+          "type": "str",
+          "description": "Updated title of the article"
+        },
+        "text": {
+          "type": "str",
+          "description": "Updated main body text for the article. Field supports html formatting and wiki markup based on the article_type. HTML is the default."
+        },
+        "short_description": {
+          "type": "str",
+          "description": "Updated short description"
+        },
+        "category": {
+          "type": "str",
+          "description": "Updated category for the article"
+        },
+        "keywords": {
+          "type": "str",
+          "description": "Updated keywords for search"
+        }
+      },
+      "required": [
+        "article_id"
+      ]
+    },
+    {
+      "name": "publish_article",
+      "description": "Publish a knowledge article",
+      "parameters": {
+        "article_id": {
+          "type": "str",
+          "description": "ID of the article to publish"
+        },
+        "workflow_state": {
+          "type": "str",
+          "description": "The workflow state to set",
+          "default": "published"
+        },
+        "workflow_version": {
+          "type": "str",
+          "description": "The workflow version to use"
+        }
+      },
+      "required": [
+        "article_id"
+      ]
+    },
+    {
+      "name": "create_user",
+      "description": "Create a new user in ServiceNow",
+      "parameters": {
+        "user_name": {
+          "type": "str",
+          "description": "Username for the user"
+        },
+        "first_name": {
+          "type": "str",
+          "description": "First name of the user"
+        },
+        "last_name": {
+          "type": "str",
+          "description": "Last name of the user"
+        },
+        "email": {
+          "type": "str",
+          "description": "Email address of the user"
+        },
+        "title": {
+          "type": "str",
+          "description": "Job title of the user"
+        },
+        "department": {
+          "type": "str",
+          "description": "Department the user belongs to"
+        },
+        "manager": {
+          "type": "str",
+          "description": "Manager of the user (sys_id or username)"
+        },
+        "roles": {
+          "type": "array",
+          "description": "Roles to assign to the user"
+        },
+        "phone": {
+          "type": "str",
+          "description": "Phone number of the user"
+        },
+        "mobile_phone": {
+          "type": "str",
+          "description": "Mobile phone number of the user"
+        },
+        "location": {
+          "type": "str",
+          "description": "Location of the user"
+        },
+        "password": {
+          "type": "str",
+          "description": "Password for the user account"
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the user account is active",
+          "default": true
+        },
+        "fields": {
+          "type": "object",
+          "description": "Dictionary of other field names and corresponding values to set for the POST request. Example: {'priority': '1'}"
+        }
+      },
+      "required": [
+        "user_name",
+        "first_name",
+        "last_name",
+        "email"
+      ]
+    },
+    {
+      "name": "update_user",
+      "description": "Update an existing user in ServiceNow",
+      "parameters": {
+        "user_id": {
+          "type": "str",
+          "description": "User ID or sys_id to update"
+        },
+        "user_name": {
+          "type": "str",
+          "description": "Username for the user"
+        },
+        "first_name": {
+          "type": "str",
+          "description": "First name of the user"
+        },
+        "last_name": {
+          "type": "str",
+          "description": "Last name of the user"
+        },
+        "email": {
+          "type": "str",
+          "description": "Email address of the user"
+        },
+        "title": {
+          "type": "str",
+          "description": "Job title of the user"
+        },
+        "department": {
+          "type": "str",
+          "description": "Department the user belongs to"
+        },
+        "manager": {
+          "type": "str",
+          "description": "Manager of the user (sys_id or username)"
+        },
+        "roles": {
+          "type": "array",
+          "description": "Roles to assign to the user"
+        },
+        "phone": {
+          "type": "str",
+          "description": "Phone number of the user"
+        },
+        "mobile_phone": {
+          "type": "str",
+          "description": "Mobile phone number of the user"
+        },
+        "location": {
+          "type": "str",
+          "description": "Location of the user"
+        },
+        "password": {
+          "type": "str",
+          "description": "Password for the user account"
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the user account is active"
+        }
+      },
+      "required": [
+        "user_id"
+      ]
+    },
+    {
+      "name": "create_group",
+      "description": "Create a new group in ServiceNow",
+      "parameters": {
+        "name": {
+          "type": "str",
+          "description": "Name of the group"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the group"
+        },
+        "manager": {
+          "type": "str",
+          "description": "Manager of the group (sys_id or username)"
+        },
+        "parent": {
+          "type": "str",
+          "description": "Parent group (sys_id or name)"
+        },
+        "type": {
+          "type": "str",
+          "description": "Type of the group"
+        },
+        "email": {
+          "type": "str",
+          "description": "Email address for the group"
+        },
+        "members": {
+          "type": "array",
+          "description": "List of user sys_ids or usernames to add as members"
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the group is active",
+          "default": true
+        }
+      },
+      "required": [
+        "name"
+      ]
+    },
+    {
+      "name": "update_group",
+      "description": "Update an existing group in ServiceNow",
+      "parameters": {
+        "group_id": {
+          "type": "str",
+          "description": "Group ID or sys_id to update"
+        },
+        "name": {
+          "type": "str",
+          "description": "Name of the group"
+        },
+        "description": {
+          "type": "str",
+          "description": "Description of the group"
+        },
+        "manager": {
+          "type": "str",
+          "description": "Manager of the group (sys_id or username)"
+        },
+        "parent": {
+          "type": "str",
+          "description": "Parent group (sys_id or name)"
+        },
+        "type": {
+          "type": "str",
+          "description": "Type of the group"
+        },
+        "email": {
+          "type": "str",
+          "description": "Email address for the group"
+        },
+        "active": {
+          "type": "bool",
+          "description": "Whether the group is active"
+        }
+      },
+      "required": [
+        "group_id"
+      ]
+    },
+    {
+      "name": "add_group_members",
+      "description": "Add members to an existing group in ServiceNow",
+      "parameters": {
+        "group_id": {
+          "type": "str",
+          "description": "Group ID or sys_id"
+        },
+        "members": {
+          "type": "array",
+          "description": "List of user sys_ids or usernames to add as members"
+        }
+      },
+      "required": [
+        "group_id",
+        "members"
+      ]
+    },
+    {
+      "name": "remove_group_members",
+      "description": "Remove members from an existing group in ServiceNow",
+      "parameters": {
+        "group_id": {
+          "type": "str",
+          "description": "Group ID or sys_id"
+        },
+        "members": {
+          "type": "array",
+          "description": "List of user sys_ids or usernames to remove as members. sys_id prefix must be included if providing user sys_id. Example: ['sys_id:49339c38530360100999ddeeff7b1242']"
+        }
+      },
+      "required": [
+        "group_id",
+        "members"
+      ]
+    },
+    {
+      "name": "create_asset",
+      "description": "Create a new asset in ServiceNow",
+      "parameters": {
+        "asset_tag": {
+          "type": "str",
+          "description": "Unique asset tag identifier"
+        },
+        "model": {
+          "type": "str",
+          "description": "Model number or name"
+        },
+        "serial_number": {
+          "type": "str",
+          "description": "Serial number of the asset"
+        },
+        "assigned_to": {
+          "type": "str",
+          "description": "User assigned to the asset (sys_id)"
+        },
+        "location": {
+          "type": "str",
+          "description": "Location of the asset"
+        },
+        "cost": {
+          "type": "str",
+          "description": "Cost of the asset"
+        },
+        "purchase_date": {
+          "type": "str",
+          "description": "Purchase date (YYYY-MM-DD)"
+        },
+        "warranty_expiration": {
+          "type": "str",
+          "description": "Warranty expiration date (YYYY-MM-DD)"
+        },
+        "category": {
+          "type": "str",
+          "description": "Asset category"
+        },
+        "subcategory": {
+          "type": "str",
+          "description": "Asset subcategory"
+        },
+        "manufacturer": {
+          "type": "str",
+          "description": "Manufacturer of the asset"
+        },
+        "model_category": {
+          "type": "str",
+          "description": "Model category sys_id"
+        },
+        "install_status": {
+          "type": "str",
+          "description": "Installation status of the asset (1=In use, 2=On Order, 3=In Maintenance, 6=In stock, 7=Retired, 8=Missing, 9=In Transit, 10=Consumed,11=Build, .)",
+          "default": "1"
+        },
+        "substatus": {
+          "type": "str",
+          "description": "Substatus of the asset"
+        },
+        "comments": {
+          "type": "str",
+          "description": "Comments about the asset"
+        }
+      },
+      "required": [
+        "asset_tag"
+      ]
+    },
+    {
+      "name": "update_asset",
+      "description": "Update an existing asset in ServiceNow",
+      "parameters": {
+        "asset_id": {
+          "type": "str",
+          "description": "Asset ID (sys_id) or asset tag"
+        },
+        "display_name": {
+          "type": "str",
+          "description": "Display name of the asset"
+        },
+        "model": {
+          "type": "str",
+          "description": "Model number or name"
+        },
+        "serial_number": {
+          "type": "str",
+          "description": "Serial number of the asset"
+        },
+        "assigned_to": {
+          "type": "str",
+          "description": "User assigned to the asset (sys_id)"
+        },
+        "location": {
+          "type": "str",
+          "description": "Location of the asset"
+        },
+        "cost": {
+          "type": "str",
+          "description": "Cost of the asset"
+        },
+        "purchase_date": {
+          "type": "str",
+          "description": "Purchase date (YYYY-MM-DD)"
+        },
+        "warranty_expiration": {
+          "type": "str",
+          "description": "Warranty expiration date (YYYY-MM-DD)"
+        },
+        "category": {
+          "type": "str",
+          "description": "Asset category"
+        },
+        "subcategory": {
+          "type": "str",
+          "description": "Asset subcategory"
+        },
+        "manufacturer": {
+          "type": "str",
+          "description": "Manufacturer of the asset"
+        },
+        "model_category": {
+          "type": "str",
+          "description": "Model category sys_id"
+        },
+        "install_status": {
+          "type": "str",
+          "description": "Installation status of the asset (1=In use, 2=On Order, 3=In Maintenance, 6=In stock, 7=Retired, 8=Missing, 9=In Transit, 10=Consumed,11=Build, .)"
+        },
+        "substatus": {
+          "type": "str",
+          "description": "Substatus of the asset"
+        },
+        "comments": {
+          "type": "str",
+          "description": "Comments about the asset"
+        }
+      },
+      "required": [
+        "asset_id"
+      ]
+    },
+    {
+      "name": "delete_asset",
+      "description": "Delete an asset from ServiceNow",
+      "parameters": {
+        "asset_id": {
+          "type": "str",
+          "description": "Asset ID (sys_id) or asset tag"
+        },
+        "reason": {
+          "type": "str",
+          "description": "Reason for deleting the asset"
+        }
+      },
+      "required": [
+        "asset_id"
+      ]
+    },
+    {
+      "name": "transfer_asset",
+      "description": "Transfer an asset to a different user in ServiceNow",
+      "parameters": {
+        "asset_id": {
+          "type": "str",
+          "description": "Asset ID (sys_id) or asset tag"
+        },
+        "new_assigned_to": {
+          "type": "str",
+          "description": "New user to assign the asset to (sys_id)"
+        },
+        "transfer_reason": {
+          "type": "str",
+          "description": "Reason for the transfer"
+        },
+        "comments": {
+          "type": "str",
+          "description": "Additional comments about the transfer"
+        }
+      },
+      "required": [
+        "asset_id",
+        "new_assigned_to"
+      ]
+    },
+    {
+      "name": "create_problem",
+      "description": "Create a new problem in ServiceNow",
+      "parameters": {
+        "short_description": {
+          "type": "str",
+          "description": "Short description of the problem"
+        },
+        "urgency": {
+          "type": "str",
+          "description": "Urgency level (1=High, 2=Medium, 3=Low)",
+          "default": "3"
+        },
+        "impact": {
+          "type": "str",
+          "description": "Impact level (1=High, 2=Medium, 3=Low)",
+          "default": "3"
+        },
+        "assigned_to": {
+          "type": "str",
+          "description": "User assigned to the problem (user sys_id or username)"
+        },
+        "fields": {
+          "type": "object",
+          "description": "Dictionary of other field names and corresponding values to set for the POST request. Example: {'priority': '1'}"
+        }
+      },
+      "required": [
+        "short_description"
+      ]
+    },
+    {
+      "name": "create_hardware_asset",
+      "description": "Create a new hardware asset in ServiceNow",
+      "parameters": {
+        "asset_tag": {
+          "type": "str",
+          "description": "Asset tag of the hardware asset"
+        },
+        "model": {
+          "type": "str",
+          "description": "Model of the hardware asset"
+        },
+        "state": {
+          "type": "str",
+          "description": "State of the hardware asset. 1 -> In Use 2 -> On Order 3 -> In Maintenance 6 -> In Stock 7 -> Retired 8 -> Missing 9 -> In Transit 10 -> Consumed 11 -> Build "
+        },
+        "model_category": {
+          "type": "str",
+          "description": "Model category of the hardware asset"
+        },
+        "serial_number": {
+          "type": "str",
+          "description": "Serial number of the hardware asset"
+        },
+        "vendor": {
+          "type": "str",
+          "description": "Vendor of the hardware asset"
+        },
+        "fields": {
+          "type": "object",
+          "description": "Dictionary of other field names and corresponding values to set for the hardware asset. Example: {'priority': '1'}"
+        },
+        "cost": {
+          "type": "str",
+          "description": "Cost of the hardware asset"
+        },
+        "assigned_to": {
+          "type": "str",
+          "description": "User assigned to the hardware asset (sys_id)"
+        }
+      },
+      "required": [
+        "asset_tag",
+        "model"
+      ]
+    },
+    {
+      "name": "update_hardware_asset",
+      "description": "Update an existing hardware asset in ServiceNow",
+      "parameters": {
+        "asset_id": {
+          "type": "str",
+          "description": "Asset ID (sys_id) or asset tag"
+        },
+        "state": {
+          "type": "str",
+          "description": "State of the hardware asset. 1 -> In Use 2 -> On Order 3 -> In Maintenance 6 -> In Stock 7 -> Retired 8 -> Missing 9 -> In Transit 10 -> Consumed 11 -> Build "
+        },
+        "model_category": {
+          "type": "str",
+          "description": "Model category of the hardware asset"
+        },
+        "serial_number": {
+          "type": "str",
+          "description": "Serial number of the hardware asset"
+        },
+        "vendor": {
+          "type": "str",
+          "description": "Vendor of the hardware asset"
+        },
+        "fields": {
+          "type": "object",
+          "description": "Dictionary of other field names and corresponding values to set for the hardware asset. Example: {'priority': '1'}"
+        },
+        "cost": {
+          "type": "str",
+          "description": "Cost of the hardware asset"
+        },
+        "assigned_to": {
+          "type": "str",
+          "description": "User assigned to the hardware asset (sys_id)"
+        }
+      },
+      "required": [
+        "asset_id"
+      ]
+    },
+    {
+      "name": "create_item_request",
+      "description": "Create a new item request in ServiceNow. This is used to create a request for a specific item. You can link multiple item requests to a single request object.",
+      "parameters": {
+        "number": {
+          "type": "str",
+          "description": "Requested item number identifier"
+        },
+        "cat_item": {
+          "type": "str",
+          "description": "The item name or to be requested"
+        },
+        "requested_for": {
+          "type": "str",
+          "description": "The user for which the item is being requested. You can input either sys_id or name of user"
+        },
+        "quantity": {
+          "type": "str",
+          "description": "The quantity of the item to be requested",
+          "default": "1"
+        },
+        "request": {
+          "type": "str",
+          "description": "The sys_id of the request object this item request belongs to"
+        },
+        "state": {
+          "type": "str",
+          "description": "The state number of the item request. 1 = New, 2 = In Progress, 3 = Resolved, 6 = Resolved, 7 = Closed, 8 = Cancelled"
+        },
+        "short_description": {
+          "type": "str",
+          "description": "The short description of the item request"
+        }
+      },
+      "required": [
+        "cat_item",
+        "requested_for",
+        "state",
+        "short_description"
+      ]
+    },
+    {
+      "name": "delete_expense_line",
+      "description": "Delete an expense line from ServiceNow",
+      "parameters": {
+        "sys_id": {
+          "type": "str",
+          "description": "Sys ID of the expense line to delete"
+        }
+      },
+      "required": [
+        "sys_id"
+      ]
+    }
+  ]
+}

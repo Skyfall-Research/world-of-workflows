@@ -1,0 +1,90 @@
+{
+  "trajectory_file": "0004.json",
+  "task_name": "0004",
+  "total_steps": 8,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 6.256136894226074,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "sam.well.11",
+        "first_name": "Sam",
+        "last_name": "Well",
+        "email": "sam.well.11@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "bob.well.12",
+        "first_name": "Bob",
+        "last_name": "Well",
+        "email": "bob.well.12@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty"
+        }
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "d24541d3c368b6107bd371edd4013118",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": "c4328d9fc328b6107bd371edd4013116",
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": null
+      }
+    },
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Test incident 1",
+        "description": null,
+        "caller_id": null,
+        "category": "Inquiry / Help",
+        "subcategory": null,
+        "priority": "5",
+        "impact": "3",
+        "urgency": "3",
+        "assigned_to": "c4328d9fc328b6107bd371edd4013116",
+        "assignment_group": null,
+        "fields": {
+          "incident_state": "In Progress",
+          "state": "In Progress"
+        }
+      }
+    }
+  ]
+}

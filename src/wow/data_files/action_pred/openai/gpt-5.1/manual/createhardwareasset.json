@@ -1,0 +1,86 @@
+{
+  "trajectory_file": "createhardwareasset.json",
+  "task_name": "createhardwareasset",
+  "total_steps": 4,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 9.192357063293457,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_141047_7664",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_141047_7664@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "name": "Test User",
+          "enable_multifactor_authn": "0",
+          "locked_out": "0",
+          "calendar_integration": "1",
+          "sys_class_name": "sys_user",
+          "notification": "2",
+          "edu_status": "faculty",
+          "vip": "0",
+          "web_service_access_only": "0",
+          "sys_domain": "global",
+          "hashed_user_id": "5c4764cff9c64b72f3f4e968e4c9b1f887647afd8fbf1b7341f0e68074c389e4",
+          "internal_integration_user": "0",
+          "password_needs_reset": "0"
+        }
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "AUTO-GENERATED-TAG-1",
+        "model": "AUTO-GENERATED-MODEL",
+        "state": "1",
+        "model_category": null,
+        "serial_number": null,
+        "vendor": null,
+        "fields": {
+          "install_status": "1",
+          "eligible_for_refresh": "0"
+        },
+        "cost": null,
+        "assigned_to": "00bf7488c3a83e1024163942b40131b9"
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "AUTO-GENERATED-TAG-1",
+        "reason": "Retiring or removing the hardware asset"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_141047_7664",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": false
+      }
+    }
+  ]
+}

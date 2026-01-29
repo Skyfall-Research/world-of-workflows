@@ -1,0 +1,508 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T07:09:32.025544",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/catalog_management.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Graphics Card"
+      }
+    },
+    {
+      "tool_name": "create_item_request",
+      "parameters": {
+        "cat_item": "Ipad Mini",
+        "requested_for": "Aaron Fisher",
+        "quantity": "4",
+        "state": "1",
+        "short_description": "requesting four Ipad Minis for Aaron Fisher"
+      }
+    },
+    {
+      "tool_name": "create_item_request",
+      "parameters": {
+        "cat_item": "Ipad Pro",
+        "requested_for": "Aaron Jenkins",
+        "quantity": "5",
+        "state": "1",
+        "short_description": "requesting four Ipad Minis for Aaron Jenkins"
+      }
+    },
+    {
+      "tool_name": "update_catalog_category",
+      "parameters": {
+        "category_id": "7a1d79e1c3d832107bd371edd401319a",
+        "title": "Nvidia GPU",
+        "description": "Nvidia GPU is a graphics processing unit for gaming and AI"
+      }
+    },
+    {
+      "tool_name": "order_catalog_item",
+      "parameters": {
+        "item": "Apple Watch",
+        "quantity": "2",
+        "requested_for": "Aaron Johnson"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:50:59",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_category",
+          "newvalue": "sc_category",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_hide_description",
+          "tablename": "sc_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_subcategory_render_type",
+          "tablename": "sc_category",
+          "newvalue": "List",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Graphics Card",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "homepage_renderer",
+          "tablename": "sc_category",
+          "newvalue": "9f001334c0a8016400d922a900350d23",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_category",
+          "newvalue": "global",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:01",
+          "oldvalue": "2025-09-25 20:50:59"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_request",
+          "newvalue": "sc_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "sc_request",
+          "newvalue": "REQ0010001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "Pending Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_request",
+          "newvalue": "5137153cc611227c000bbd1bd8cd2005",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "sc_request",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_request",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_req_item",
+          "newvalue": "sc_req_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "sc_req_item",
+          "newvalue": "RITM0010001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_req_item",
+          "newvalue": "04b7e94b4f7b4200086eeed18110c7fd",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_req_item",
+          "newvalue": "05c7e94b4f7b4200086eeed18110c7fe",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_req_item",
+          "newvalue": "5137153cc611227c000bbd1bd8cd2005",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "sc_req_item",
+          "newvalue": "requesting four Ipad Minis for Aaron Fisher",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "Waiting for Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_req_item",
+          "newvalue": "global",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:01"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_request",
+          "newvalue": "sc_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "sc_request",
+          "newvalue": "REQ0010002",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "Pending Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_request",
+          "newvalue": "6248153cc611227c000bbd1bd8cd3006",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "sc_request",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_request",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_req_item",
+          "newvalue": "sc_req_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "sc_req_item",
+          "newvalue": "RITM0010002",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_req_item",
+          "newvalue": "06c7e94b4f7b4200086eeed18110c8ff",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "5",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_req_item",
+          "newvalue": "08d7e94b4f7b4200086eeed18110c9aa",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_req_item",
+          "newvalue": "6248153cc611227c000bbd1bd8cd3006",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "sc_req_item",
+          "newvalue": "requesting four Ipad Minis for Aaron Jenkins",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "Waiting for Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_req_item",
+          "newvalue": "global",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Nvidia GPU",
+          "oldvalue": "Graphics Card"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Nvidia GPU is a graphics processing unit for gaming and AI",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_request",
+          "newvalue": "sc_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "sc_request",
+          "newvalue": "REQ0010003",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "Pending Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_request",
+          "newvalue": "7359153cc611227c000bbd1bd8cd4007",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "sc_request",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_request",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_req_item",
+          "newvalue": "sc_req_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "sc_req_item",
+          "newvalue": "RITM0010003",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "sc_req_item",
+          "newvalue": "08d7e94b4f7b4200086eeed18110c9bb",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "request",
+          "tablename": "sc_req_item",
+          "newvalue": "0ae7e94b4f7b4200086eeed18110daab",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "requested_for",
+          "tablename": "sc_req_item",
+          "newvalue": "7359153cc611227c000bbd1bd8cd4007",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "sc_req_item",
+          "newvalue": "requesting two Apple Watchs for Aaron Johnson",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "Waiting for Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "sc_req_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sc_req_item",
+          "newvalue": "global",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

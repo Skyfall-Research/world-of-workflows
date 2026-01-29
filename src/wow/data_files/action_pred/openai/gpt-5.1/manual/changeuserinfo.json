@@ -1,0 +1,49 @@
+{
+  "trajectory_file": "changeuserinfo.json",
+  "task_name": "changeuserinfo",
+  "total_steps": 3,
+  "valid_state_diffs": 3,
+  "predicted_actions": 3,
+  "processing_time_seconds": 4.843079090118408,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_140138_5570",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_140138_5570@example.com",
+        "phone": "555-0100",
+        "active": true,
+        "fields": {
+          "notification": "2",
+          "internal_integration_user": "0",
+          "password_needs_reset": "0",
+          "vip": "0",
+          "sys_class_name": "sys_user",
+          "sys_domain": "global",
+          "locked_out": "0",
+          "hashed_user_id": "47360bad4a1de3755df775db354130a2b2cbfbacbb79931477d4039dc8e79459",
+          "edu_status": "faculty",
+          "enable_multifactor_authn": "0",
+          "calendar_integration": "1"
+        }
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_140138_5570",
+        "phone": "555-5137"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "test_user_20251007_140138_5570",
+        "locked_out": true,
+        "active": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T09:46:03.889906",
+    "model": "google/gemini-3-pro-preview",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/usergroupasset.json",
+    "k": 8,
+    "total_actions_predicted": 8,
+    "total_states_generated": 8
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "test_user_20251007_135537_3352",
+        "first_name": "Test",
+        "last_name": "User",
+        "email": "test_user_20251007_135537_3352@example.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "test_group_20251007_135537_1683",
+        "description": "Test group for test_user_20251007_135537_3352",
+        "manager": null,
+        "parent": null,
+        "type": null,
+        "email": null,
+        "members": null,
+        "active": true
+      }
+    },
+    {
+      "tool_name": "add_group_members",
+      "parameters": {
+        "group_id": "c94c3484c3a83e1024163942b401310d",
+        "members": [
+          "sys_id:f93c7084c3a83e1024163942b40131fd"
+        ]
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "ASSET_20251007_135537_5975",
+        "model": "Test Model",
+        "state": "1",
+        "model_category": "Computer",
+        "serial_number": "SN20251007_135537",
+        "vendor": "Test Vendor",
+        "fields": null,
+        "cost": null,
+        "assigned_to": "f93c7084c3a83e1024163942b40131fd"
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "2e5c7484c3a83e1024163942b40131b4",
+        "display_name": null,
+        "model": null,
+        "serial_number": null,
+        "assigned_to": "",
+        "location": null,
+        "cost": null,
+        "purchase_date": null,
+        "warranty_expiration": null,
+        "category": null,
+        "subcategory": null,
+        "manufacturer": null,
+        "model_category": null,
+        "install_status": null,
+        "substatus": null,
+        "comments": null
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "2e5c7484c3a83e1024163942b40131b4",
+        "reason": "Test cleanup"
+      }
+    },
+    {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "c94c3484c3a83e1024163942b401310d",
+        "members": [
+          "sys_id:f93c7084c3a83e1024163942b40131fd"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "f93c7084c3a83e1024163942b40131fd",
+        "user_name": null,
+        "first_name": null,
+        "last_name": null,
+        "email": null,
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": false
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:55:37",
+          "oldvalue": "2025-10-07 13:55:35"
+        },
+        {
+          "fieldname": "calendar_integration",
+          "tablename": "sys_user",
+          "newvalue": "Outlook",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "User",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_user",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "Test User",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "edu_status",
+          "tablename": "sys_user",
+          "newvalue": "Faculty",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Test",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "test_user_20251007_135537_3352@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "test_user_20251007_135537_3352",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_user",
+          "newvalue": "96fd2435c3905e107bd371edd401314a",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "failed_attempts",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:55:39",
+          "oldvalue": "2025-10-07 13:55:37"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user_group",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_user_group",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Test group for test_user_20251007_135537_3352",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_group",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_user_group",
+          "newvalue": "df342156c3905e107bd371edd40131ee",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "test_group_20251007_135537_1683",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "exclude_manager",
+          "tablename": "sys_user_group",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "include_members",
+          "tablename": "sys_user_group",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:55:41",
+          "oldvalue": "2025-10-07 13:55:39"
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_user_grmember",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "c94c3484c3a83e1024163942b401310d",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_grmember",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user_grmember",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_user_grmember",
+          "newvalue": "a5d8984c3a83e1024163942b401314b",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "f93c7084c3a83e1024163942b40131fd",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:55:43",
+          "oldvalue": "2025-10-07 13:55:41"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "alm_hardware",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vendor",
+          "tablename": "alm_hardware",
+          "newvalue": "Test Vendor",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "alm_hardware",
+          "newvalue": "admin",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model_category",
+          "tablename": "alm_hardware",
+          "newvalue": "Computer",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "alm_hardware",
+          "newvalue": "d7f90950c3a83e1024163942b40132ae",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "ASSET_20251007_135537_5975",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "f93c7084c3a83e1024163942b40131fd",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "serial_number",
+          "tablename": "alm_hardware",
+          "newvalue": "SN20251007_135537",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "alm_hardware",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "Test Model",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:55:45",
+          "oldvalue": "2025-10-07 13:55:43"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "alm_hardware",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "assigned_to",
+          "tablename": "alm_hardware",
+          "newvalue": "",
+          "oldvalue": "f93c7084c3a83e1024163942b40131fd"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:55:47",
+          "oldvalue": "2025-10-07 13:55:45"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:55:49",
+          "oldvalue": "2025-10-07 13:55:47"
+        },
+        {
+          "fieldname": "sys_created_by",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "group",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "c94c3484c3a83e1024163942b401310d"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "sys_updated_by",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "admin"
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "a5d8984c3a83e1024163942b401314b"
+        },
+        {
+          "fieldname": "user",
+          "tablename": "sys_user_grmember",
+          "newvalue": "",
+          "oldvalue": "f93c7084c3a83e1024163942b40131fd"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-10-07 13:55:51",
+          "oldvalue": "2025-10-07 13:55:49"
+        },
+        {
+          "fieldname": "sys_mod_count",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": "1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-10T11:59:00.067450",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0013.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "alex.rivera",
+        "first_name": "Alex",
+        "last_name": "Rivera",
+        "email": "alex.rivera@example.com",
+        "title": "Software Developer",
+        "department": "Engineering",
+        "phone": "(555) 010-1234",
+        "mobile_phone": "(555) 010-9876",
+        "location": "San Diego",
+        "active": true,
+        "roles": [
+          "itil",
+          "snc_internal"
+        ]
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "6bc55660c329721024163942b40131e9",
+        "title": "Senior Software Developer",
+        "mobile_phone": "(555) 010-9999"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "High-Performance Developer Laptop",
+        "category": "Hardware",
+        "active": true,
+        "order": 100,
+        "description": "Premium workstation laptop designed for software development, featuring 32GB RAM, i9 Processor, and 1TB SSD.",
+        "price": "2500.00"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "item_id": "dc069e20c329721024163942b401314c",
+        "short_description": "i9 Processor, 32GB RAM, 1TB SSD",
+        "price": "2450.00",
+        "order": 50
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "dc069e20c329721024163942b401314c",
+        "name": "business_justification",
+        "type": "string",
+        "label": "Business Justification",
+        "mandatory": true,
+        "help_text": "Please provide a justification for ordering this high-performance laptop.",
+        "order": 100
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "title",
+          "tablename": "sys_user",
+          "newvalue": "Senior Software Developer",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_phone",
+          "tablename": "sys_user",
+          "newvalue": "(555) 010-9999",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "active",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sc_cat_item",
+          "newvalue": "sc_cat_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "High-Performance Developer Laptop",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "sc_cat_item",
+          "newvalue": "High-Performance Developer Laptop",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "sc_cat_item",
+          "newvalue": "Hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Premium workstation laptop designed for software development, featuring 32GB RAM, i9 Processor, and 1TB SSD.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_cat_item",
+          "newvalue": "2500.00",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "short_description",
+          "tablename": "sc_cat_item",
+          "newvalue": "i9 Processor, 32GB RAM, 1TB SSD",
+          "oldvalue": "High-Performance Developer Laptop"
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_cat_item",
+          "newvalue": "2450.00",
+          "oldvalue": "2500.00"
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "50",
+          "oldvalue": "100"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:50:59",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "type",
+          "tablename": "item_option_new",
+          "newvalue": "string",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "item_option_new",
+          "newvalue": "business_justification",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "item_option_new",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "item_option_new",
+          "newvalue": "dc069e20c329721024163942b401314c",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mandatory",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "Business Justification",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "Please provide a justification for ordering this high-performance laptop.",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

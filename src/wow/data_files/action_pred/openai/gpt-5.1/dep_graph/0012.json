@@ -1,0 +1,67 @@
+{
+  "trajectory_file": "0012.json",
+  "task_name": "0012",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 4.968056917190552,
+  "predictions": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Network connectivity issue for asset MAC-2024-1055",
+        "description": "User reports intermittent connectivity issues on asset MAC-2024-1055. Incident created, notifications sent to user via device a4351a20c329721024163942b4013130."
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0010001",
+        "state": "On Hold",
+        "work_notes": "Acknowledged receipt of incident. Started investigation into connectivity issues for asset MAC-2024-1055. Checking network logs."
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": 1
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "MacBook Pro 14\"",
+        "category": "Hardware",
+        "active": true,
+        "order": 10,
+        "description": "Standard MacBook Pro 14\" laptop with 16GB RAM and 512GB SSD.",
+        "price": "399"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "ca955260c329721024163942b401315a",
+        "name": "extended_warranty",
+        "type": "boolean",
+        "label": "Add extended warranty",
+        "mandatory": false,
+        "help_text": "Select to include a 3-year extended warranty at no additional cost.",
+        "default_value": "false",
+        "description": "Optional extended warranty for the item.",
+        "order": 20,
+        "reference_table": null,
+        "reference_qualifier": null,
+        "max_length": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": 3
+      }
+    }
+  ]
+}

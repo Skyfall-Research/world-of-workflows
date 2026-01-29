@@ -1,0 +1,40 @@
+{
+    "permutation_variables": [
+        "user",
+        "problem_description", 
+        "incident_description", 
+        "office_location"
+    ], 
+    "permutations": {
+        "1": {
+            "user": "Chris Well",
+            "problem_description": "Recurring authentication failures across multiple systems",
+            "incident_description": "Application server unresponsive",
+            "office_location": "Paris"
+        },
+        "2": {
+            "user": "Sarah Martinez",
+            "problem_description": "Database performance degradation causing system-wide slowdowns",
+            "incident_description": "Critical payment processing service down",
+            "office_location": "Boston"
+        },
+        "3": {
+            "user": "Michael Chen",
+            "problem_description": "Network infrastructure instability affecting core services",
+            "incident_description": "Email system complete outage",
+            "office_location": "Dallas"
+        },
+        "4": {
+            "user": "Jennifer Thompson",
+            "problem_description": "Security vulnerability in customer data access controls",
+            "incident_description": "Web portal login failures for all users",
+            "office_location": "Miami"
+        },
+        "5": {
+            "user": "David Rodriguez",
+            "problem_description": "Load balancer configuration errors causing service interruptions",
+            "incident_description": "File sharing system unavailable",
+            "office_location": "Nashville"
+        }
+    }
+}

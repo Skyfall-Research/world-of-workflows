@@ -1,0 +1,184 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T02:57:07.631286",
+    "model": "openai/gpt-5.1",
+    "trajectory_file": "src/wow/data_files/trajectories/manual/catalogitem.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Test Category 20251007_135838",
+        "description": "Test category created at 20251007_135838",
+        "parent": null,
+        "icon": null,
+        "active": true,
+        "order": null
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Test Catalog Item 20251007_135838",
+        "category": "4eecfc84c3a83e1024163942b40131f6",
+        "active": true,
+        "order": null,
+        "description": "Test catalog item created at 20251007_135838",
+        "price": null
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "6cfcfc84c3a83e1024163942b40131fd",
+        "name": "test_field",
+        "type": "string",
+        "label": "Test Field",
+        "mandatory": false,
+        "help_text": "This is a test field for the catalog item",
+        "default_value": null,
+        "description": null,
+        "order": null,
+        "reference_table": null,
+        "reference_qualifier": null,
+        "max_length": null,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "tool_name": "update_catalog_item",
+      "parameters": {
+        "item_id": "6cfcfc84c3a83e1024163942b40131fd",
+        "name": "Test Catalog Item 20251007_135838 (Updated)",
+        "short_description": null,
+        "description": "Updated test catalog item at 20251007_135838",
+        "category": null,
+        "price": null,
+        "active": null,
+        "order": null
+      }
+    },
+    {
+      "tool_name": "order_catalog_item",
+      "parameters": {
+        "item": "6cfcfc84c3a83e1024163942b40131fd",
+        "quantity": "1",
+        "requested_for": ""
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Test Category 20251007_135838",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Test category created at 20251007_135838",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "parent",
+          "tablename": "sc_category",
+          "newvalue": "",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "icon",
+          "tablename": "sc_category",
+          "newvalue": "",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_category",
+          "newvalue": "",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "Test Catalog Item 20251007_135838",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Test Catalog Item 20251007_135838",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Test catalog item created at 20251007_135838",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "sc_cat_item",
+          "newvalue": "4eecfc84c3a83e1024163942b40131f6",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_cat_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": []
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "Test Catalog Item 20251007_135838 (Updated)",
+          "oldvalue": "Test Catalog Item 20251007_135838"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Updated test catalog item at 20251007_135838",
+          "oldvalue": "Test catalog item created at 20251007_135838"
+        }
+      ]
+    },
+    {
+      "audits": []
+    }
+  ]
+}

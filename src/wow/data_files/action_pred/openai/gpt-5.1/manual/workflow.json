@@ -1,0 +1,76 @@
+{
+  "trajectory_file": "workflow.json",
+  "task_name": "workflow",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 3.78352689743042,
+  "predictions": [
+    {
+      "tool_name": "create_workflow",
+      "parameters": {
+        "name": "GPU Order Workflow",
+        "description": "Workflow to order GPUs",
+        "table": null,
+        "active": true,
+        "attributes": {
+          "access": "public",
+          "template": false,
+          "sys_domain": "global"
+        }
+      }
+    },
+    {
+      "tool_name": "update_workflow",
+      "parameters": {
+        "workflow_id": "<wf_workflow_sys_id_for_GPU_Order_Workflow>",
+        "name": null,
+        "description": "Workflow to order GPUs, temporarily disabled",
+        "table": null,
+        "active": null,
+        "attributes": null
+      }
+    },
+    {
+      "tool_name": "add_workflow_activity",
+      "parameters": {
+        "workflow_version_id": "fff3f5a2eb113200c2b9666cd206fecf",
+        "name": "Change Review Process",
+        "description": null,
+        "activity_type": "generic",
+        "attributes": {
+          "timeout": "1970-01-01 00:00:00",
+          "databus_lookup_id": 8,
+          "conditions": [
+            {
+              "name": "Always",
+              "condition": "true",
+              "order": 0,
+              "condition_type": "standard",
+              "is_positive": true,
+              "else_flag": false,
+              "skip_during_generate": false,
+              "event": false,
+              "error": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tool_name": "update_workflow_activity",
+      "parameters": {
+        "activity_id": "40758a6dc3d832107bd371edd4013127",
+        "name": "Knowledge Review Workflow",
+        "description": null,
+        "attributes": null
+      }
+    },
+    {
+      "tool_name": "delete_workflow_activity",
+      "parameters": {
+        "activity_id": "<wf_activity_variable_container_or_related_activity_id_for_deleted_variables>"
+      }
+    }
+  ]
+}

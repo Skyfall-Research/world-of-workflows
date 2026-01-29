@@ -1,0 +1,17 @@
+{
+    "mcpServers": {
+        "servicenow": {
+            "command": ".venv/bin/python",
+            "args": [
+                "-m",
+                "servicenow_mcp.cli"
+            ],
+            "env": {
+                "SERVICENOW_INSTANCE_URL": "https://dev306327.service-now.com/",
+                "SERVICENOW_USERNAME": "admin",
+                "SERVICENOW_PASSWORD": "+MXvL6*I7tdm",
+                "SERVICENOW_AUTH_TYPE": "basic"
+            }
+        }
+    }
+}

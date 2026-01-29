@@ -1,0 +1,544 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:32:04.582075",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/manual/catalog_management.json",
+    "k": 5,
+    "total_actions_predicted": 5,
+    "total_states_generated": 5
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Graphics Card"
+      }
+    },
+    {
+      "tool_name": "create_item_request",
+      "parameters": {
+        "cat_item": "Ipad Mini",
+        "requested_for": "Aaron Fisher",
+        "quantity": "4",
+        "state": "1",
+        "short_description": "requesting four Ipad Minis for Aaron Fisher"
+      }
+    },
+    {
+      "tool_name": "create_item_request",
+      "parameters": {
+        "cat_item": "Ipad Pro",
+        "requested_for": "Aaron Jenkins",
+        "quantity": "5",
+        "state": "1",
+        "short_description": "requesting four Ipad Minis for Aaron Jenkins"
+      }
+    },
+    {
+      "tool_name": "update_catalog_category",
+      "parameters": {
+        "category_id": "7a1d79e1c3d832107bd371edd401319a",
+        "title": "Nvidia GPU",
+        "description": "Nvidia GPU is a graphics processing unit for gaming and AI"
+      }
+    },
+    {
+      "tool_name": "order_catalog_item",
+      "parameters": {
+        "item": "Apple Watch",
+        "quantity": "2",
+        "requested_for": "Aaron Johnson"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Graphics Card",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_category",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_hide_description",
+          "tablename": "sc_category",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mobile_subcategory_render_type",
+          "tablename": "sc_category",
+          "newvalue": "List",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "Pending Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_stc",
+          "tablename": "sc_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "4",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "backordered",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "billable",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "recurring_price",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "Waiting for Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "wf_context",
+          "newvalue": "Executing",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_count",
+          "tablename": "wf_context",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "wf_context",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "after_business_rules",
+          "tablename": "wf_context",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_context",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_context",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_index",
+          "tablename": "wf_context",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "wf_executing",
+          "newvalue": "Executing",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_executing",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_parent",
+          "tablename": "wf_executing",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_executing",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notify_termination",
+          "tablename": "wf_executing",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "Pending Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_stc",
+          "tablename": "sc_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "5",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "backordered",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "billable",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "recurring_price",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "Waiting for Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "wf_context",
+          "newvalue": "Executing",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_count",
+          "tablename": "wf_context",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "wf_context",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "after_business_rules",
+          "tablename": "wf_context",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_context",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_context",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_index",
+          "tablename": "wf_context",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "wf_executing",
+          "newvalue": "Executing",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_executing",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_parent",
+          "tablename": "wf_executing",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_executing",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notify_termination",
+          "tablename": "wf_executing",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "title",
+          "tablename": "sc_category",
+          "newvalue": "Nvidia GPU",
+          "oldvalue": "Graphics Card"
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_category",
+          "newvalue": "Nvidia GPU is a graphics processing unit for gaming and AI",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:10",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "request_state",
+          "tablename": "sc_request",
+          "newvalue": "Pending Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "calendar_stc",
+          "tablename": "sc_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "quantity",
+          "tablename": "sc_req_item",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "backordered",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "billable",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "recurring_price",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_req_item",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "stage",
+          "tablename": "sc_req_item",
+          "newvalue": "Waiting for Approval",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "wf_context",
+          "newvalue": "Executing",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_count",
+          "tablename": "wf_context",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "wf_context",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "after_business_rules",
+          "tablename": "wf_context",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_context",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_context",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "activity_index",
+          "tablename": "wf_context",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "wf_executing",
+          "newvalue": "Executing",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "wf_executing",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "is_parent",
+          "tablename": "wf_executing",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "wf_executing",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notify_termination",
+          "tablename": "wf_executing",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    }
+  ]
+}

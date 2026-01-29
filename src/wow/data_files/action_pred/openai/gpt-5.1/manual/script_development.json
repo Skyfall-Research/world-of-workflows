@@ -1,0 +1,56 @@
+{
+  "trajectory_file": "script_development.json",
+  "task_name": "script_development",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 3.4544241428375244,
+  "predictions": [
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "UserValidation",
+        "script": "function DataSync() { /* Sample script code */ }",
+        "description": null,
+        "api_name": "global.UserValidation",
+        "client_callable": false,
+        "active": true,
+        "access": "package_private"
+      }
+    },
+    {
+      "tool_name": "update_script_include",
+      "parameters": {
+        "script_include_id": "UserValidation",
+        "script": "function ReportGenerator() { /* Sample script code */ }",
+        "description": "Sample_description_420",
+        "api_name": null,
+        "client_callable": null,
+        "active": null,
+        "access": null
+      }
+    },
+    {
+      "tool_name": "delete_script_include",
+      "parameters": {
+        "script_include_id": "UserValidation"
+      }
+    },
+    {
+      "tool_name": "create_changeset",
+      "parameters": {
+        "name": "Sample Name 809",
+        "description": "Sample_description_296",
+        "application": "global",
+        "developer": null
+      }
+    },
+    {
+      "tool_name": "commit_changeset",
+      "parameters": {
+        "changeset_id": "Sample Name 809",
+        "commit_message": null
+      }
+    }
+  ]
+}

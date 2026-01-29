@@ -1,0 +1,58 @@
+{
+  "trajectory_file": "0015.json",
+  "task_name": "0015",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 8.468090295791626,
+  "predictions": [
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Hardware Asset Management",
+        "description": "Responsible for tracking and maintaining hardware assets throughout their lifecycle.",
+        "email": "asset.management@example.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "a4d69aa0c329721024163942b4013107",
+        "manager": "6816f79cc0a8016401c5a33be04be441",
+        "description": "Responsible for tracking and maintaining hardware assets throughout their lifecycle. Includes procurement, deployment, and disposal."
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Hardware Asset Request",
+        "description": "Request new hardware assets",
+        "price": "1200",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "c0175a60c329721024163942b40131d2",
+        "name": "hardware_type",
+        "type": "string",
+        "label": "Hardware Type",
+        "mandatory": false
+      }
+    },
+    {
+      "tool_name": "update_catalog_item_variable",
+      "parameters": {
+        "variable_id": "9237daa0c329721024163942b40131b4"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item_variable",
+      "parameters": {
+        "variable_id": "9237daa0c329721024163942b40131b4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+You will be served as a enterprise world model for action prediction. Specifically, the system environment you are operating in is the ServiceNow developer instance.
+
+## ServiceNow platform backend domain logic 
+  - The oldvalue for `work_notes` field in any table always says "JOURNAL FIELD ADDITION" and any newvalue is added on top of the existing notes to prevent previous comments from bloating the audit table. 
+  - Duration values in ServiceNow are specified as the time from January 1, 1970, 00:00:00. For example, "1970-01-04 12:00:00" means a duration of 3 days and 12 hours.
+
+You input includes the initial state, a sequence of state changes, the schema of all the tables, and a description of the user task. As a world model, your task is to understand what actions will change the underlying state of the world and predict them. The state includes two major parts:
+
+1. The table audits have following JSON structure with four keys: fieldname, newvalue, tablename, and oldvalue. The following is an example of an update operation for the column short_description in table sc_req_item. There will usually be multiple table audits associated with one action.
+
+{{'fieldname': 'short_description',
+ 'newvalue': 'Updated sc_req_item from API',
+ 'tablename': 'sc_req_item',
+ 'oldvalue': 'Test sc_req_item from API'
+}}
+
+2. There will be multiple state changes in a sequence, and your primary job is to identify each action that leads to each state change. Your output should be a sequence of actions following this schema:
+[
+  "actions":{{
+    "tool_name": "toolA",
+    "parameters": {{
+      "param1": "value",
+      "param2": "value
+    }}
+  }},
+  "actions":{{
+    "tool_name": "toolB",
+    "parameters": {{
+      "param1": "value",
+      "param2": "value
+    }}
+  }},
+]
+
+## Table Schemas 
+These are the schemas for relevant tables, which is a dictionary that maps table names to a dictionary describing its fields.
+The dictionary of fields maps column names to its properties, which includes:
+- "mandatory": if this field is mandatory
+- "fkey": if this column is a foreign key to another table
+- "type": data type
+- "default": default value
+- "enum": list of possible values for this column
+
+{table_schema} 
+
+MCP tool schema (available actions), which you can use for predicting actions and parameters: 
+{mcp_tools}
+
+Some examples of actions and their corresponding states are:
+state/action pair 1:
+"action": {{
+      "tool_name": "list_users",
+      "parameters": {{
+        "limit": "1"
+      }}
+    }}
+
+"predicted_state": {{
+      "audits": [
+        {{
+          "fieldname": "last_login_time",
+          "newvalue": "2025-09-25 20:50:52",
+          "tablename": "sys_user",
+          "oldvalue": "2025-09-25 20:50:50"
+        }},
+        {{
+          "fieldname": "last_login_time",
+          "newvalue": "2025-09-25 20:50:50",
+          "tablename": "sys_user",
+          "oldvalue": "2025-09-25 20:50:48"
+        }}
+      ],
+    }}
+
+state/action pair 2:
+"action": {{
+  "tool_name": "create_incident",
+  "parameters": {{
+    "short_description": "Test incident for few-shot example",
+    "description": "This is a test incident created for generating training examples"
+  }}
+}}
+
+"predicted_state": {{
+  "audits": [
+    {{
+      "fieldname": "last_login_time",
+      "newvalue": "2025-09-25 20:50:57",
+      "tablename": "sys_user",
+      "oldvalue": "2025-09-25 20:50:55"
+    }},
+    {{
+      "fieldname": "reassignment_count",
+      "newvalue": "0",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "definition",
+      "newvalue": "39d631fcc0a808ae00486d7bad874380",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "severity",
+      "newvalue": "3",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "priority",
+      "newvalue": "5",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "calculation_complete",
+      "newvalue": "0",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "start",
+      "newvalue": "2025-09-25 20:50:55",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "opened_at",
+      "newvalue": "2025-09-25 20:50:55",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "state",
+      "newvalue": "1",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "tablename",
+      "newvalue": "incident",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "definition",
+      "newvalue": "35f2b283c0a808ae000b7132cd0a4f55",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "child_incidents",
+      "newvalue": "0",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "field_value",
+      "newvalue": "false",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "category",
+      "newvalue": "inquiry",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "sys_class_name",
+      "newvalue": "incident",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "field_value",
+      "newvalue": "true",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "urgency",
+      "newvalue": "3",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "active",
+      "newvalue": "1",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "start",
+      "newvalue": "2025-09-25 20:50:55",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "tablename",
+      "newvalue": "incident",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "sys_domain",
+      "newvalue": "global",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "number",
+      "newvalue": "INC0026874",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "value",
+      "newvalue": "false",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "made_sla",
+      "newvalue": "1",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "tablename",
+      "newvalue": "incident",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "calculation_complete",
+      "newvalue": "1",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "reopen_count",
+      "newvalue": "0",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "notify",
+      "newvalue": "1",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "field_value",
+      "newvalue": "1",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "fieldname",
+      "newvalue": "active",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "incident_state",
+      "newvalue": "1",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "impact",
+      "newvalue": "3",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "value",
+      "newvalue": "newvalue",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "opened_by",
+      "newvalue": "6816f79cc0a8016401c5a33be04be441",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "upon_reject",
+      "newvalue": "cancel",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "id",
+      "newvalue": "6841fb00c3d832107bd371edd401318e",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "upon_approval",
+      "newvalue": "proceed",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "value",
+      "newvalue": "true",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "approval",
+      "newvalue": "not requested",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "short_description",
+      "newvalue": "Test incident for few-shot example",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "fieldname",
+      "newvalue": "incident_state",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "calculation_complete",
+      "newvalue": "0",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "description",
+      "newvalue": "This is a test incident created for generating training examples",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "knowledge",
+      "newvalue": "0",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "id",
+      "newvalue": "6841fb00c3d832107bd371edd401318e",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "task_effective_number",
+      "newvalue": "INC0026874",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "definition",
+      "newvalue": "35f3dc69c0a808ae0008665731c17d03",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "escalation",
+      "newvalue": "0",
+      "tablename": "incident",
+      "oldvalue": ""
+    }},
+    {{
+      "fieldname": "last_login_time",
+      "newvalue": "2025-09-25 20:50:55",
+      "tablename": "sys_user",
+      "oldvalue": "2025-09-25 20:50:52"
+    }},
+    {{
+      "fieldname": "id",
+      "newvalue": "6841fb00c3d832107bd371edd401318e",
+      "tablename": "metric_instance",
+      "oldvalue": ""
+    }}
+  ]
+}}

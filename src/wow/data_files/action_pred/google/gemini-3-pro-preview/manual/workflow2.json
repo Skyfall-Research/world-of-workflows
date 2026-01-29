@@ -1,0 +1,45 @@
+{
+  "trajectory_file": "workflow2.json",
+  "task_name": "workflow2",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 140.60649013519287,
+  "predictions": [
+    {
+      "tool_name": "create_workflow",
+      "parameters": {
+        "name": "Asset Approval Workflow",
+        "description": "Approving assets for the company"
+      }
+    },
+    {
+      "tool_name": "add_workflow_activity",
+      "parameters": {
+        "workflow_version_id": "fff3f5a2eb113200c2b9666cd206fecf",
+        "name": "Asset Approval Workflow",
+        "activity_type": "workflow"
+      }
+    },
+    {
+      "tool_name": "add_workflow_activity",
+      "parameters": {
+        "workflow_version_id": "fff3f5a2eb113200c2b9666cd206fecf",
+        "name": "Asset Approval Workflow II",
+        "activity_type": "workflow"
+      }
+    },
+    {
+      "tool_name": "delete_workflow_activity",
+      "parameters": {
+        "activity_id": "479264b1c3d872107bd371edd401315e"
+      }
+    },
+    {
+      "tool_name": "delete_workflow",
+      "parameters": {
+        "workflow_id": "fff3f5a2eb113200c2b9666cd206fecf"
+      }
+    }
+  ]
+}

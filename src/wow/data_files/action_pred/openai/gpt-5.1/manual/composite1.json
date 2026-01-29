@@ -1,0 +1,99 @@
+{
+  "trajectory_file": "composite1.json",
+  "task_name": "composite1",
+  "total_steps": 6,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 9.67094898223877,
+  "predictions": [
+    {
+      "tool_name": "create_change_request",
+      "parameters": {
+        "short_description": "Change request for Skyfall group",
+        "type": "normal",
+        "risk": "Moderate",
+        "impact": "High",
+        "category": "Other",
+        "requested_by": "6816f79cc0a8016401c5a33be04be441",
+        "fields": {
+          "chg_model": "007c4001c343101035ae3f52c1d3aeb2",
+          "scope": "3",
+          "urgency": "3"
+        }
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "EXP0017618",
+        "model": "Automatic hardware for change CHG0030047",
+        "state": "2",
+        "cost": "0",
+        "assigned_to": null,
+        "fields": {
+          "eligible_for_refresh": "0"
+        }
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Mike.Wayne.101",
+        "first_name": "Mike",
+        "last_name": "Wayne",
+        "email": "mikewayne@sample.com",
+        "title": null,
+        "department": null,
+        "manager": null,
+        "roles": null,
+        "phone": null,
+        "mobile_phone": null,
+        "location": null,
+        "password": null,
+        "active": true,
+        "fields": {
+          "edu_status": "Faculty",
+          "notification": "2",
+          "vip": "0"
+        }
+      }
+    },
+    {
+      "tool_name": "update_change_request",
+      "parameters": {
+        "change_id": "CHG0030047",
+        "short_description": "Change request for assigning rtx 4080 to mike wayne",
+        "description": null,
+        "state": null,
+        "risk": null,
+        "impact": null,
+        "category": null,
+        "assignment_group": null,
+        "start_date": null,
+        "end_date": null,
+        "work_notes": null
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "271800b9c31872107bd371edd40131cc",
+        "display_name": null,
+        "model": null,
+        "serial_number": null,
+        "assigned_to": null,
+        "location": null,
+        "cost": null,
+        "purchase_date": null,
+        "warranty_expiration": null,
+        "category": null,
+        "subcategory": null,
+        "manufacturer": null,
+        "model_category": null,
+        "install_status": "7",
+        "substatus": "Retired with expense line deleted",
+        "comments": "Hardware asset and associated expense line deleted"
+      }
+    }
+  ]
+}

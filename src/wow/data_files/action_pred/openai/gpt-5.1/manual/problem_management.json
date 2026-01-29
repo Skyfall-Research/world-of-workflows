@@ -1,0 +1,83 @@
+{
+  "trajectory_file": "problem_management.json",
+  "task_name": "problem_management",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 4.930460214614868,
+  "predictions": [
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "Email server performance degradation",
+        "urgency": "3",
+        "impact": "3",
+        "assigned_to": null,
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Problem Resolution Guide",
+        "text": "Software installation and licensing information",
+        "short_description": "Problem Resolution Guide",
+        "knowledge_base": "Sample_knowledge_base_342",
+        "category": "6bfb6552ff0131009b20ffffffffff66",
+        "keywords": null,
+        "article_type": "text"
+      }
+    },
+    {
+      "tool_name": "create_asset",
+      "parameters": {
+        "asset_tag": "17370261c31c32107bd371edd401317f",
+        "model": null,
+        "serial_number": null,
+        "assigned_to": null,
+        "location": null,
+        "cost": null,
+        "purchase_date": null,
+        "warranty_expiration": null,
+        "category": null,
+        "subcategory": null,
+        "manufacturer": null,
+        "model_category": null,
+        "install_status": "1",
+        "substatus": null,
+        "comments": "Automatically generated expense line for creation of asset"
+      }
+    },
+    {
+      "tool_name": "create_problem",
+      "parameters": {
+        "short_description": "SQL database performance degradation",
+        "urgency": "1",
+        "impact": "1",
+        "assigned_to": "000753bdc3ff6a107bd371edd40131ab",
+        "fields": null
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "17370261c31c32107bd371edd401317f",
+        "display_name": null,
+        "model": null,
+        "serial_number": null,
+        "assigned_to": "000e6e0dc33326107bd371edd4013118",
+        "location": null,
+        "cost": null,
+        "purchase_date": null,
+        "warranty_expiration": null,
+        "category": null,
+        "subcategory": null,
+        "manufacturer": null,
+        "model_category": null,
+        "install_status": null,
+        "substatus": null,
+        "comments": null
+      }
+    }
+  ]
+}

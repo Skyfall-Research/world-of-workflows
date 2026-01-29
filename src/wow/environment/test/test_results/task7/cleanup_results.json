@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "deleted_records": {
+    "a362ff1583293e108f2298c6feaad308": "asset ASSET_140",
+    "3ee2bf5583293e108f2298c6feaad36c": "group membership for user John Summit",
+    "10627f1583293e108f2298c6feaad360": "clearance record for user John Summit",
+    "c992f35583293e108f2298c6feaad3f1": "group Applied Research Engineers",
+    "6e72335583293e108f2298c6feaad3a9": "group Applied Research Group",
+    "d4627f1583293e108f2298c6feaad315": "user John Summit"
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-09T10:34:39.527363",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/manual/composite1.json",
+    "k": 6,
+    "total_actions_predicted": 6,
+    "total_states_generated": 6
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_change_request",
+      "parameters": {
+        "short_description": "Change request for Skyfall group",
+        "type": "Emergency",
+        "risk": "1",
+        "impact": "1",
+        "category": "IT"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "NV4080-001",
+        "model": "Nvidia RTX 4080",
+        "state": "2",
+        "serial_number": "Sample_serial_number_297"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "Mike.Wayne.101",
+        "first_name": "Mike",
+        "last_name": "Wayne",
+        "email": "mikewayne@sample.com"
+      }
+    },
+    {
+      "tool_name": "update_change_request",
+      "parameters": {
+        "change_id": "d665c8fdc3d472107bd371edd4013126",
+        "short_description": "Change request for assigning rtx 4080 to mike wayne",
+        "state": "1",
+        "risk": "3"
+      }
+    },
+    {
+      "tool_name": "update_asset",
+      "parameters": {
+        "asset_id": "271800b9c31872107bd371edd40131cc",
+        "serial_number": "1234567890",
+        "comments": "NVIDIA RTX 4080 GPU"
+      }
+    },
+    {
+      "tool_name": "delete_asset",
+      "parameters": {
+        "asset_id": "271800b9c31872107bd371edd40131cc"
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "risk",
+          "tablename": "change_request",
+          "newvalue": "High",
+          "oldvalue": "Moderate"
+        },
+        {
+          "fieldname": "impact",
+          "tablename": "change_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "change_request",
+          "newvalue": "Emergency",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "change_request",
+          "newvalue": "Network",
+          "oldvalue": "Other"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "change_request",
+          "newvalue": "Change request for Skyfall group",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "change_request",
+          "newvalue": "-5",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phase",
+          "tablename": "change_request",
+          "newvalue": "Requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "phase_state",
+          "tablename": "change_request",
+          "newvalue": "Open",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "scope",
+          "tablename": "change_request",
+          "newvalue": "3",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "conflict_status",
+          "tablename": "change_request",
+          "newvalue": "Not Run",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "cab_required",
+          "tablename": "change_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "on_hold",
+          "tablename": "change_request",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "change_request",
+          "newvalue": "change_request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_at",
+          "tablename": "change_request",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "change_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "priority",
+          "tablename": "change_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "urgency",
+          "tablename": "change_request",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "number",
+          "tablename": "change_request",
+          "newvalue": "CHG0030001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "opened_by",
+          "tablename": "change_request",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "approval",
+          "tablename": "change_request",
+          "newvalue": "not requested",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_approval",
+          "tablename": "change_request",
+          "newvalue": "proceed",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "upon_reject",
+          "tablename": "change_request",
+          "newvalue": "cancel",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:03",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "NV4080-001",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "Nvidia RTX 4080",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "state",
+          "tablename": "alm_hardware",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "serial_number",
+          "tablename": "alm_hardware",
+          "newvalue": "Sample_serial_number_297",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:03"
+        },
+        {
+          "fieldname": "user_name",
+          "tablename": "sys_user",
+          "newvalue": "Mike.Wayne.101",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "first_name",
+          "tablename": "sys_user",
+          "newvalue": "Mike",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "last_name",
+          "tablename": "sys_user",
+          "newvalue": "Wayne",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user",
+          "newvalue": "mikewayne@sample.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user",
+          "newvalue": "Mike Wayne",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_class_name",
+          "tablename": "sys_user",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain",
+          "tablename": "sys_user",
+          "newvalue": "global",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "sys_domain_path",
+          "tablename": "sys_user",
+          "newvalue": "/",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "locked_out",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "vip",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "enable_multifactor_authn",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "notification",
+          "tablename": "sys_user",
+          "newvalue": "2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "internal_integration_user",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "web_service_access_only",
+          "tablename": "sys_user",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:08",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "short_description",
+          "tablename": "change_request",
+          "newvalue": "Change request for assigning rtx 4080 to mike wayne",
+          "oldvalue": "Change request for Skyfall group"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "change_request",
+          "newvalue": "1",
+          "oldvalue": "-5"
+        },
+        {
+          "fieldname": "risk",
+          "tablename": "change_request",
+          "newvalue": "3",
+          "oldvalue": "High"
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:10",
+          "oldvalue": "2025-09-25 20:51:08"
+        },
+        {
+          "fieldname": "serial_number",
+          "tablename": "alm_hardware",
+          "newvalue": "1234567890",
+          "oldvalue": "Sample_serial_number_297"
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "alm_hardware",
+          "newvalue": "NVIDIA RTX 4080 GPU",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:13",
+          "oldvalue": "2025-09-25 20:51:10"
+        },
+        {
+          "fieldname": "sys_id",
+          "tablename": "alm_hardware",
+          "newvalue": "",
+          "oldvalue": "271800b9c31872107bd371edd40131cc"
+        },
+        {
+          "fieldname": "asset_tag",
+          "tablename": "alm_hardware",
+          "newvalue": "",
+          "oldvalue": "NV4080-001"
+        },
+        {
+          "fieldname": "model",
+          "tablename": "alm_hardware",
+          "newvalue": "",
+          "oldvalue": "Nvidia RTX 4080"
+        },
+        {
+          "fieldname": "state",
+          "tablename": "alm_hardware",
+          "newvalue": "",
+          "oldvalue": "2"
+        },
+        {
+          "fieldname": "serial_number",
+          "tablename": "alm_hardware",
+          "newvalue": "",
+          "oldvalue": "1234567890"
+        },
+        {
+          "fieldname": "eligible_for_refresh",
+          "tablename": "alm_hardware",
+          "newvalue": "",
+          "oldvalue": "0"
+        },
+        {
+          "fieldname": "comments",
+          "tablename": "alm_hardware",
+          "newvalue": "",
+          "oldvalue": "NVIDIA RTX 4080 GPU"
+        }
+      ]
+    }
+  ]
+}

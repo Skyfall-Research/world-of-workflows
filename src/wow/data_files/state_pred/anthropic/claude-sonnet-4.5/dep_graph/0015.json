@@ -1,0 +1,345 @@
+{
+  "prediction_info": {
+    "timestamp": "2025-12-10T11:51:23.641625",
+    "model": "anthropic/claude-sonnet-4.5",
+    "trajectory_file": "/Users/yliu/world-of-workflows/src/wow/data_files/trajectories/dep_graph/0015.json",
+    "k": 6,
+    "total_actions_predicted": 6,
+    "total_states_generated": 6
+  },
+  "action_calls": [
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Hardware Asset Management",
+        "description": "Responsible for tracking and maintaining hardware assets throughout their lifecycle.",
+        "email": "asset.management@example.com",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_group",
+      "parameters": {
+        "group_id": "a4d69aa0c329721024163942b4013107",
+        "manager": "admin",
+        "description": "Responsible for tracking and maintaining hardware assets throughout their lifecycle. Includes procurement, deployment, and disposal."
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Standard Laptop Request",
+        "category": "Hardware",
+        "active": true,
+        "order": 100,
+        "description": "Request a standard issue employee laptop. Requests are satisfied from existing inventory or new procurement by the Hardware Asset Management team.",
+        "price": "1200.00"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "c0175a60c329721024163942b40131d2",
+        "name": "requested_for",
+        "type": "reference",
+        "label": "Requested For",
+        "mandatory": true,
+        "order": 100,
+        "reference_table": "sys_user",
+        "help_text": "Select the employee who will be the primary user of this device.",
+        "default_value": "javascript:gs.getUserID()"
+      }
+    },
+    {
+      "tool_name": "update_catalog_item_variable",
+      "parameters": {
+        "variable_id": "9237daa0c329721024163942b40131b4",
+        "reference_qualifier": "active=true^EQ",
+        "help_text": "Select the active employee who will be the primary user of this device.",
+        "description": "Updated to filter for active users only."
+      }
+    },
+    {
+      "tool_name": "update_catalog_item_variable",
+      "parameters": {
+        "variable_id": "9237daa0c329721024163942b40131b4",
+        "label": "Recipient",
+        "order": 10,
+        "default_value": "",
+        "help_text": "Select the employee receiving this laptop. Ensure the user is active in the system."
+      }
+    }
+  ],
+  "predicted_states": [
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:00",
+          "oldvalue": "2025-09-25 20:50:57"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sys_user_group",
+          "newvalue": "Hardware Asset Management",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Responsible for tracking and maintaining hardware assets throughout their lifecycle.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "email",
+          "tablename": "sys_user_group",
+          "newvalue": "asset.management@example.com",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sys_user_group",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "include_members",
+          "tablename": "sys_user_group",
+          "newvalue": "0",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "exclude_manager",
+          "tablename": "sys_user_group",
+          "newvalue": "0",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:02",
+          "oldvalue": "2025-09-25 20:51:00"
+        },
+        {
+          "fieldname": "manager",
+          "tablename": "sys_user_group",
+          "newvalue": "6816f79cc0a8016401c5a33be04be441",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sys_user_group",
+          "newvalue": "Responsible for tracking and maintaining hardware assets throughout their lifecycle. Includes procurement, deployment, and disposal.",
+          "oldvalue": "Responsible for tracking and maintaining hardware assets throughout their lifecycle."
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:05",
+          "oldvalue": "2025-09-25 20:51:02"
+        },
+        {
+          "fieldname": "name",
+          "tablename": "sc_cat_item",
+          "newvalue": "Standard Laptop Request",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "category",
+          "tablename": "sc_cat_item",
+          "newvalue": "Hardware",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "sc_cat_item",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "sc_cat_item",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "description",
+          "tablename": "sc_cat_item",
+          "newvalue": "Request a standard issue employee laptop. Requests are satisfied from existing inventory or new procurement by the Hardware Asset Management team.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "price",
+          "tablename": "sc_cat_item",
+          "newvalue": "1200.00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "table",
+          "tablename": "fx_price",
+          "newvalue": "sc_cat_item",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "field",
+          "tablename": "fx_price",
+          "newvalue": "price",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference_amount",
+          "tablename": "fx_price",
+          "newvalue": "1200.00",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "fx_price",
+          "newvalue": "Calculated (dynamically determined on display)",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:07",
+          "oldvalue": "2025-09-25 20:51:05"
+        },
+        {
+          "fieldname": "cat_item",
+          "tablename": "item_option_new",
+          "newvalue": "c0175a60c329721024163942b40131d2",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "name",
+          "tablename": "item_option_new",
+          "newvalue": "requested_for",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "type",
+          "tablename": "item_option_new",
+          "newvalue": "8",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "Requested For",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "mandatory",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "order",
+          "tablename": "item_option_new",
+          "newvalue": "100",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "reference",
+          "tablename": "item_option_new",
+          "newvalue": "sys_user",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "Select the employee who will be the primary user of this device.",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "default_value",
+          "tablename": "item_option_new",
+          "newvalue": "javascript:gs.getUserID()",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "active",
+          "tablename": "item_option_new",
+          "newvalue": "1",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:09",
+          "oldvalue": "2025-09-25 20:51:07"
+        },
+        {
+          "fieldname": "reference_qual",
+          "tablename": "item_option_new",
+          "newvalue": "active=true^EQ",
+          "oldvalue": ""
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "Select the active employee who will be the primary user of this device.",
+          "oldvalue": "Select the employee who will be the primary user of this device."
+        },
+        {
+          "fieldname": "description",
+          "tablename": "item_option_new",
+          "newvalue": "Updated to filter for active users only.",
+          "oldvalue": ""
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "fieldname": "last_login_time",
+          "tablename": "sys_user",
+          "newvalue": "2025-09-25 20:51:12",
+          "oldvalue": "2025-09-25 20:51:09"
+        },
+        {
+          "fieldname": "question_text",
+          "tablename": "item_option_new",
+          "newvalue": "Recipient",
+          "oldvalue": "Requested For"
+        },
+        {
+          "fieldname": "order",
+          "tablename": "item_option_new",
+          "newvalue": "10",
+          "oldvalue": "100"
+        },
+        {
+          "fieldname": "default_value",
+          "tablename": "item_option_new",
+          "newvalue": "",
+          "oldvalue": "javascript:gs.getUserID()"
+        },
+        {
+          "fieldname": "help_text",
+          "tablename": "item_option_new",
+          "newvalue": "Select the employee receiving this laptop. Ensure the user is active in the system.",
+          "oldvalue": "Select the active employee who will be the primary user of this device."
+        }
+      ]
+    }
+  ]
+}

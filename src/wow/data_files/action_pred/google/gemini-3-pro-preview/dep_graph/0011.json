@@ -1,0 +1,58 @@
+{
+  "trajectory_file": "0011.json",
+  "task_name": "0011",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 187.9432590007782,
+  "predictions": [
+    {
+      "tool_name": "create_knowledge_base",
+      "parameters": {
+        "title": "IT Operations Knowledge Base"
+      }
+    },
+    {
+      "tool_name": "create_category",
+      "parameters": {
+        "title": "Server Maintenance",
+        "knowledge_base": "IT Operations Knowledge Base"
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Server Maintenance Standard Operating Procedure",
+        "short_description": "Server Maintenance Standard Operating Procedure",
+        "text": "<p><strong>Purpose:</strong> This document outlines the standard operating procedure for monthly server maintenance to ensure system stability and security.</p><h3>Scope</h3><p>All production and non-production Windows and Linux servers managed by IT Operations.</p><h3>Procedure</h3><ol><li><strong>Pre-maintenance:</strong> Verify backup integrity and schedule downtime window.</li><li><strong>Patching:</strong> Apply critical OS and security patches via SCCM/Ansible.</li><li><strong>Reboot:</strong> Restart server instances during the approved maintenance window.</li><li><strong>Verification:</strong> Confirm all critical services are running and perform health checks post-reboot.</li></ol>",
+        "article_type": "text",
+        "knowledge_base": "IT Operations Knowledge Base",
+        "category": "Server Maintenance"
+      }
+    },
+    {
+      "tool_name": "create_script_include",
+      "parameters": {
+        "name": "ServerMaintenanceUtils",
+        "script": "var ServerMaintenanceUtils = Class.create();\nServerMaintenanceUtils.prototype = {\n    initialize: function() {\n    },\n\n    /**\n     * Verify if a server is eligible for maintenance based on operational status\n     * @param {String} serverId - The sys_id of the server CI\n     * @return {Object} result - Contains eligibility boolean and status message\n     */\n    checkMaintenanceEligibility: function(serverId) {\n        var result = {\n            eligible: false,\n            message: ''\n        };\n        \n        if (!serverId) {\n            result.message = 'No Server ID provided';\n            return result;\n        }\n\n        var serverGr = new GlideRecord('cmdb_ci_server');\n        if (serverGr.get(serverId)) {\n            // Check if status is Installed (1) or Maintenance (3)\n            if (serverGr.install_status == 1 || serverGr.install_status == 3) {\n                result.eligible = true;\n                result.message = 'Server is active and eligible for maintenance';\n            } else {\n                result.message = 'Server is not in an operational or maintenance status';\n            }\n        } else {\n            result.message = 'Server record not found';\n        }\n        \n        return result;\n    },\n\n    type: 'ServerMaintenanceUtils'\n};",
+        "description": "Server-side utility script to support the Server Maintenance SOP workflows. Includes functions to verify server eligibility and check maintenance windows.",
+        "access": "package_private",
+        "client_callable": false,
+        "api_name": "global.ServerMaintenanceUtils",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "list_incidents",
+      "parameters": {
+        "limit": "20"
+      }
+    },
+    {
+      "tool_name": "list_incidents",
+      "parameters": {
+        "limit": "20"
+      }
+    }
+  ]
+}

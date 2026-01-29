@@ -1,0 +1,40 @@
+{
+  "trajectory_file": "movecatalogitem.json",
+  "task_name": "movecatalogitem",
+  "total_steps": 4,
+  "valid_state_diffs": 4,
+  "predicted_actions": 4,
+  "processing_time_seconds": 3.549485921859741,
+  "predictions": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "New Category",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "New Catalog Item",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Another Catalog Item",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "move_catalog_items",
+      "parameters": {
+        "item_ids": [
+          "item_id_1"
+        ],
+        "target_category_id": "category_id_1"
+      }
+    }
+  ]
+}

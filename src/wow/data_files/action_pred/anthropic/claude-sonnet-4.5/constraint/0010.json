@@ -1,0 +1,55 @@
+{
+  "trajectory_file": "0010.json",
+  "task_name": "0010",
+  "total_steps": 11,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 8.14283800125122,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "imani.okafor",
+        "first_name": "Imani",
+        "last_name": "Okafor",
+        "email": "imani.okafor@example.com"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "elara.petrov",
+        "first_name": "Elara",
+        "last_name": "Petrov",
+        "email": "elara.petrov@example.com"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "D001",
+        "model": "0c43b1e0c611227501522de219997e4a",
+        "cost": "10500",
+        "assigned_to": "9d164f6053f4f210f8bb51a0a0490ec4"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "I001",
+        "model": "5f5fbcc3c0a8010e00f3b27814f3b96b",
+        "cost": "7000",
+        "assigned_to": "98264f6053f4f210f8bb51a0a0490ecd"
+      }
+    },
+    {
+      "tool_name": "create_hardware_asset",
+      "parameters": {
+        "asset_tag": "A001",
+        "model": "26431e62ac10a501177f7cd98f0de15e",
+        "cost": "8000",
+        "assigned_to": "98264f6053f4f210f8bb51a0a0490ecd"
+      }
+    }
+  ]
+}

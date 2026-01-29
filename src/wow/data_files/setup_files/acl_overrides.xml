@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2025-12-03 16:40:32">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description>Add admin override to relevant default ACL rules to allow MCPs to add/update/delete records from relevant tables. </description>
+<inserted/>
+<name>ACLOverrides</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>31667bb3831172108f2298c6feaad357</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>e5ad8616832df2508f2298c6feaad3b3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_3128cd220b31020066fce240e0ea6071</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2015-08-13 16:59:27</sys_created_on><sys_id>3128cd220b31020066fce240e0ea6071</sys_id><sys_mod_count>0</sys_mod_count><sys_name>sysapproval_approver.sysapproval.maint</sys_name><sys_package display_value="Approval Engine" source="com.snc.approvals">c15f61b2f1f322108bb2efdbde054cdb</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="sysapproval_approver.sysapproval">38f60d220b31020066fce240e0ea6034</sys_security_acl><sys_update_name>sys_security_acl_role_3128cd220b31020066fce240e0ea6071</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2015-08-13 16:59:27</sys_updated_on><sys_user_role display_value="maint" name="maint">b05947ca0a0a0aa700fdef030c6bca07</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>685664537</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>21ad061a836df2508f2298c6feaad351</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19adfceb32f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table>sysapproval_approver.sysapproval</table>
+<target_name>sysapproval_approver.sysapproval.maint</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>f8cbfcc2922572508489fb002b3b8b1b</update_guid>
+<update_guid_history>f8cbfcc2922572508489fb002b3b8b1b:685664537</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>kb_uc_can_contribute_mtom_512c1f8883e9b2108f2298c6feaad36c</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_can_contribute_mtom"><kb_uc_can_contribute_mtom action="DELETE"><kb_knowledge_base display_value="Product Documentation Portal">dd2c9b8883e9b2108f2298c6feaad387</kb_knowledge_base><sys_class_name>kb_uc_can_contribute_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-26 22:37:09</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>512c1f8883e9b2108f2298c6feaad36c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Product Documentation Portal.Has atleast one role apart from snc_internal KB</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>kb_uc_can_contribute_mtom_512c1f8883e9b2108f2298c6feaad36c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-26 22:37:09</sys_updated_on><user_criteria display_value="Has atleast one role apart from snc_internal KB">f9397919f79d52507787d3e543bfd6cd</user_criteria></kb_uc_can_contribute_mtom></record_update>]]></payload>
+<payload_hash>780553343</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>21ad8616832df2508f2298c6feaad3b5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac251ab8e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>Product Documentation Portal.Has atleast one role apart from snc_internal KB</target_name>
+<type>Who Can Contribute To Knowledge Base</type>
+<update_domain>global</update_domain>
+<update_guid>d48c1bc806e9b210ffc3f699cf047886</update_guid>
+<update_guid_history>d48c1bc806e9b210ffc3f699cf047886:780553343,152c1f88b4e9b210bf90024edec7ad70:1072162803</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_user_role_b05947ca0a0a0aa700fdef030c6bca07</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>false</can_delegate><description>Reserved for ServiceNow use</description><elevated_privilege>false</elevated_privilege><grantable>true</grantable><includes_roles/><name>maint</name><scoped_admin>false</scoped_admin><suffix/><sys_class_name>sys_user_role</sys_class_name><sys_created_by>glide.maint</sys_created_by><sys_created_on>2007-05-21 20:34:40</sys_created_on><sys_id>b05947ca0a0a0aa700fdef030c6bca07</sys_id><sys_mod_count>1</sys_mod_count><sys_name>maint</sys_name><sys_package display_value="System (apps/system_user)" source="apps/system_user">f9baa932f13322108bb2efdbde054ce9</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_user_role_b05947ca0a0a0aa700fdef030c6bca07</sys_update_name><sys_updated_by>system</sys_updated_by><sys_updated_on>2025-09-09 04:15:15</sys_updated_on></sys_user_role></record_update>]]></payload>
+<payload_hash>1805942939</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>25ad061a836df2508f2298c6feaad352</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19adfcf7a280000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>maint</target_name>
+<type>Role</type>
+<update_domain>global</update_domain>
+<update_guid>d1fb380621257250cfe0efb34f5e8851</update_guid>
+<update_guid_history>d1fb380621257250cfe0efb34f5e8851:1805942939,7ccbfcc2de257250b37179aa9a219717:1805942939</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_data_policy2_1e90b3b783dd32108f2298c6feaad3a7</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_data_policy2"><sys_data_policy2 action="DELETE"><active>true</active><apply_import_set>true</apply_import_set><apply_soap>true</apply_soap><conditions table="kb_knowledge">kb_knowledge_base=569033b783dd32108f2298c6feaad375^EQ<item display_table="kb_knowledge_base" display_value="Product Documentation Portal" endquery="false" field="kb_knowledge_base" goto="false" newquery="false" operator="=" or="false" value="569033b783dd32108f2298c6feaad375"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></conditions><description/><enforce_ui>true</enforce_ui><inherit>false</inherit><model_id/><model_table>kb_knowledge</model_table><reverse_if_false>true</reverse_if_false><short_description>Data policy for Product Documentation Portal knowledge base</short_description><sys_class_name>sys_data_policy2</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-26 05:28:01</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1e90b3b783dd32108f2298c6feaad3a7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Data policy for Product Documentation Portal knowledge base</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_data_policy2_1e90b3b783dd32108f2298c6feaad3a7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-26 05:28:01</sys_updated_on></sys_data_policy2></record_update>]]></payload>
+<payload_hash>242973899</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>25ad8616832df2508f2298c6feaad3b6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac24f9fc20000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>Data policy for Product Documentation Portal knowledge base</target_name>
+<type>Data Policy</type>
+<update_domain>global</update_domain>
+<update_guid>2ffb978861e9b210c202840892f9a7a0</update_guid>
+<update_guid_history>2ffb978861e9b210c202840892f9a7a0:242973899,9a90b3b7fadd3210c122786fb08568af:1511460861</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_823c65e0d702210013ab49547e610387</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_security_acl"&gt;&lt;sys_security_acl action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;admin_overrides&gt;true&lt;/admin_overrides&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;applies_to/&gt;&lt;condition/&gt;&lt;controlled_by_refs/&gt;&lt;decision_type&gt;allow&lt;/decision_type&gt;&lt;description&gt;Allow delete for records in kb_category, if the ACL script returns true.&lt;/description&gt;&lt;local_or_existing/&gt;&lt;name&gt;kb_category&lt;/name&gt;&lt;operation display_value="delete"&gt;delete&lt;/operation&gt;&lt;script&gt;&lt;![CDATA[answer = new KBCategory().canDelete(current.sys_id);]]&gt;&lt;/script&gt;&lt;security_attribute/&gt;&lt;sys_class_name&gt;sys_security_acl&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2014-07-18 08:22:50&lt;/sys_created_on&gt;&lt;sys_id&gt;823c65e0d702210013ab49547e610387&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;kb_category&lt;/sys_name&gt;&lt;sys_package display_value="Knowledge Management Core" source="com.glideapp.knowledge"&gt;aeefadf6f1f322108bb2efdbde054cbd&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_security_acl_823c65e0d702210013ab49547e610387&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-26 05:54:45&lt;/sys_updated_on&gt;&lt;type display_value="record"&gt;record&lt;/type&gt;&lt;/sys_security_acl&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1567113882</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>2dad061a836df2508f2298c6feaad34f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19abebaada40000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table>kb_category</table>
+<target_name>kb_category</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>a4c6b7f3f4117210b5766db1946b21ef</update_guid>
+<update_guid_history>a4c6b7f3f4117210b5766db1946b21ef:-1567113882,b5b637f322117210d812c6543dbb3fa2:-1567113882,7db637f3d811721002f2121a6182ee99:-587479881</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>kb_uc_cannot_contribute_mtom_9e90b3b783dd32108f2298c6feaad3df</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_cannot_contribute_mtom"><kb_uc_cannot_contribute_mtom action="DELETE"><kb_knowledge_base display_value="Product Documentation Portal">569033b783dd32108f2298c6feaad375</kb_knowledge_base><sys_class_name>kb_uc_cannot_contribute_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-26 05:28:02</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>9e90b3b783dd32108f2298c6feaad3df</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Product Documentation Portal.Guest User</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>kb_uc_cannot_contribute_mtom_9e90b3b783dd32108f2298c6feaad3df</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-26 05:28:02</sys_updated_on><user_criteria display_value="Guest User">76f09af6cb1200108ad442fcf7076dbf</user_criteria></kb_uc_cannot_contribute_mtom></record_update>]]></payload>
+<payload_hash>-761226947</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>2dad8616832df2508f2298c6feaad3b3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac24fa09b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>Product Documentation Portal.Guest User</target_name>
+<type>Who Cannot Contribute To Knowledge Base</type>
+<update_domain>global</update_domain>
+<update_guid>affb978881e9b2104df443d935095fbd</update_guid>
+<update_guid_history>affb978881e9b2104df443d935095fbd:-761226947,d690b3b7abdd321022b0e0e31316d6e4:-1904662223</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_cce5ee07d712110006a54187ed61038c</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_security_acl"&gt;&lt;sys_security_acl action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;admin_overrides&gt;true&lt;/admin_overrides&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;applies_to/&gt;&lt;condition/&gt;&lt;controlled_by_refs/&gt;&lt;decision_type&gt;allow&lt;/decision_type&gt;&lt;description&gt;Allow delete for records in sys_user_has_role, for users with role user_admin, and if the ACL script returns true.&lt;/description&gt;&lt;local_or_existing/&gt;&lt;name&gt;sys_user_has_role&lt;/name&gt;&lt;operation display_value="delete"&gt;delete&lt;/operation&gt;&lt;script&gt;&lt;![CDATA[var rmAPI = new SNC.RoleManagementAPI();
+if (!rmAPI.isAllowedToGrantRole(current.role))
+	answer = false;
+else
+	answer = true;]]&gt;&lt;/script&gt;&lt;security_attribute/&gt;&lt;sys_class_name&gt;sys_security_acl&lt;/sys_class_name&gt;&lt;sys_created_by&gt;system&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2014-01-20 21:03:32&lt;/sys_created_on&gt;&lt;sys_id&gt;cce5ee07d712110006a54187ed61038c&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_name&gt;sys_user_has_role&lt;/sys_name&gt;&lt;sys_package display_value="Security Jump Start (ACL Rules)" source="com.snc.system_security"&gt;d060bdfaf1f322108bb2efdbde054c36&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_security_acl_cce5ee07d712110006a54187ed61038c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-26 22:54:41&lt;/sys_updated_on&gt;&lt;type display_value="record"&gt;record&lt;/type&gt;&lt;/sys_security_acl&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-264070357</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>61ad061a836df2508f2298c6feaad350</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac26070980000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table>sys_user_has_role</table>
+<target_name>sys_user_has_role</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>68306f803b2db2108462d335d701f180</update_guid>
+<update_guid_history>68306f803b2db2108462d335d701f180:-264070357,9e20eb800f2db21005094015bec1a5e8:-264070357,5620eb80de2db210be9eb0925a8e66e2:-1752173126</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>kb_uc_cannot_contribute_mtom_d12c1f8883e9b2108f2298c6feaad378</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_cannot_contribute_mtom"><kb_uc_cannot_contribute_mtom action="DELETE"><kb_knowledge_base display_value="Product Documentation Portal">dd2c9b8883e9b2108f2298c6feaad387</kb_knowledge_base><sys_class_name>kb_uc_cannot_contribute_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-26 22:37:09</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d12c1f8883e9b2108f2298c6feaad378</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Product Documentation Portal.Guest User</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>kb_uc_cannot_contribute_mtom_d12c1f8883e9b2108f2298c6feaad378</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-26 22:37:09</sys_updated_on><user_criteria display_value="Guest User">76f09af6cb1200108ad442fcf7076dbf</user_criteria></kb_uc_cannot_contribute_mtom></record_update>]]></payload>
+<payload_hash>1003705488</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>61ad8616832df2508f2298c6feaad3b4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac251ab640000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>Product Documentation Portal.Guest User</target_name>
+<type>Who Cannot Contribute To Knowledge Base</type>
+<update_domain>global</update_domain>
+<update_guid>d88c1bc893e9b2109a18bedfe5e3f17e</update_guid>
+<update_guid_history>d88c1bc893e9b2109a18bedfe5e3f17e:1003705488,112c1f885be9b2107afdc0ff7dafe37c:-139729788</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_b49357410b02020066fce240e0ea60fb</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>christen.mitchell</sys_created_by><sys_created_on>2015-08-21 21:33:07</sys_created_on><sys_id>b49357410b02020066fce240e0ea60fb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>.maint</sys_name><sys_package display_value="Approval Engine" source="com.snc.approvals">c15f61b2f1f322108bb2efdbde054cdb</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="sysapproval_approver.approver">349357410b02020066fce240e0ea60fb</sys_security_acl><sys_update_name>sys_security_acl_role_b49357410b02020066fce240e0ea60fb</sys_update_name><sys_updated_by>christen.mitchell</sys_updated_by><sys_updated_on>2015-08-21 21:33:07</sys_updated_on><sys_user_role display_value="maint" name="maint">b05947ca0a0a0aa700fdef030c6bca07</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>1854885656</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>65ad061a836df2508f2298c6feaad351</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19adfcf7a490000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table>sysapproval_approver.approver</table>
+<target_name>.maint</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>9dfb38061125725033540eced0bd1179</update_guid>
+<update_guid_history>9dfb38061125725033540eced0bd1179:1854885656</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>kb_uc_can_contribute_mtom_de90b3b783dd32108f2298c6feaad3d1</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_can_contribute_mtom"><kb_uc_can_contribute_mtom action="DELETE"><kb_knowledge_base display_value="Product Documentation Portal">569033b783dd32108f2298c6feaad375</kb_knowledge_base><sys_class_name>kb_uc_can_contribute_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-26 05:28:01</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>de90b3b783dd32108f2298c6feaad3d1</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Product Documentation Portal.Has atleast one role apart from snc_internal KB</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>kb_uc_can_contribute_mtom_de90b3b783dd32108f2298c6feaad3d1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-26 05:28:01</sys_updated_on><user_criteria display_value="Has atleast one role apart from snc_internal KB">f9397919f79d52507787d3e543bfd6cd</user_criteria></kb_uc_can_contribute_mtom></record_update>]]></payload>
+<payload_hash>1829735084</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>65ad8616832df2508f2298c6feaad3b5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac24fa0d70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>Product Documentation Portal.Has atleast one role apart from snc_internal KB</target_name>
+<type>Who Can Contribute To Knowledge Base</type>
+<update_domain>global</update_domain>
+<update_guid>3ffb9788f7e9b210a2fc334abf2f0cc6</update_guid>
+<update_guid_history>3ffb9788f7e9b210a2fc334abf2f0cc6:1829735084,de90b3b7e6dd3210e6623e4b57bf0dd6:2121344544</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_data_policy2_d52c9b8883e9b2108f2298c6feaad388</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_data_policy2"><sys_data_policy2 action="DELETE"><active>true</active><apply_import_set>true</apply_import_set><apply_soap>true</apply_soap><conditions table="kb_knowledge">kb_knowledge_base=dd2c9b8883e9b2108f2298c6feaad387^EQ<item display_table="kb_knowledge_base" display_value="Product Documentation Portal" endquery="false" field="kb_knowledge_base" goto="false" newquery="false" operator="=" or="false" value="dd2c9b8883e9b2108f2298c6feaad387"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></conditions><description/><enforce_ui>true</enforce_ui><inherit>false</inherit><model_id/><model_table>kb_knowledge</model_table><reverse_if_false>true</reverse_if_false><short_description>Data policy for Product Documentation Portal knowledge base</short_description><sys_class_name>sys_data_policy2</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-26 22:37:09</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d52c9b8883e9b2108f2298c6feaad388</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Data policy for Product Documentation Portal knowledge base</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_data_policy2_d52c9b8883e9b2108f2298c6feaad388</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-26 22:37:09</sys_updated_on></sys_data_policy2></record_update>]]></payload>
+<payload_hash>-425912347</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>69ad8616832df2508f2298c6feaad3b6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac251aaec0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>Data policy for Product Documentation Portal knowledge base</target_name>
+<type>Data Policy</type>
+<update_domain>global</update_domain>
+<update_guid>108c1bc88ae9b210a8cd8640b45d685a</update_guid>
+<update_guid_history>108c1bc88ae9b210a8cd8640b45d685a:-425912347,952c1f884ee9b210ed45b463473c7d66:12503965</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_d3990073bf202100216a85ce2c07395e</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_security_acl"&gt;&lt;sys_security_acl action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;admin_overrides&gt;true&lt;/admin_overrides&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;applies_to/&gt;&lt;condition/&gt;&lt;controlled_by_refs/&gt;&lt;decision_type&gt;allow&lt;/decision_type&gt;&lt;description&gt;Nobody can delete knowledge bases&lt;/description&gt;&lt;local_or_existing/&gt;&lt;name&gt;kb_knowledge_base&lt;/name&gt;&lt;operation display_value="delete"&gt;delete&lt;/operation&gt;&lt;script&gt;&lt;![CDATA[new KBKnowledgeBase().canDelete(current);]]&gt;&lt;/script&gt;&lt;security_attribute/&gt;&lt;sys_class_name&gt;sys_security_acl&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2014-05-14 13:58:18&lt;/sys_created_on&gt;&lt;sys_id&gt;d3990073bf202100216a85ce2c07395e&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;kb_knowledge_base&lt;/sys_name&gt;&lt;sys_package display_value="Knowledge Management Core" source="com.glideapp.knowledge"&gt;aeefadf6f1f322108bb2efdbde054cbd&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_security_acl_d3990073bf202100216a85ce2c07395e&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-26 22:35:45&lt;/sys_updated_on&gt;&lt;type display_value="record"&gt;record&lt;/type&gt;&lt;/sys_security_acl&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-483593619</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>a5ad061a836df2508f2298c6feaad350</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac24f16fb0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table>kb_knowledge_base</table>
+<target_name>kb_knowledge_base</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>0fdb938866e9b21013a134f81fef7d23</update_guid>
+<update_guid_history>0fdb938866e9b21013a134f81fef7d23:-483593619,c5db1388c3e9b2100e2a393fc7988e69:-483593619,74dbdf488fe9b210138aac1152ec1dd9:-338325890</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>kb_uc_cannot_read_mtom_1690b3b783dd32108f2298c6feaad3d9</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_cannot_read_mtom"><kb_uc_cannot_read_mtom action="DELETE"><kb_knowledge_base display_value="Product Documentation Portal">569033b783dd32108f2298c6feaad375</kb_knowledge_base><sys_class_name>kb_uc_cannot_read_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-26 05:28:02</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1690b3b783dd32108f2298c6feaad3d9</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Product Documentation Portal.Guest User</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>kb_uc_cannot_read_mtom_1690b3b783dd32108f2298c6feaad3d9</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-26 05:28:02</sys_updated_on><user_criteria display_value="Guest User">76f09af6cb1200108ad442fcf7076dbf</user_criteria></kb_uc_cannot_read_mtom></record_update>]]></payload>
+<payload_hash>-602629635</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>a5ad8616832df2508f2298c6feaad3b4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac24fa0650000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>Product Documentation Portal.Guest User</target_name>
+<type>Who Cannot Read Knowledge Base</type>
+<update_domain>global</update_domain>
+<update_guid>e7fb97881fe9b21022afba9709f212b5</update_guid>
+<update_guid_history>e7fb97881fe9b21022afba9709f212b5:-602629635,5290b3b7d9dd3210b013fcf541f005de:-375771151</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_e528d1a20b31020066fce240e0ea60cd</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2015-08-13 18:09:19</sys_created_on><sys_id>e528d1a20b31020066fce240e0ea60cd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>sysapproval_approver.document_id.maint</sys_name><sys_package display_value="Approval Engine" source="com.snc.approvals">c15f61b2f1f322108bb2efdbde054cdb</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="sysapproval_approver.document_id">3b0941620b31020066fce240e0ea6078</sys_security_acl><sys_update_name>sys_security_acl_role_e528d1a20b31020066fce240e0ea60cd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2015-08-13 18:09:19</sys_updated_on><sys_user_role display_value="maint" name="maint">b05947ca0a0a0aa700fdef030c6bca07</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>-1957203503</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>a9ad061a836df2508f2298c6feaad351</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19adfcf23400000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table>sysapproval_approver.document_id</table>
+<target_name>sysapproval_approver.document_id.maint</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>3bdb3406302572500370fc98bcb20b51</update_guid>
+<update_guid_history>3bdb3406302572500370fc98bcb20b51:-1957203503</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>kb_uc_can_read_mtom_1690b3b783dd32108f2298c6feaad3e6</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_can_read_mtom"><kb_uc_can_read_mtom action="DELETE"><kb_knowledge_base display_value="Product Documentation Portal">569033b783dd32108f2298c6feaad375</kb_knowledge_base><sys_class_name>kb_uc_can_read_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-26 05:28:02</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1690b3b783dd32108f2298c6feaad3e6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Product Documentation Portal.Any User</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>kb_uc_can_read_mtom_1690b3b783dd32108f2298c6feaad3e6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-26 05:28:02</sys_updated_on><user_criteria display_value="Any User">fb1166d64fff0200086eeed18110c7ab</user_criteria></kb_uc_can_read_mtom></record_update>]]></payload>
+<payload_hash>714484056</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>a9ad8616832df2508f2298c6feaad3b5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac24fa01f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>Product Documentation Portal.Any User</target_name>
+<type>Who Can Read Knowledge Base</type>
+<update_domain>global</update_domain>
+<update_guid>affb9788a6e9b21049d9269406de47ab</update_guid>
+<update_guid_history>affb9788a6e9b21049d9269406de47ab:714484056,5290b3b741dd321026a4480a77891eeb:366595916</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_349357410b02020066fce240e0ea60fb</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition table="sysapproval_approver.approver">sysapprovalISNOTEMPTY^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></condition><controlled_by_refs/><decision_type>allow</decision_type><description>Only users with the maint role should be able to access or modify the approval source information. </description><local_or_existing/><name>sysapproval_approver.approver</name><operation display_value="write">write</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>christen.mitchell</sys_created_by><sys_created_on>2015-08-21 21:33:07</sys_created_on><sys_id>349357410b02020066fce240e0ea60fb</sys_id><sys_mod_count>1</sys_mod_count><sys_name>sysapproval_approver.approver</sys_name><sys_package display_value="Approval Engine" source="com.snc.approvals">c15f61b2f1f322108bb2efdbde054cdb</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_security_acl_349357410b02020066fce240e0ea60fb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-02 16:05:01</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>-121823925</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>adad8616832df2508f2298c6feaad3b6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19adfcf7a060000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table>sysapproval_approver.approver</table>
+<target_name>sysapproval_approver.approver</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>99fb3806602572509894ac6d6d6cfc4d</update_guid>
+<update_guid_history>99fb3806602572509894ac6d6d6cfc4d:-121823925,73ebb406b8257250c9c2673d670317e8:-121823925,7bebb4067b257250b2f47b1218a993e1:-1321717540</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_38f60d220b31020066fce240e0ea6034</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition table="sysapproval_approver.sysapproval">sysapprovalISNOTEMPTY^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></condition><controlled_by_refs/><decision_type>allow</decision_type><description>Only users with the maint role should be able to access or modify the approval source information. </description><local_or_existing/><name>sysapproval_approver.sysapproval</name><operation display_value="write">write</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2015-08-13 16:54:56</sys_created_on><sys_id>38f60d220b31020066fce240e0ea6034</sys_id><sys_mod_count>6</sys_mod_count><sys_name>sysapproval_approver.sysapproval</sys_name><sys_package display_value="Approval Engine" source="com.snc.approvals">c15f61b2f1f322108bb2efdbde054cdb</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_security_acl_38f60d220b31020066fce240e0ea6034</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-02 16:04:06</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>-514868422</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>e1ad8616832df2508f2298c6feaad3b7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19adfceb2df0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table>sysapproval_approver.sysapproval</table>
+<target_name>sysapproval_approver.sysapproval</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>f0cbb8c2cf257250e48932bcbd22acff</update_guid>
+<update_guid_history>f0cbb8c2cf257250e48932bcbd22acff:-514868422,9abb7cc25e25725099c56cefbc915d28:-514868422,9ebbf8c233257250424bcd42a0baf416:1412635337</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_3b0941620b31020066fce240e0ea6078</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Only users with the maint role should be able to access or modify the approval source information. </description><local_or_existing/><name>sysapproval_approver.document_id</name><operation display_value="write">write</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2015-08-13 17:03:07</sys_created_on><sys_id>3b0941620b31020066fce240e0ea6078</sys_id><sys_mod_count>6</sys_mod_count><sys_name>sysapproval_approver.document_id</sys_name><sys_package display_value="Approval Engine" source="com.snc.approvals">c15f61b2f1f322108bb2efdbde054cdb</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_security_acl_3b0941620b31020066fce240e0ea6078</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-02 16:04:33</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>-1215647085</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>e5ad061a836df2508f2298c6feaad34f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19adfcf22fe0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table>sysapproval_approver.document_id</table>
+<target_name>sysapproval_approver.document_id</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>7bdb340637257250011a076357d1e14a</update_guid>
+<update_guid_history>7bdb340637257250011a076357d1e14a:-1215647085,7cdb70062e2572503a4a52ef0c580ca2:-1215647085,fcdb700611257250ab234fdecb7b6c1f:2138114660</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_26944233d712110006a54187ed6103de</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2014-01-23 02:33:37</sys_created_on><sys_id>26944233d712110006a54187ed6103de</sys_id><sys_mod_count>0</sys_mod_count><sys_name>sys_user_has_role.user_admin</sys_name><sys_package display_value="Security Jump Start (ACL Rules)" source="com.snc.system_security">d060bdfaf1f322108bb2efdbde054c36</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="sys_user_has_role">cce5ee07d712110006a54187ed61038c</sys_security_acl><sys_update_name>sys_security_acl_role_26944233d712110006a54187ed6103de</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2014-01-23 02:33:37</sys_updated_on><sys_user_role display_value="user_admin" name="user_admin">049d55090a0a0a660162aa57a266b241</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>-1430737795</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>e9ad061a836df2508f2298c6feaad350</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac26070df0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table>sys_user_has_role</table>
+<target_name>sys_user_has_role.user_admin</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>3c30af804a2db2108300e0f436b6f610</update_guid>
+<update_guid_history>3c30af804a2db2108300e0f436b6f610:-1430737795</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>kb_uc_cannot_read_mtom_192c1f8883e9b2108f2298c6feaad372</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_cannot_read_mtom"><kb_uc_cannot_read_mtom action="DELETE"><kb_knowledge_base display_value="Product Documentation Portal">dd2c9b8883e9b2108f2298c6feaad387</kb_knowledge_base><sys_class_name>kb_uc_cannot_read_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-26 22:37:09</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>192c1f8883e9b2108f2298c6feaad372</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Product Documentation Portal.Guest User</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>kb_uc_cannot_read_mtom_192c1f8883e9b2108f2298c6feaad372</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-26 22:37:09</sys_updated_on><user_criteria display_value="Guest User">76f09af6cb1200108ad442fcf7076dbf</user_criteria></kb_uc_cannot_read_mtom></record_update>]]></payload>
+<payload_hash>-1952482864</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>e9ad8616832df2508f2298c6feaad3b4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac251ab420000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>Product Documentation Portal.Guest User</target_name>
+<type>Who Cannot Read Knowledge Base</type>
+<update_domain>global</update_domain>
+<update_guid>dc8c1bc83ae9b21097677ca7d8770e6a</update_guid>
+<update_guid_history>dc8c1bc83ae9b21097677ca7d8770e6a:-1952482864,d52c1f881ae9b21096c7031d11888a76:-1725624380</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_user_role_049d55090a0a0a660162aa57a266b241</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description>Can administer users, groups, locations, and companies</description><elevated_privilege>false</elevated_privilege><grantable>true</grantable><includes_roles/><name>user_admin</name><scoped_admin>false</scoped_admin><suffix/><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2007-02-27 19:11:31</sys_created_on><sys_id>049d55090a0a0a660162aa57a266b241</sys_id><sys_mod_count>0</sys_mod_count><sys_name>user_admin</sys_name><sys_package display_value="System (glidesoft)" source="glidesoft">37baad32f13322108bb2efdbde054c79</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_user_role_049d55090a0a0a660162aa57a266b241</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2007-02-27 19:11:31</sys_updated_on></sys_user_role></record_update>]]></payload>
+<payload_hash>-530231459</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>edad061a836df2508f2298c6feaad351</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac26070b70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>user_admin</target_name>
+<type>Role</type>
+<update_domain>global</update_domain>
+<update_guid>b0306f800a2db210d57ebceb5113cf84</update_guid>
+<update_guid_history>b0306f800a2db210d57ebceb5113cf84:-530231459</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>kb_uc_can_read_mtom_1d2c1f8883e9b2108f2298c6feaad37d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_can_read_mtom"><kb_uc_can_read_mtom action="DELETE"><kb_knowledge_base display_value="Product Documentation Portal">dd2c9b8883e9b2108f2298c6feaad387</kb_knowledge_base><sys_class_name>kb_uc_can_read_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-26 22:37:09</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1d2c1f8883e9b2108f2298c6feaad37d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Product Documentation Portal.Any User</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>kb_uc_can_read_mtom_1d2c1f8883e9b2108f2298c6feaad37d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-26 22:37:09</sys_updated_on><user_criteria display_value="Any User">fb1166d64fff0200086eeed18110c7ab</user_criteria></kb_uc_can_read_mtom></record_update>]]></payload>
+<payload_hash>-573823765</payload_hash>
+<remote_update_set display_value="ACLOverrides">e5ad8616832df2508f2298c6feaad3b3</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-12-03 16:40:31</sys_created_on>
+<sys_id>edad8616832df2508f2298c6feaad3b5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19ac251ab1b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-12-03 16:40:31</sys_updated_on>
+<table/>
+<target_name>Product Documentation Portal.Any User</target_name>
+<type>Who Can Read Knowledge Base</type>
+<update_domain>global</update_domain>
+<update_guid>5c8c1bc8bee9b210ecf3cafa9f310662</update_guid>
+<update_guid_history>5c8c1bc8bee9b210ecf3cafa9f310662:-573823765,d92c1f88b4e9b2106bd2b6305d894e81:-921711905</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>

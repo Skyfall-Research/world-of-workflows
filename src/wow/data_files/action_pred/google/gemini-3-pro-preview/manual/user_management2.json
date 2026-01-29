@@ -1,0 +1,59 @@
+{
+  "trajectory_file": "user_management2.json",
+  "task_name": "user_management2",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 54.59979581832886,
+  "predictions": [
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "first_name": "Ian",
+        "last_name": "Mack",
+        "user_name": "Ian.Mack.309",
+        "email": "ianmack@sample.com",
+        "department": "93b25282c0a8000b0b55c8ab34e2f1e6"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "first_name": "Chris",
+        "last_name": "Mack",
+        "user_name": "Chris.Mack.310",
+        "email": "chrismack@sample.com",
+        "department": "93b25282c0a8000b0b55c8ab34e2f1e6"
+      }
+    },
+    {
+      "tool_name": "update_user",
+      "parameters": {
+        "user_id": "Chris.Mack.310",
+        "location": "16ff753837d0200044e0bfc8bcbe5d5f",
+        "phone": "4019481942",
+        "manager": "Ian.Mack.309"
+      }
+    },
+    {
+      "tool_name": "create_group",
+      "parameters": {
+        "name": "Skyfall Human Resources",
+        "description": "Skyfall HR group",
+        "members": [
+          "Ian.Mack.309",
+          "Chris.Mack.310"
+        ]
+      }
+    },
+    {
+      "tool_name": "remove_group_members",
+      "parameters": {
+        "group_id": "Skyfall Human Resources",
+        "members": [
+          "Chris.Mack.310"
+        ]
+      }
+    }
+  ]
+}

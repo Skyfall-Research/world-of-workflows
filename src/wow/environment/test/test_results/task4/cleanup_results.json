@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "deleted_records": {
+    "8ce3ce16832df2508f2298c6feaad346": "incident INC0010094: Password reset request for user account",
+    "d3e3ce16832df2508f2298c6feaad35c": "incident INC0010095: Email server connectivity problem",
+    "16f38256832df2508f2298c6feaad342": "incident INC0010096: VPN authentication failure",
+    "6d04c256832df2508f2298c6feaad3fd": "incident INC0010097: Database performance degradation in production",
+    "0d148656832df2508f2298c6feaad37d": "problem PRB0040070: ",
+    "a8144656832df2508f2298c6feaad3fb": "incident INC0010098: Complete service outage affecting all users",
+    "72b30216832df2508f2298c6feaad3d6": "user Sam Well",
+    "31c3ca16832df2508f2298c6feaad337": "user Bob Well"
+  }
+}

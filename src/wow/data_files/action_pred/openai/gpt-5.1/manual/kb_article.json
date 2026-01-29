@@ -1,0 +1,67 @@
+{
+  "trajectory_file": "kb_article.json",
+  "task_name": "kb_article",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 5.012165069580078,
+  "predictions": [
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "Security Best Practices",
+        "text": "Security guidelines and compliance requirements",
+        "short_description": "Security Best Practices",
+        "knowledge_base": "Sample_knowledge_base_948",
+        "category": "HR Services",
+        "keywords": null,
+        "article_type": "text"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "KB0010210",
+        "title": null,
+        "text": null,
+        "short_description": "Security Best Practices for ServiceNow IT operations",
+        "category": null,
+        "keywords": null
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "KB0010210",
+        "title": null,
+        "text": null,
+        "short_description": null,
+        "category": "IT operations",
+        "keywords": null
+      }
+    },
+    {
+      "tool_name": "create_article",
+      "parameters": {
+        "title": "HR Services with updated category",
+        "text": "HR services are provided to the employees of the organization.",
+        "short_description": "HR Services with updated category",
+        "knowledge_base": "Sample_knowledge_base_949",
+        "category": "HR Services",
+        "keywords": null,
+        "article_type": "text"
+      }
+    },
+    {
+      "tool_name": "update_article",
+      "parameters": {
+        "article_id": "KB0010211",
+        "title": null,
+        "text": null,
+        "short_description": "HR guidelines",
+        "category": null,
+        "keywords": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "trajectory_file": "0012.json",
+  "task_name": "0012",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 98.60460090637207,
+  "predictions": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Connectivity issues for asset MAC-2024-1055",
+        "caller_id": "2c351a20c329721024163942b401312d",
+        "description": "User reported connectivity issues with asset MAC-2024-1055."
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "sys_id": "incident_sys_id",
+        "state": "2",
+        "incident_state": "2",
+        "work_notes": "Acknowledged receipt of incident. Started investigation into connectivity issues for asset MAC-2024-1055. Checking network logs."
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "Network Router",
+        "price": "399",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "catalog_item_sys_id",
+        "name": "express_delivery",
+        "label": "Express Delivery",
+        "type": "boolean"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    }
+  ]
+}

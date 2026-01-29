@@ -1,0 +1,56 @@
+{
+  "trajectory_file": "0012.json",
+  "task_name": "0012",
+  "total_steps": 6,
+  "valid_state_diffs": 6,
+  "predicted_actions": 6,
+  "processing_time_seconds": 8.044233083724976,
+  "predictions": [
+    {
+      "tool_name": "create_catalog_category",
+      "parameters": {
+        "title": "Incident was opened",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "6841fb00c3d832107bd371edd401318e",
+        "work_notes": "Acknowledged receipt of incident. Started investigation into connectivity issues for asset MAC-2024-1055. Checking network logs.",
+        "state": "2",
+        "incident_state": "2"
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    },
+    {
+      "tool_name": "create_catalog_item",
+      "parameters": {
+        "name": "New Catalog Item",
+        "price": "399",
+        "active": true
+      }
+    },
+    {
+      "tool_name": "create_catalog_item_variable",
+      "parameters": {
+        "catalog_item_id": "ca955260c329721024163942b401315a",
+        "name": "variable_name",
+        "type": "string",
+        "label": "Variable Label",
+        "mandatory": false
+      }
+    },
+    {
+      "tool_name": "list_users",
+      "parameters": {
+        "limit": "1"
+      }
+    }
+  ]
+}

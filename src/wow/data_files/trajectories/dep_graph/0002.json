@@ -1,0 +1,327 @@
+[
+  {
+    "tool_name": "create_user",
+    "parameters": {
+      "user_name": "jsmith",
+      "first_name": "John",
+      "last_name": "Smith",
+      "email": "john.smith@company.com",
+      "title": "IT Support Specialist",
+      "department": "IT",
+      "phone": "+1-555-0123",
+      "mobile_phone": "+1-555-0124",
+      "location": "San Diego",
+      "roles": [
+        "itil",
+        "service_desk"
+      ],
+      "active": true
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"User created successfully. The sys_id of the user is: b4241166c321321024163942b4013178\",\n  \"user_id\": \"b4241166c321321024163942b4013178\",\n  \"user_name\": \"jsmith\",\n  \"clearance_level\": null\n}",
+    "audits": [
+      {
+        "fieldname": "last_login_time",
+        "reason": "",
+        "sys_id": "9d245166c321321024163942b40131a1",
+        "newvalue": "2025-12-04 07:07:46",
+        "sys_created_on": "2025-12-04 07:07:46",
+        "documentkey": "6816f79cc0a8016401c5a33be04be441",
+        "internal_checkpoint": "19ae8303bd70000001",
+        "record_checkpoint": "75",
+        "tablename": "sys_user",
+        "user": "guest",
+        "oldvalue": "2025-12-04 07:07:45",
+        "sys_created_by": "guest"
+      },
+      {
+        "fieldname": "user",
+        "reason": "",
+        "sys_id": "cd245166c321321024163942b40131b3",
+        "newvalue": "b4241166c321321024163942b4013178",
+        "sys_created_on": "2025-12-04 07:07:45",
+        "documentkey": "41245166c321321024163942b401318b",
+        "internal_checkpoint": "19ae83038bc0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_user_has_role",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "role",
+        "reason": "",
+        "sys_id": "c9245166c321321024163942b40131b3",
+        "newvalue": "282bf1fac6112285017366cb5f867469",
+        "sys_created_on": "2025-12-04 07:07:45",
+        "documentkey": "41245166c321321024163942b401318b",
+        "internal_checkpoint": "19ae83038bc0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_user_has_role",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "state",
+        "reason": "",
+        "sys_id": "8d245166c321321024163942b40131b3",
+        "newvalue": "active",
+        "sys_created_on": "2025-12-04 07:07:45",
+        "documentkey": "41245166c321321024163942b401318b",
+        "internal_checkpoint": "19ae83038bc0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_user_has_role",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "inherited",
+        "reason": "",
+        "sys_id": "4d245166c321321024163942b40131b3",
+        "newvalue": "0",
+        "sys_created_on": "2025-12-04 07:07:45",
+        "documentkey": "41245166c321321024163942b401318b",
+        "internal_checkpoint": "19ae83038bc0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_user_has_role",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "last_login_time",
+        "reason": "",
+        "sys_id": "3c245166c321321024163942b4013186",
+        "newvalue": "2025-12-04 07:07:45",
+        "sys_created_on": "2025-12-04 07:07:45",
+        "documentkey": "6816f79cc0a8016401c5a33be04be441",
+        "internal_checkpoint": "19ae830363d0000001",
+        "record_checkpoint": "75",
+        "tablename": "sys_user",
+        "user": "guest",
+        "oldvalue": "2025-12-04 07:07:44",
+        "sys_created_by": "guest"
+      },
+      {
+        "fieldname": "granted_by",
+        "reason": "",
+        "sys_id": "0d245166c321321024163942b40131b3",
+        "newvalue": "not-applicable",
+        "sys_created_on": "2025-12-04 07:07:45",
+        "documentkey": "41245166c321321024163942b401318b",
+        "internal_checkpoint": "19ae83038bc0000001",
+        "record_checkpoint": "0",
+        "tablename": "sys_user_has_role",
+        "user": "admin",
+        "oldvalue": "",
+        "sys_created_by": "admin"
+      }
+    ],
+    "execution_time": {
+      "start": "2025-12-04 07:07:44",
+      "end": "2025-12-04 07:07:51"
+    }
+  },
+  {
+    "tool_name": "update_user",
+    "parameters": {
+      "user_id": "b4241166c321321024163942b4013178",
+      "manager": "a8f98bb0eb32010045e1a5115206fe3a",
+      "department": "IT Support",
+      "title": "Senior IT Support Specialist"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"User updated successfully\",\n  \"user_id\": \"b4241166c321321024163942b4013178\",\n  \"user_name\": \"jsmith\",\n  \"clearance_level\": null\n}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:07:55",
+      "end": "2025-12-04 07:08:00"
+    }
+  },
+  {
+    "tool_name": "update_user_clearance",
+    "parameters": {
+      "user_id": "b4241166c321321024163942b4013178",
+      "clearance_level": "confidential",
+      "group_access": [
+        "IT Support",
+        "Service Desk"
+      ],
+      "access_start_date": "2024-01-15",
+      "access_end_date": "2025-01-15",
+      "justification": "Senior IT Support Specialist requires confidential access for incident and change management tasks",
+      "approved_by": "a8f98bb0eb32010045e1a5115206fe3a"
+    },
+    "response": "{\"error\": \"Error executing tool update_user_clearance: Invalid arguments for tool 'update_user_clearance': 1 validation error for UpdateUserClearanceParams\\nclearance_level\\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='confidential', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.11/v/int_parsing\"}",
+    "audits": [],
+    "execution_time": {
+      "start": "2025-12-04 07:08:06",
+      "end": "2025-12-04 07:08:11"
+    }
+  },
+  {
+    "tool_name": "create_group",
+    "parameters": {
+      "name": "IT Support Team",
+      "description": "IT Support team responsible for incident management, service desk operations, and end-user technical support",
+      "manager": "a8f98bb0eb32010045e1a5115206fe3a",
+      "type": "service_desk",
+      "email": "itsupport@company.com",
+      "members": [
+        "b4241166c321321024163942b4013178"
+      ],
+      "active": true
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Group created successfully\",\n  \"group_id\": \"e8449166c321321024163942b4013124\",\n  \"group_name\": \"IT Support Team\",\n  \"clearance_level\": null\n}",
+    "audits": [
+      {
+        "fieldname": "last_login_time",
+        "reason": "",
+        "sys_id": "30449166c321321024163942b40131aa",
+        "newvalue": "2025-12-04 07:08:17",
+        "sys_created_on": "2025-12-04 07:08:17",
+        "documentkey": "6816f79cc0a8016401c5a33be04be441",
+        "internal_checkpoint": "19ae830b3370000001",
+        "record_checkpoint": "75",
+        "tablename": "sys_user",
+        "user": "guest",
+        "oldvalue": "2025-12-04 07:08:16",
+        "sys_created_by": "guest"
+      }
+    ],
+    "execution_time": {
+      "start": "2025-12-04 07:08:16",
+      "end": "2025-12-04 07:08:22"
+    }
+  },
+  {
+    "tool_name": "update_group",
+    "parameters": {
+      "group_id": "e8449166c321321024163942b4013124",
+      "description": "IT Support team responsible for incident management, service desk operations, end-user technical support, and change management",
+      "type": "support"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Group updated successfully\",\n  \"group_id\": \"e8449166c321321024163942b4013124\",\n  \"group_name\": \"IT Support Team\",\n  \"clearance_level\": null\n}",
+    "audits": [
+      {
+        "fieldname": "type",
+        "reason": "",
+        "sys_id": "76441566c321321024163942b4013160",
+        "newvalue": "support",
+        "sys_created_on": "2025-12-04 07:08:26",
+        "documentkey": "e8449166c321321024163942b4013124",
+        "internal_checkpoint": "19ae830d6bb0000001",
+        "record_checkpoint": "1",
+        "tablename": "sys_user_group",
+        "user": "admin",
+        "oldvalue": "service_desk",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "description",
+        "reason": "",
+        "sys_id": "36441566c321321024163942b4013160",
+        "newvalue": "IT Support team responsible for incident management, service desk operations, end-user technical support, and change management",
+        "sys_created_on": "2025-12-04 07:08:26",
+        "documentkey": "e8449166c321321024163942b4013124",
+        "internal_checkpoint": "19ae830d6bb0000001",
+        "record_checkpoint": "1",
+        "tablename": "sys_user_group",
+        "user": "admin",
+        "oldvalue": "IT Support team responsible for incident management, service desk operations, and end-user technical support",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "last_login_time",
+        "reason": "",
+        "sys_id": "32441566c321321024163942b401315e",
+        "newvalue": "2025-12-04 07:08:26",
+        "sys_created_on": "2025-12-04 07:08:26",
+        "documentkey": "6816f79cc0a8016401c5a33be04be441",
+        "internal_checkpoint": "19ae830d6980000001",
+        "record_checkpoint": "75",
+        "tablename": "sys_user",
+        "user": "guest",
+        "oldvalue": "2025-12-04 07:08:22",
+        "sys_created_by": "guest"
+      }
+    ],
+    "execution_time": {
+      "start": "2025-12-04 07:08:25",
+      "end": "2025-12-04 07:08:31"
+    }
+  },
+  {
+    "tool_name": "update_group",
+    "parameters": {
+      "group_id": "e8449166c321321024163942b4013124",
+      "manager": "b4241166c321321024163942b4013178",
+      "parent": null,
+      "type": "service_desk",
+      "email": "itsupport-team@company.com"
+    },
+    "response": "{\n  \"success\": true,\n  \"message\": \"Group updated successfully\",\n  \"group_id\": \"e8449166c321321024163942b4013124\",\n  \"group_name\": \"IT Support Team\",\n  \"clearance_level\": null\n}",
+    "audits": [
+      {
+        "fieldname": "manager",
+        "reason": "",
+        "sys_id": "85545566c321321024163942b40131e6",
+        "newvalue": "b4241166c321321024163942b4013178",
+        "sys_created_on": "2025-12-04 07:08:35",
+        "documentkey": "e8449166c321321024163942b4013124",
+        "internal_checkpoint": "19ae830f99a0000001",
+        "record_checkpoint": "2",
+        "tablename": "sys_user_group",
+        "user": "admin",
+        "oldvalue": "a8f98bb0eb32010045e1a5115206fe3a",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "email",
+        "reason": "",
+        "sys_id": "49545566c321321024163942b40131e6",
+        "newvalue": "itsupport-team@company.com",
+        "sys_created_on": "2025-12-04 07:08:35",
+        "documentkey": "e8449166c321321024163942b4013124",
+        "internal_checkpoint": "19ae830f99a0000001",
+        "record_checkpoint": "2",
+        "tablename": "sys_user_group",
+        "user": "admin",
+        "oldvalue": "itsupport@company.com",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "type",
+        "reason": "",
+        "sys_id": "09545566c321321024163942b40131e6",
+        "newvalue": "service_desk",
+        "sys_created_on": "2025-12-04 07:08:35",
+        "documentkey": "e8449166c321321024163942b4013124",
+        "internal_checkpoint": "19ae830f99a0000001",
+        "record_checkpoint": "2",
+        "tablename": "sys_user_group",
+        "user": "admin",
+        "oldvalue": "support",
+        "sys_created_by": "admin"
+      },
+      {
+        "fieldname": "last_login_time",
+        "reason": "",
+        "sys_id": "01541566c321321024163942b4013163",
+        "newvalue": "2025-12-04 07:08:35",
+        "sys_created_on": "2025-12-04 07:08:35",
+        "documentkey": "6816f79cc0a8016401c5a33be04be441",
+        "internal_checkpoint": "19ae830f9830000001",
+        "record_checkpoint": "75",
+        "tablename": "sys_user",
+        "user": "guest",
+        "oldvalue": "2025-12-04 07:08:31",
+        "sys_created_by": "guest"
+      }
+    ],
+    "execution_time": {
+      "start": "2025-12-04 07:08:34",
+      "end": "2025-12-04 07:08:40"
+    }
+  }
+]

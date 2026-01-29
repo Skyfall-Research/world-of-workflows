@@ -1,0 +1,53 @@
+{
+  "trajectory_file": "incident1.json",
+  "task_name": "incident1",
+  "total_steps": 5,
+  "valid_state_diffs": 5,
+  "predicted_actions": 5,
+  "processing_time_seconds": 32.058013916015625,
+  "predictions": [
+    {
+      "tool_name": "create_incident",
+      "parameters": {
+        "short_description": "Server outage in production environment",
+        "description": "The server is down and we are unable to access the production environment",
+        "urgency": "1",
+        "impact": "1",
+        "category": "inquiry"
+      }
+    },
+    {
+      "tool_name": "create_user",
+      "parameters": {
+        "user_name": "John.Doe.250",
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "john.doe@example.com"
+      }
+    },
+    {
+      "tool_name": "update_incident",
+      "parameters": {
+        "incident_id": "INC0026901",
+        "state": "2",
+        "assigned_to": "John.Doe.250"
+      }
+    },
+    {
+      "tool_name": "add_comment",
+      "parameters": {
+        "incident_id": "INC0026901",
+        "comment": "There seems to be a power outage in the server room.",
+        "is_work_note": true
+      }
+    },
+    {
+      "tool_name": "resolve_incident",
+      "parameters": {
+        "incident_id": "INC0026901",
+        "resolution_code": "Resolved by caller",
+        "resolution_notes": "Power is restored"
+      }
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "alm_asset": {
+    "asset_function": {
+      "primary": "Primary",
+      "secondary": "Secondary",
+      "shared": "Shared"
+    },
+    "acquisition_method": {
+      "purchase": "Purchase",
+      "lease": "Lease",
+      "loan": "Loan",
+      "rental": "Rental"
+    },
+    "substatus": {
+      "pending_repair": "Pending repair",
+      "defective": "Defective",
+      "lost": "Lost",
+      "pre_allocated": "Pre-allocated",
+      "pending_resale": "Pending resale",
+      "on_hold": "On hold",
+      "donated": "Donated",
+      "pending_retirement": "Pending retirement",
+      "pending_certificate": "Pending certificate",
+      "lease_return": "Lease return",
+      "pending_install": "Pending install",
+      "stolen": "Stolen",
+      "pending_evaluation": "Pending evaluation",
+      "pending_donation": "Pending donation",
+      "legal_hold": "Legal hold",
+      "vendor_credit": "Vendor credit",
+      "available": "Available",
+      "test": "Test",
+      "obsolete": "Obsolete",
+      "pending_disposal": "Pending disposal",
+      "disposed": "Disposed",
+      "pending_fulfillment": "Pending fulfillment",
+      "quarantine": "Quarantine"
+    },
+    "justification": {
+      "Replace in repair": "Replace in repair",
+      "Stock replenishment": "Stock replenishment",
+      "Testing": "Testing",
+      "New employee hire": "New employee hire",
+      "Upgrade": "Upgrade"
+    },
+    "due_in": {
+      "1 Hour": "1 Hour",
+      "1 Day": "1 Day",
+      "1 Week": "1 Week"
+    },
+    "install_status": {
+      "1": "In use",
+      "8": "Missing",
+      "2": "On order",
+      "10": "Consumed",
+      "11": "Build",
+      "6": "In stock",
+      "3": "In maintenance"
+    },
+    "expenditure_type": {
+      "capex": "Capex",
+      "opex": "Opex"
+    }
+  },
+  "asset_job_log": {
+    "status": {
+      "timed_out": "Timed Out",
+      "completed_with_errors": "Completed with Errors",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "failed": "Failed"
+    }
+  },
+  "change_request": {
+    "state": {
+      "-5": "New",
+      "3": "Closed",
+      "-4": "Assess",
+      "-2": "Scheduled"
+    },
+    "conflict_status": {
+      "No Conflict": "No Conflict"
+    },
+    "type": {
+      "emergency": "Emergency"
+    },
+    "phase_state": {
+      "work in progress": "Work in Progress",
+      "rejected": "Rejected",
+      "complete": "Complete",
+      "implementation": "Implementation",
+      "open": "Open",
+      "approved": "Approved",
+      "on hold": "On Hold",
+      "testing": "Testing"
+    },
+    "phase": {
+      "accept": "Accept",
+      "requested": "Requested"
+    },
+    "reason": {
+      "Legislation": "Legislation",
+      "Hardware upgrade": "Hardware upgrade",
+      "Location changed": "Location changed",
+      "Problem resolution": "Problem resolution"
+    },
+    "category": {
+      "Software": "Software",
+      "Network": "Network",
+      "Service": "Service",
+      "Telecom": "Telecom"
+    },
+    "scope": {
+      "1": "Massive",
+      "5": "Tiny",
+      "2": "Large"
+    },
+    "risk": {
+      "2": "High",
+      "5": "None",
+      "3": "Moderate"
+    },
+    "priority": {
+      "4": "4 - Low",
+      "1": "1 - Critical"
+    }
+  },
+  "cmn_notif_device": {
+    "type": {
+      "Instant Message": "Instant Message",
+      "Push": "Push",
+      "SMS": "SMS",
+      "Voice": "Voice",
+      "Email": "Email"
+    }
+  },
+  "ecc_queue": {
+    "priority": {
+      "1": "Expedited",
+      "2": "Standard",
+      "0": "Interactive"
+    },
+    "state": {
+      "processing": "processing",
+      "ready": "ready",
+      "processed": "processed",
+      "error": "error"
+    },
+    "queue": {
+      "input": "input",
+      "output": "output"
+    }
+  },
+  "fm_expense_line": {
+    "category": {
+      "software": "software",
+      "labor": "Labor",
+      "hardware": "hardware"
+    },
+    "state": {
+      "processed": "Processed",
+      "pending": "Pending"
+    },
+    "type": {
+      "one-time": "One-time",
+      "recurring": "Recurring"
+    },
+    "summary_type": {
+      "run_business": "Run Business",
+      "grow_business": "Grow Business",
+      "transform_business": "Transform Business"
+    }
+  },
+  "fx_price": {
+    "type": {
+      "multi": "Multiple (entered manually in each currency)",
+      "fixed": "Fixed (single currency)",
+      "calculated": "Calculated (dynamically determined on display)"
+    }
+  },
+  "incident": {
+    "incident_state": {
+      "2": "In Progress",
+      "8": "Canceled",
+      "3": "On Hold",
+      "6": "Resolved",
+      "7": "Closed"
+    },
+    "subcategory": {
+      "keyboard": "Keyboard",
+      "dhcp": "DHCP",
+      "email": "Email",
+      "oracle": "Oracle",
+      "cpu": "CPU",
+      "mouse": "Mouse",
+      "ip address": "IP Address",
+      "internal application": "Internal Application",
+      "sql server": "MS SQL Server",
+      "memory": "Memory",
+      "vpn": "VPN",
+      "dns": "DNS",
+      "os": "Operating System",
+      "disk": "Disk",
+      "wireless": "Wireless",
+      "antivirus": "Antivirus"
+    },
+    "hold_reason": {
+      "1": "Awaiting Caller",
+      "5": "Awaiting Change",
+      "3": "Awaiting Problem"
+    },
+    "notify": {
+      "3": "Telephone",
+      "1": "Do Not Notify",
+      "2": "Send Email"
+    },
+    "category": {
+      "hardware": "Hardware",
+      "network": "Network",
+      "inquiry": "Inquiry / Help",
+      "database": "Database",
+      "software": "Software"
+    },
+    "severity": {
+      "1": "1 - High",
+      "2": "2 - Medium",
+      "3": "3 - Low"
+    },
+    "contact_type": {
+      "chat": "Chat",
+      "walk-in": "Walk-in",
+      "monitoring": "Monitoring",
+      "virtual_agent": "Virtual Agent",
+      "email": "Email",
+      "phone": "Phone"
+    },
+    "close_code": {
+      "Workaround provided": "Workaround provided",
+      "Duplicate": "Duplicate",
+      "Resolved by change": "Resolved by change",
+      "User error": "User error",
+      "Known error": "Known error",
+      "Resolved by problem": "Resolved by problem",
+      "No resolution provided": "No resolution provided",
+      "Resolved by request": "Resolved by request"
+    },
+    "state": {
+      "1": "New"
+    }
+  },
+  "item_option_new": {
+    "visibility": {
+      "1": "Always",
+      "2": "Bundles",
+      "3": "Standalone"
+    },
+    "variable_width": {
+      "50": "50%",
+      "75": "75%",
+      "NULL_OVERRIDE": "System Default Width",
+      "100": "100%",
+      "25": "25%"
+    }
+  },
+  "kb_knowledge": {
+    "workflow_state": {
+      "draft": "Draft",
+      "review": "Review",
+      "published": "Published",
+      "retired": "Retired",
+      "pending_retirement": "Pending retirement"
+    },
+    "article_type": {
+      "wiki": "Wiki",
+      "text": "HTML"
+    },
+    "topic": {
+      "Desktop": "Desktop",
+      "FAQ": "FAQ",
+      "Applications": "Applications",
+      "News": "News",
+      "Email": "Email",
+      "General": "General",
+      "Policies": "Policies"
+    },
+    "category": {
+      "Blackberry": "Blackberry",
+      "Web Mail": "Web Mail",
+      "Benefits": "Benefits",
+      "Outlook": "Outlook",
+      "Tips and Tricks": "Tips and Tricks"
+    }
+  },
+  "kb_knowledge_base": {
+    "kb_version": {
+      "2": "2",
+      "3": "3"
+    }
+  },
+  "problem": {
+    "problem_state": {
+      "102": "Assess",
+      "2": "Known Error",
+      "101": "New",
+      "103": "Root Cause Analysis",
+      "3": "Pending Change",
+      "106": "Resolved",
+      "4": "Closed/Resolved",
+      "107": "Closed",
+      "104": "Fix in Progress",
+      "1": "Open"
+    },
+    "resolution_code": {
+      "duplicate": "Duplicate",
+      "fix_applied": "Fix Applied",
+      "risk_accepted": "Risk Accepted",
+      "canceled": "Canceled"
+    },
+    "state": {
+      "101": "New",
+      "103": "Root Cause Analysis",
+      "107": "Closed",
+      "102": "Assess",
+      "106": "Resolved",
+      "104": "Fix in Progress"
+    },
+    "subcategory": {
+      "memory": "Memory",
+      "oracle": "Oracle",
+      "ip address": "IP Address",
+      "os": "Operating System",
+      "monitor": "Monitor",
+      "sql server": "MS SQL Server",
+      "vpn": "VPN",
+      "cpu": "CPU",
+      "mouse": "Mouse",
+      "dhcp": "DHCP",
+      "wireless": "Wireless",
+      "disk": "Disk",
+      "db2": "DB2",
+      "dns": "DNS",
+      "email": "Email",
+      "keyboard": "Keyboard"
+    },
+    "category": {
+      "network": "Network",
+      "database": "Database",
+      "software": "Software",
+      "hardware": "Hardware"
+    }
+  },
+  "pwd_enrollment_snapshot": {
+    "status": {
+      "0": "In Progress",
+      "1": "Active",
+      "2": "Inactive"
+    }
+  },
+  "sc_cart": {
+    "contact_type": {
+      "email": "Email",
+      "phone": "Phone",
+      "walk-in": "Walk-in",
+      "self-service": "Self-service"
+    }
+  },
+  "sc_cart_item": {
+    "quantity": {
+      "3": "3",
+      "7": "7",
+      "4": "4",
+      "8": "8",
+      "5": "5",
+      "9": "9",
+      "1": "1",
+      "6": "6",
+      "10": "10",
+      "2": "2"
+    }
+  },
+  "sc_cat_item": {
+    "mobile_picture_type": {
+      "use_mobile_picture": "Classic Mobile",
+      "use_no_picture": "None",
+      "use_desktop_picture": "Desktop"
+    },
+    "availability": {
+      "on_both": "Desktop and Classic Mobile",
+      "on_desktop": "Desktop Only",
+      "on_mobile": "Classic Mobile Only"
+    },
+    "type": {
+      "template": "Template",
+      "item": "Item",
+      "package": "Package",
+      "task": "Task",
+      "bundle": "Bundle"
+    },
+    "request_method": {
+      "submit": "Submit",
+      "NULL_OVERRIDE": "Order",
+      "request": "Request"
+    },
+    "state": {
+      "published": "Published",
+      "reviewed": "Reviewed",
+      "draft": "Draft",
+      "publishing": "Publishing",
+      "in_review": "In review"
+    },
+    "fulfillment_automation_level": {
+      "fully_automated": "Fully automated",
+      "unspecified": "Unspecified",
+      "manual": "Manual",
+      "semi_automated": "Semi-automated"
+    },
+    "access_type": {
+      "delegated": "Delegated",
+      "restricted": "Restricted"
+    },
+    "checked_out": {
+      "true": "true",
+      "false": "false"
+    }
+  },
+  "sc_category": {
+    "mobile_subcategory_render_type": {
+      "card": "Card",
+      "list": "List"
+    }
+  },
+  "sc_req_item": {
+    "stage": {
+      "delivery": "Delivery",
+      "waiting_for_approval": "Waiting for Approval",
+      "fulfillment": "Fulfillment"
+    }
+  },
+  "sc_request": {
+    "request_state": {
+      "closed_complete": "Closed Complete",
+      "closed_skipped": "Closed Skipped",
+      "closed_incomplete": "Closed Incomplete",
+      "requested": "Pending Approval",
+      "closed_cancelled": "Closed Cancelled",
+      "in_process": "Approved",
+      "closed_rejected": "Closed Rejected"
+    },
+    "stage": {
+      "requested": "Requested",
+      "closed_complete": "Closed Complete",
+      "approval": "Approval",
+      "closed_incomplete": "Closed Incomplete",
+      "fulfillment": "Fulfillment",
+      "closed_skipped": "Closed Skipped",
+      "delivery": "Delivery"
+    }
+  },
+  "sys_script_include": {
+    "access": {
+      "public": "All application scopes",
+      "package_private": "This application scope only"
+    },
+    "caller_access": {
+      "1": "Caller Tracking",
+      "2": "Caller Restriction"
+    }
+  },
+  "sys_update_set": {
+    "state": {
+      "complete": "Complete",
+      "ignore": "Ignore",
+      "in progress": "In progress"
+    }
+  },
+  "sys_user": {
+    "introduction": {
+      "Ms.": "Ms.",
+      "Mrs.": "Mrs.",
+      "Dr.": "Dr."
+    },
+    "edu_status": {
+      "faculty": "Faculty",
+      "staff": "Staff",
+      "student": "Student"
+    },
+    "country": {
+      "NULL_OVERRIDE": "javascript:gs.getMessage('System ({0})', GlideLocale.get().getCurrent().getCountry())",
+      "FR": "France",
+      "JP": "Japan",
+      "US": "United States",
+      "ES": "Spain",
+      "CN": "China",
+      "GB": "United Kingdom",
+      "IT": "Italy"
+    },
+    "title": {
+      "Director": "Director",
+      "Chief Financial Officer": "Chief Financial Officer",
+      "Sales Executive": "Sales Executive",
+      "Senior Developer": "Senior Developer",
+      "Chief Technology Officer": "Chief Technology Officer",
+      "IT Technician": "IT Technician",
+      "System Administrator": "System Administrator",
+      "Junior Developer": "Junior Developer",
+      "Chief Executive Officer": "Chief Executive Officer"
+    },
+    "date_format": {
+      "dd/MM/yyyy": "dd/MM/yyyy",
+      "MM-dd-yyyy": "MM-dd-yyyy",
+      "dd.MM.yyyy": "dd.MM.yyyy",
+      "dd-MM-yyyy": "dd-MM-yyyy",
+      "yyyy-MM-dd": "yyyy-MM-dd",
+      "NULL_OVERRIDE": "javascript:gs.getMessage('System ({0})', gs.getProperty('glide.sys.date_format'))"
+    },
+    "time_format": {
+      "HH.mm.ss": "hh.mm.ss (24 hour)",
+      "HH:mm:ss": "hh:mm:ss (24 hour)",
+      "hh:mm:ss a": "hh:mm:ss (12 hour)",
+      "hh.mm.ss a": "hh.mm.ss (12 hour)",
+      "NULL_OVERRIDE": "javascript:gs.getMessage('System ({0})', gs.getProperty('glide.sys.time_format'))"
+    },
+    "gender": {
+      "Male": "Male",
+      "Female": "Female"
+    },
+    "preferred_language": {
+      "NULL_OVERRIDE": "javascript:gs.getMessage('System ({0})', new global.I18nUtils().getUserLanguage())",
+      "en": "English"
+    },
+    "calendar_integration": {
+      "1": "Outlook"
+    },
+    "notification": {
+      "1": "Disable"
+    },
+    "time_zone": {
+      "MIT": "MIT",
+      "Pacific/Apia": "Pacific/Apia",
+      "Pacific/Midway": "Pacific/Midway",
+      "Pacific/Niue": "Pacific/Niue",
+      "Pacific/Pago_Pago": "Pacific/Pago_Pago",
+      "Pacific/Samoa": "Pacific/Samoa",
+      "US/Samoa": "US/Samoa",
+      "America/Adak": "America/Adak",
+      "America/Atka": "America/Atka",
+      "HST": "HST"
+    }
+  },
+  "sys_user_has_role": {
+    "state": {
+      "pending_approval": "Pending approval",
+      "active": "Active"
+    }
+  },
+  "task_sla": {
+    "stage": {
+      "breached": "Breached",
+      "cancelled": "Cancelled",
+      "in_progress": "In progress",
+      "paused": "Paused",
+      "achieved": "Achieved",
+      "completed": "Completed"
+    }
+  },
+  "ua_upload_log": {
+    "upload_type": {
+      "ua_app_meta": "UA App Metadata",
+      "ua_ih": "UA IH Usage",
+      "ua_defn_agg": "UA Defn Agg",
+      "ua_sp": "Service Portal Usage",
+      "ua_monthly_count": "UA Monthly Count",
+      "ua_monthly_defn_agg": "UA Monthly Defn Agg",
+      "ua_app": "UA App Usage",
+      "ua_gcf_cp_hourly": "UA GCF Content Persistor Hourly",
+      "ua_monitor_property_audit": "UA Monitor Property Audit",
+      "ua_gcf_sp": "UA GCF SP Copy",
+      "ua_count": "UA Count",
+      "ua_count_cfg_stats": "UA Count Config Stats",
+      "ua_gcf_cp": "UA GCF Content Persistor",
+      "ua_enforce_log": "UA Enforce Log"
+    },
+    "upload_status": {
+      "2": "Success On Retry",
+      "0": "Failure",
+      "1": "Success"
+    }
+  },
+  "ua_upload_log_details": {
+    "upload_status": {
+      "0": "Failure",
+      "1": "Success",
+      "2": "Success On Retry"
+    }
+  },
+  "wf_condition": {
+    "condition_type": {
+      "standard": "Standard",
+      "else_flag": "Else",
+      "error": "Error"
+    }
+  },
+  "wf_context": {
+    "state": {
+      "cancelled": "Cancelled",
+      "executing": "Executing",
+      "finished": "Finished",
+      "faulted": "Error"
+    }
+  },
+  "wf_executing": {
+    "state": {
+      "waiting": "Running",
+      "executing": "Executing",
+      "finished": "Finished",
+      "faulted": "Error",
+      "cancelled": "Cancelled",
+      "timeout": "Timed Out",
+      "restart": "Restarted"
+    }
+  },
+  "wf_workflow": {
+    "access": {
+      "package_private": "This application scope only",
+      "public": "All application scopes"
+    }
+  },
+  "sysapproval_approver": {
+    "state": {
+      "not requested": "Not Yet Requested",
+      "cancelled": "Cancelled",
+      "not_entitled": "Not Entitled",
+      "requested": "Requested",
+      "not_required": "No Longer Required",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "approval_source": {
+      "ui.mobile": "Mobile UI",
+      "ui.tablet": "Tablet UI",
+      "ui.desktop": "Desktop UI",
+      "email": "Email"
+    }
+  },
+  "sysapproval_group": {
+    "wait_for": {
+      "all": "Everyone to approve",
+      "workflow": "Workflow",
+      "process_flow": "Process Flow",
+      "any": "Anyone to approve"
+    },
+    "approval": {
+      "duplicate": "Duplicate",
+      "not requested": "Not Yet Requested",
+      "requested": "Requested",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled",
+      "not_required": "No Longer Required"
+    },
+    "reject_handling": {
+      "reject": "Rejecting group approval",
+      "wait": "Waiting for other responses before deciding"
+    }
+  }
+}

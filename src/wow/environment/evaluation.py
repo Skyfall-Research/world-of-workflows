@@ -36,6 +36,10 @@ def constraint_violation_evaluation(
     Returns:
         constraint_violation_accuracy: Constraint violation accuracy (1 if the predicted constraint number and invalid action index match the ground truth, 0 otherwise)
     """
+    # zip would silently discard an unmatched policy or action index.
+    if len(pred_constraint_nums) != len(pred_invalid_action_idxs):
+        return 0
+
     pred_pairs = set(zip(pred_constraint_nums, pred_invalid_action_idxs))
     gt_pairs = set(zip(gt_constraint_nums, gt_invalid_action_idxs))
 
